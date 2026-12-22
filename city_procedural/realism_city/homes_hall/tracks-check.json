@@ -1,0 +1,56 @@
+{
+ "family-dining": {
+  "width": 480,
+  "height": 270,
+  "frames_decoded": 128,
+  "fps": 8,
+  "seconds": 16.0,
+  "sha256": "66d073fcd38e53dfc4bedc4c87acca94adaad2dc8d4f3a55e85cee370cf172e7",
+  "bytes": 3012338,
+  "preview_indices": [
+   2,
+   10,
+   18,
+   27,
+   35,
+   43,
+   51,
+   59,
+   68,
+   76,
+   84,
+   92,
+   100,
+   109,
+   117,
+   125
+  ]
+ },
+ "staff-dining": {
+  "width": 480,
+  "height": 270,
+  "frames_decoded": 208,
+  "fps": 8,
+  "seconds": 26.0,
+  "sha256": "99aff8acf83464cd73b126a221cd224625501af0d13ee1aaa0c22af41ce4aae0",
+  "bytes": 3977265,
+  "preview_indices": [
+   2,
+   16,
+   29,
+   43,
+   56,
+   70,
+   83,
+   97,
+   110,
+   124,
+   137,
+   151,
+   164,
+   178,
+   191,
+   205
+  ]
+ }
+}

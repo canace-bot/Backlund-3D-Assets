@@ -1,0 +1,35 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Blender backups
+*.blend1
+*.blend2
+*.blend@
+
+# Local runtime / logs / temp
+.support/
+logs/
+*.log
+*.err
+tmp/
+temp/
+renders/
+post/
+tests/
+checks/
+
+# Large intermediate renders (keep HDRI EXRs under PolyHaven)
+*.exr
+!blender_scenes/assets/PolyHaven/*.exr
+*.mov
+*.mp4
+*.mkv
+*.avi
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store

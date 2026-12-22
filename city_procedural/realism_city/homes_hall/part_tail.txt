@@ -1,0 +1,282 @@
+def table(s,m):
+    # Dining and household linen. One place being served rather than a banquet display.
+    x=8.994;y=4.903
+    f=F(s,m,x,y)
+    pad(m,(x,y,2.263),2.341,5.696,.119,PANEL,.024)
+    for a in (-1.,1.):
+        for b in (-1.,1.):
+            p=V((x+a*.923,y+b*2.526,FAMILY))
+            m.lathe(p,[(0.,.089,None),(.1,.101,WALNUT),(.178,.067,GOLD),(.316,.049,PANEL),
+               (.469,.108,PANEL),(.615,.064,WOOD),(.699,.112,GOLD),(.822,.139,PANEL)],14)
+        for j in (0,2):
+            p=V((x+a*1.43,y+(j-1)*1.951,FAMILY));R=rz(-a*pi*.5)
+            def Q(u,v,h):return p+R@V((u,v,h))
+            for t in (-1.,1.):
+                for k in (-1,1):
+                    pipe(s,Q(t*.244,k*.241,0),Q(t*.217,k*.201,.486),.029,WOOD)
+                pipe(s,Q(t*.221,.21,.471),Q(t*.241,.266,1.298),.034,PANEL)
+            box(s,Q(0,0,.428),(.531,.494,.094),PANEL,-a*pi*.5)
+            oval(s,Q(0,-.02,.496),(.291,.253,.082),GARNET)
+            oval(s,Q(0,.25,1.011),(.244,.064,.34),GARNET,-a*pi*.5)
+            oval(s,Q(0,.251,1.313),(.238,.063,.051),WALNUT,-a*pi*.5)
+    B(s,x,y,2.333,2.352,5.697,.016,OYSTER)
+    for sg in (-1,1):
+        # The linen falls by gravity and curls on the long edge.
+        prev=[]
+        for j in range(74):
+            v=(j/73-.5)*5.685;row=[]
+            for u in np.linspace(0.,1.,8):
+                dx=.078*u+.026*sin(13*v+u*1.367)*u
+                row.append(V((x+sg*(1.166+dx),y+v,2.343-u*.344+.019*sin(13*v)*u*u)))
+            if prev:ribbon(m,prev,row,('BFAE8F',31))
+            prev=row
+        B(s,x+sg*.326,y,2.351,.019,5.644,.005,('92694A',31))
+    B(s,x,y,2.344,.492,5.674,.008,GARNET)
+    p=V((x,y+.38,2.35))
+    m.lathe(p,[(0.,.122,None),(.032,.113,SILVER),(.147,.056,SILVER),(.317,.116,BONE),(.363,.126,GILT)],14)
+    flowers(s,m,p+.339*Z,.326,55)
+    for j in (-1.,1.):
+        p=V((x,y+j*1.881,2.35))
+        m.lathe(p,[(0.,.12,None),(.017,.128,SILVER),(.083,.048,SILVER),(.399,.033,SILVER),
+                  (.418,.082,SILVER),(.464,.081,SILVER),(.466,.03,WAX),(.673,.023,WAX),(.677,.001,DARK)],17)
+    def place(sg,rich):
+        p=V((x+sg*.746,y+.058,2.346))
+        q=p+V((.041*sg,-.387,.012))
+        m.lathe(p,[(0.,.112,None),(.014,.164,IVORY),(.03,.187,BONE),(.041,.183,GOLD),(.043,.171,BONE),(.019,.14,BONE),(.018,.001,BONE)],32)
+        m.lathe(q,[(0,.07,None),(.014,.097,BONE),(.017,.088,GILT),(.01,.002,BONE)],24)
+        m.lathe(q+Z*.009,[(.0,.026,None),(.013,.029,GOLD),(.029,.038,BONE),(.071,.054,BONE),(.083,.06,GOLD),(.083,.056,BONE),(.065,.053,BONE),(.065,.001,('7F4227',14))],28)
+        arc(s,q+V((.055,0,.059)),.024,-1.451,1.452,.005,GOLD,rx(pi*.5),17)
+        for sign in (-1,1):
+            h=p+V((-.112,.251*sign,.014))
+            pipe(s,h,h+V((.183,0,0)),.005,SILVER);oval(s,h,(.046,.011,.005),SILVER)
+            if sign<0:
+                for i in range(4):
+                    b=h+V((.177,.0035*(i-1.5),0));pipe(s,b,b+V((.049,0,0)),.0013,SILVER)
+            else:oval(s,h+V((.204,0,0)),(.057,.011,.004),SILVER)
+        # Two eggs, a darker rasher and little grilled mushroom caps.
+        for i in range(2):
+            a=p+V((.045*sg,(i-.5)*.102,.029))
+            oval(s,a,(.073,.054,.01),('E6D7AA',14),i*.719)
+            oval(s,a+.011*Z,(.029,.029,.014),('D69934',14))
+        for i in range(3):
+            a=p+V((-.094*sg,.055*(i-1),.028))
+            oval(s,a,(.023,.027,.021),('765137',31),i)
+            oval(s,a+.016*Z,(.012,.011,.012),('BE9E6C',31))
+        for j in range(3):
+            a=p+V((-.04*sg+.013*j,-.013,.035))
+            box(s,a,(.011,.136,.009),('9A4535' if j%2 else 'B7775A',31),.113)
+        # Bread, preserve and a folded napkin.
+        p1=p+V((-.139*sg,.382,.014))
+        cyl(s,p1,.128,.011,BONE)
+        pad(m,p1+Z*.027,.141,.128,.034,('B88349',31),.006,.121)
+        oval(s,p1+.046*Z,(.06,.051,.005),('8C3834',14))
+        for k in range(4):pad(m,p+V((.143*sg,.433,.011+.006*k)),.158,.211,.006,OYSTER,.002,.028*k)
+    place(-1,True);place(1,False)
+    pendant(s,m,(x,y,4.851),6.224,.834,9)
+def dining(s,m):
+    for lo,hi in ((.536,3.084),(5.997,9.47)):
+        trim(F(s,m,3.429,0,pi*.5),1.56,lo,hi,('9A7B59',31))
+    trim(F(s,m,16.796,0,-pi*.5),1.47,-9.554,-.49,('977858',31))
+    f=F(s,m,0,9.581)
+    for lo,hi in ((3.309,11.572),(14.219,16.923)):trim(f,1.47,lo,hi,('957055',31))
+    f.B(12.896,5.431,0,2.732,1.74,.193,BUFF);portal(f,12.896,2.587,h=3.158)
+    table(s,m)
+    # A serving console away from the family side, with stacked plates and a silver cover.
+    p=V((15.86,5.563,2.401))
+    B(s,15.86,5.563,1.883,.763,3.692,.878,PANEL)
+    pad(m,p,.981,3.784,.145,IVORY,.027)
+    for i in range(4):
+        y=4.422+.583*i
+        for k in range(2+2*(i%2)):
+            cyl(s,(15.752,y,2.493+.017*k),.152,.017,BONE)
+        if i==2:
+            oval(s,(15.753,y,2.53),(.147,.147,.099),SILVER)
+            ball(s,(15.753,y,2.653),.022,DULLGOLD)
+def access(s,m):
+    # Each domestic path and each stair is separate until food reaches the dining room.
+    x=41.02;y=-3.057
+    for a,b in ((22.457,40.211),(41.829,46.69)):
+        B(s,(a+b)*.5,y+.103,4.319,b-a,.451,8.584,HONEY)
+    B(s,41.02,y+.103,5.731,1.621,.444,5.696,HONEY)
+    B(s,46.429,9.431,4.31,.54,24.77,8.61,CLAY)
+    B(s,34.491,21.681,4.315,24.121,.478,8.62,CLAY)
+    B(s,34.509,9.261,6.551,24.356,24.64,4.234,HONEY)
+    B(s,34.501,9.36,8.789,24.535,25.293,.284,SLATE)
+    attic(s,m,34.511,9.302,24.723,25.27,8.934,2.589)
+    for X0 in (28.381,41.474):
+        B(s,X0,11.03,11.893,1.696,.877,4.157,HONEY)
+        B(s,X0,11.03,13.849,1.854,1.048,.221,ASH)
+        for q in (-.42,.0,.42):cyl(s,(X0+q,11.03,14.361),.186,.919,CLAY)
+    f=F(s,m,0,y-.148)
+    for zz in (4.461,8.436):f.B(34.41,zz,.079,24.429,.192,.493,BUFF)
+    for j,Q in enumerate((24.373,27.239,30.811,34.51,37.494,41.141,44.839)):
+        if abs(Q-x)>1.:window(f,Q,2.301,1.51,1.941,41+j,j in (3,4))
+        window(f,Q,6.496,1.463,1.944,74+j,j in (0,3))
+    for a in (23.001,38.751,45.963):downpipe(f,a,8.389)
+    f=F(s,m,x,y-.168)
+    for sg in (-1.,1.):
+        f.B(sg*.836,1.732,.05,.182,2.612,.416,ASH)
+        f.B(sg*.797,1.69,.267,.06,2.489,.098,TWIG)
+    f.B(0,2.973,.184,2.086,.21,.808,ASH)
+    f.B(0,3.234,.441,2.404,.124,1.355,SLATE)
+    f.L((-.962,2.31,.055),(-.962,3.191,.996),.046,IRON)
+    f.L((.962,2.31,.055),(.962,3.191,.996),.046,IRON)
+    # Working leaf is open inward at a shoulder's distance. Matte oak grip worn by use.
+    q=V((x+.752,y+.082,TRADES));a=-1.462
+    g=Face(s,m,q+rz(a)@V((-.739,0,0)),a)
+    g.B(0,1.242,0,1.496,2.484,.081,TWIG)
+    for j in range(9):g.B((j-4)*.151,.804,.052,.147,1.418,.039,tone(CYPRESS,.892+.035*j))
+    for h in (.206,1.371,2.328):g.B(0,h,.106,1.384,.077,.063,IRON)
+    g.B(0,1.929,.092,1.141,.609,.051,('394742',38))
+    for j in range(5):g.B((j-2)*.226,1.924,.14,.022,.616,.029,IRON)
+    g.B(-.563,1.13,.117,.167,.309,.047,BRONZE)
+    g.C(-.563,1.146,.163,.048,.094,BRIGHT)
+    g.B(-.481,1.159,.233,.199,.033,.026,ANTIQUE)
+    # Bell pull, grease-edged parcel at the tradesmen's step. Same red selvage as the quay.
+    f.B(-1.267,1.69,.14,.173,.491,.142,OAK)
+    f.L((-1.287,2.319,.055),(-1.287,2.319,.393),.039,BRONZE)
+    m.lathe(f.P(-1.287,2.059,.374),[(0,.131,None),(.021,.128,GOLD),(.131,.083,BRONZE),(.181,.036,ANTIQUE),(.278,.023,IRON)],16)
+    f.L((-1.287,2.051,.374),(-1.287,1.501,.374),.014,DULLGOLD)
+    f.ring(-1.287,1.428,.377,.068,.016,GOLD,14)
+    torch(s,m,f.P(1.211,1.951,.39),.701)
+    f.L((1.211,1.936,.0),(1.211,1.936,.408),.051,IRON)
+    from linen import bale
+    B(s,x-2.983,-3.914,.394,.859,.67,.596,WOOD)
+    bale(s,(x-2.984,-3.914,.692),1.014,.036)
+    bale(s,(x-2.979,-3.931,.977),.934,-.065)
+    for j in range(2):
+        x1=x+2.275+.758*j
+        B(s,x1,-3.887,.399,.64,.551,.611,WOOD)
+        for k in range(3):
+            m.lathe((x1+(k-1)*.168,-3.897,.694),[(0,.071,None),(.197,.072,BONE),(.224,.051,BONE),(.278,.037,WAX),(.324,.039,SILVER)],14)
+    for j in range(2):
+        h=YARD+.152*(j+1)
+        B(s,x,-4.145+.351*j,h*.5,2.113,.361,h,SLAB)
+    B(s,x,-3.414,TRADES*.5,2.139,.561,TRADES,SLAB)
+    B(s,37.61,9.512,TRADES*.5,17.911,25.071,TRADES,SETTS)
+    # Screen the functional areas from the formal hall. Narrow, washable walls.
+    for u in (39.141,42.891):
+        B(s,u,1.021,2.374,.171,8.163,4.164,HONEY)
+        B(s,u,1.021,.919,.238,8.169,1.074,ASH)
+    for yy in (5.083,8.111):
+        if yy<6.:
+            B(s,30.747,yy,2.519,16.733,.19,3.916,HONEY)
+        else:B(s,34.239,yy,2.442,24.039,.205,4.121,HONEY)
+    # Single turn leads to six risers and the butler's door.
+    B(s,24.731,6.596,FAMILY*.5,4.691,3.026,FAMILY,WOOD)
+    for j in range(6):
+        h=TRADES+.174*(j+1);u=28.959-.338*j
+        B(s,u,6.56,h*.5,.348,2.369,h,WOOD)
+        B(s,u+.132,6.56,h-.029,.061,2.416,.057,ASH)
+    for sg in (-1,1):
+        y=6.608+sg*1.177
+        pipe(s,(29.017,y,1.393),(27.202,y,2.293),.026,PANEL)
+        for j in range(4):
+            z=.53+.342*j
+            B(s,29.017-.605*j,y,z+.33,.04,.04,.953,IRON)
+    for u in (30.119,33.179,36.247,39.418,43.594):
+        f=F(s,m,u,7.974)
+        f.B(0,1.636,.045,1.474,2.404,.167,CYPRESS)
+        f.B(0,2.272,.176,1.147,.695,.118,LIGHT if u>36 else ('484945',38))
+        for j in range(4):f.B((j-1.5)*.258,2.265,.249,.033,.67,.041,IRON)
+        f.B(0,2.919,.116,1.712,.141,.418,ASH)
+        f.C(-.479,1.466,.217,.064,.129,BRONZE)
+        for a in (-1,1):f.B(.741*a,1.621,.141,.108,2.473,.277,WOOD)
+    # Belt of numbered duties rendered as distinct bells, not fake writing.
+    f=F(s,m,39.283,1.31,pi*.5)
+    f.B(0,2.033,.073,2.074,.494,.151,WALNUT)
+    for i in range(6):
+        u=(i-2.5)*.319
+        f.L((u,3.93,.038),(u,2.139,.157),.009,BRONZE)
+        f.C(u,2.046,.212,.116,.115,DULLGOLD)
+        f.C(u,2.046,.282,.052,.058,BRIGHT)
+        f.L((u,2.044,.313),(u+.026*sin(i*3.77),1.866,.311),.013,IRON)
+    for x,y in ((41.08,1.79),(32.78,6.47),(25.052,6.63)):
+        pipe(s,(x,y,3.326),(x,y,4.629),.018,IRON)
+        m.lathe((x,y,3.301),[(0.,.051,None),(.076,.124,LIGHT),(.162,.087,LIT),(.179,.207,IRON),(.248,.103,ZINC),(.271,.01,IRON)],13)
+    # The pantry corridor is continuous; the serving door opens in the rear dining wall.
+    B(s,20.28,4.632,3.801,6.892,.238,4.869,BUFF)
+    B(s,17.682,13.951,3.703,9.871,.243,4.909,BUFF)
+    B(s,12.144,11.262,3.66,.227,4.741,4.965,PANEL)
+    f=F(s,m,17.879,13.761)
+    for i in range(6):
+        u=(i-2.5)*1.389
+        f.B(u,3.447,.113,1.297,3.961,.361,WALNUT)
+        for h in (2.489,3.371,4.269):
+            f.B(u,h,.421,1.336,.073,.668,OAK)
+            for j in range(4):f.T(u+(j-1.5)*.261,h+.113,.514,.105,.148,IVORY)
+def lights():
+    return [(X+x,Y+y,z,r,g,b,k) for x,y,z,r,g,b,k in [
+         (0,-1.723,4.863,.796,.515,.274,5.77),(0.,3.379,4.773,.917,.558,.286,7.766),
+         (-8.053,7.118,2.398,1.,.423,.171,5.971),(-9.674,3.911,4.655,.881,.619,.383,6.924),
+         (9.419,4.823,4.447,.994,.719,.419,7.921),(42.189,-3.688,2.442,.672,.373,.177,4.113),
+         (40.706,1.626,3.497,.688,.516,.312,5.178),(32.733,6.567,3.315,.763,.514,.322,5.834)]]
+def moving(s,t):
+    for j in range(14):
+        p=V((X-8.041+.57*cos(j*1.329),Y+7.759+.173*sin(j*7.171),2.07))
+        a=t*(6.271+(j%5)*.74)+1.72*j
+        h=.185+.093*sin(a)+.059*sin(a*1.73)
+        oval(s,p+h*.504*Z,(.051,.061,h),('C35317',7),a*.4)
+        oval(s,p+h*.921*Z+V((.046*sin(a),0,0)),(.029,.031,h*.69),('E68E32',7),a)
+def billboards(t):
+    rows=[]
+    for j in range(4):
+        rows.append([X-8.041+.32*cos(1.37*j),Y+7.429,2.202,.679+.037*sin(j+t*4.23),1.,.417,.118,.071,2])
+    for i in range(6):
+        v=(.582*t+i/6.)%1.
+        rows.append((X+8.287+.026*sin(v*4.81+t),Y+4.569+.038*v,2.456+.214*v,.023+.046*v,.748,.696,.665,.086*(1.-v),1.))
+    return np.array(rows,'f4').reshape(-1,9)
+@lru_cache(1)
+def make():
+    s=Shapes();m=Mesh()
+    grounds(s,m);approach(s,m);columns(s,m);lobby(s,m);studio(s,m);dining(s,m);access(s,m)
+    p=s.freeze()
+    for a in p:a[:,:3]+=WORLD
+    t=smooth(m.pack());t[:,:3]+=WORLD
+    # Only reuse older iron boundary, orangery and carriage; never the previous house shell.
+    u=Shapes();h=Mesh();prior.gate(u,h);prior.orangery(u,h)
+    raw=prior.clarence(u,h)
+    pieces=[]
+    for a,b in zip(p,u.freeze()):
+        b=b[b[:,1]>=318.]
+        pieces.append(np.concatenate((a,b)))
+    return pieces,np.concatenate((t,h.pack(),raw))
+def fixed(s):
+    for a,b in zip(s.parts,make()[0]):a.extend(b)
+def mesh():return make()[1]
+def walks():
+    def road(x):return [(x,-35.,0.),(x,-29.172,0.),(x,-28.983,.134),(x,-26.334,.134),(x,-26.12,0.),(x,-25.008,0.)]
+    def P(x,y):return (x,y,FAMILY)
+    family=road(0.)+[(0,-24.915,APRON),(0,-22.29,APRON),(0,-13.626,APRON),(0,-7.13,APRON)]+[
+        (0,-6.988+.349*(j+.5),APRON+.15*(j+1)) for j in range(9)]+[P(0,-3.511),P(0,-1.194),P(0,.291),(0,1.276,1.482),(0,4.511,1.482)]
+    studio=family+[(v,4.511,1.46) for v in (-1.187,-2.064,-3.358,-4.136)]+[(-6.977,4.561,1.473)]
+    hearth=studio+[(-7.581,5.763,1.473),(-7.78,6.366,1.473)]
+    art=studio+[(-8.716,4.32,1.473),(-9.295,4.738,1.473),(-10.031,4.879,1.473)]
+    dining=family+[P(3.187,4.511),P(6.015,4.451),P(7.061,4.396)]
+    staff=road(41.02)+[(41.02,-24.87,.097),(41.02,-20.07,.097),(41.02,-9.107,.097),(41.02,-4.423,.097),
+        (41.02,-4.145,.249),(41.02,-3.794,.401),(41.02,-3.421,.401),(41.02,-1.141,.401),
+        (41.02,1.576,.401),(41.02,6.559,.401),(32.016,6.559,.401),(29.236,6.559,.401)]+[
+        (28.959-.338*j,6.559,TRADES+.174*(j+1)) for j in range(6)]+[
+        P(26.802,6.559),P(22.164,6.559),P(18.578,6.559),P(18.578,11.48),P(12.935,11.48),
+        P(12.935,9.545),P(12.935,5.791),P(10.934,5.401)]
+    return {name:[(X+x,Y+y,z) for x,y,z in pts] for name,pts in [
+        ('family-hearth',hearth),('family-art',art),('family-dining',dining),('staff-dining',staff)]}
+def viewpoints():
+    return [
+        ('Street',(-4.32,-34.855,0.),(-.134,.523,7.447),1.143),
+        ('Court',(-.361,-16.526,APRON),(-.492,-1.151,6.011),.921),
+        ('Private threshold',(1.147,-4.719,1.145),(-.18,2.768,3.245),.887),
+        ('Foyer',(0.,1.117,1.483),(-4.941,5.449,3.57),.813),
+        ('Hearth',(-6.233,4.312,FAMILY),(-8.071,8.187,3.388),.827),
+        ('Image maker',(-8.277,4.041,1.469),(-10.538,4.439,2.808),.876),
+        ('Easel',(-9.278,4.716,1.472),(-10.294,3.838,2.563),.909),
+        ('Dining',(4.471,4.587,FAMILY),(9.728,4.878,2.991),.899),
+        ('Breakfast',(7.139,4.615,FAMILY),(8.375,4.869,2.41),1.18),
+        ('Service wicket',(41.067,-27.027,.134),(41.282,-6.874,3.933),.988),
+        ('Trades bell',(39.764,-6.269,YARD),(40.362,-3.256,1.619),.898),
+        ('Household duties',(40.841,-.508,TRADES),(39.218,2.188,1.936),.969),
+        ('Delivery stairs',(30.551,6.376,TRADES),(23.934,6.719,2.707),.94),
+        ('Shared dining threshold',(13.087,10.879,FAMILY),(11.185,4.585,2.644),.864)]
+if __name__=='__main__':
+    p,t=make();print('Earl Hall',sum(map(len,p)),len(t)//3)
+    assert all(np.isfinite(a).all() for a in list(p)+[t])

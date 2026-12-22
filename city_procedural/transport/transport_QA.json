@@ -1,0 +1,36 @@
+{
+  "duration_s": 120,
+  "fps": 24,
+  "positions_checked": 2880,
+  "carriages_per_frame": 80,
+  "horses_per_frame": 80,
+  "rail_engines_per_frame": 3,
+  "packet_steamers": 1,
+  "minimum_same_lane_spacing_m": 50.0,
+  "reserved_lane_center_invasions": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "train_centerline_error_m": 4.529709940470639e-14,
+  "folded_clearance_to_z1_75_m": 0.6,
+  "nearest_camera_to_carriage_box_m": 0.371,
+  "cab_time": 29.375,
+  "cab_index": 0,
+  "nearest_camera_to_train_box_m": 9.06,
+  "nearest_camera_to_packet_box_m": 17.708,
+  "planted_pairs_count": 128,
+  "plant_error_meter": 0.0,
+  "ground_penetration_m": 0.0,
+  "fixed_instances": 19126,
+  "static_triangles": 15720,
+  "budget_samples": 31,
+  "sampled_peaks_instances_faces_billboards": [
+    6027,
+    72672,
+    590
+  ],
+  "zero_normal_corners": 0,
+  "method": "Traffic and camera transforms at 24 Hz. Carriage/rail/ship clearance estimates are conservative oriented-box minima. Plant error for hero 82-90s; not a world-wide collision solver."
+}

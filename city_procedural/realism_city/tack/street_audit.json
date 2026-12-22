@@ -1,0 +1,159 @@
+{
+  "source_hash": "e5c71e6e9d325c8b558306783b2460ca85f392195410391d614634f0b806119f",
+  "context": "Road triangles from bk_city.city_mesh m19 with ground.pave raised ribbons m24, supplied by cadastre.mount. Comparing against generated positions in CPU memory. Existing wet shader changes normals and reflection; no vertex displacement for wet cobbles. Contact check uses original rendered frame centres only, not interval end. No GPU. Reins test against horse sweep shells, not every bridle strap or cloth.",
+  "road_height": [
+    0.0,
+    0.0
+  ],
+  "kerb_height": [
+    0.1340000033378601,
+    0.1340000033378601
+  ],
+  "straight": {
+    "index": 0,
+    "gait_seconds": [
+      82.0,
+      89.95833333333333
+    ],
+    "frames": 192,
+    "rolling_rad_s_per_wheel": [
+      [
+        16.502808988759398,
+        16.502808988767242
+      ],
+      [
+        16.502808988759398,
+        16.502808988767242
+      ],
+      [
+        22.338403041818538,
+        22.33840304182942
+      ],
+      [
+        22.338403041818538,
+        22.33840304182942
+      ]
+    ],
+    "complete_wheel_patch": {
+      "points": 2304,
+      "road_count": 2304,
+      "curb_count": 0,
+      "worst_abs_z_mm": 0.0,
+      "kerb_min_m": 3.8420042724610255
+    },
+    "loaded_shoe_sole": {
+      "points": 2688,
+      "road_count": 2688,
+      "curb_count": 0,
+      "worst_abs_z_mm": 0.0,
+      "kerb_min_m": 4.536117557594736
+    },
+    "hoof_projected_over_street": {
+      "points": 10752,
+      "road_count": 10752,
+      "curb_count": 0,
+      "worst_abs_z_mm": 0.0,
+      "kerb_min_m": 4.536117557594736
+    },
+    "stance_peak_over_float32_vertices_mm": 0.0,
+    "max_fore_sole_minimum_m": 0.28434541139677105,
+    "max_fore_sole_centre_m": 0.34633560902582633,
+    "max_fore_coronet_m": 0.5367212614008492,
+    "max_hind_sole_minimum_m": 0.3047634646467443,
+    "highest_fore_lower_edge": {
+      "model_seconds": 82.20833333333333,
+      "leg": 2,
+      "sole_xyz_mean": [
+        -504.63966635296913,
+        244.10700000000014,
+        0.3367719262772642
+      ]
+    },
+    "elbow_pivot_peak_error_mm": 4.440892098500626e-13,
+    "rein_slack_m": [
+      0.08003468098313515,
+      0.10412394225540744
+    ],
+    "bit_centreline_peak_error_mm": 0.7359775280951844,
+    "bit_hoop_cross_section_radius_mm": 9.0,
+    "reins_vs_horse_body_centreline_intersections": {
+      "1": 0,
+      "2": 0
+    },
+    "min_lateral_hoof_to_narrowest_shaft_center_m": 0.14697959078604173,
+    "original_camera_to_nearest_lamp_xy_m": 4.908504892599286
+  },
+  "bend": {
+    "index": 55,
+    "gait_seconds": [
+      122.66666666666667,
+      126.625
+    ],
+    "frames": 96,
+    "rolling_rad_s_per_wheel": [
+      [
+        5.038214000744119,
+        5.306014470357695
+      ],
+      [
+        4.649127086369845,
+        4.834371954183553
+      ],
+      [
+        6.814128713691389,
+        7.125197729712454
+      ],
+      [
+        6.2278816970247135,
+        6.537966633169162
+      ]
+    ],
+    "complete_wheel_patch": {
+      "points": 1152,
+      "road_count": 1152,
+      "curb_count": 0,
+      "worst_abs_z_mm": 0.0,
+      "kerb_min_m": 0.8152631225087232
+    },
+    "loaded_shoe_sole": {
+      "points": 1960,
+      "road_count": 1960,
+      "curb_count": 0,
+      "worst_abs_z_mm": 0.0,
+      "kerb_min_m": 1.329189181293538
+    },
+    "hoof_projected_over_street": {
+      "points": 5376,
+      "road_count": 5376,
+      "curb_count": 0,
+      "worst_abs_z_mm": 0.0,
+      "kerb_min_m": 1.293814499043751
+    },
+    "stance_peak_over_float32_vertices_mm": 0.0,
+    "max_fore_sole_minimum_m": 0.13497194318859507,
+    "max_fore_sole_centre_m": 0.1962735092105222,
+    "max_fore_coronet_m": 0.38669554821738833,
+    "max_hind_sole_minimum_m": 0.15819681717127576,
+    "highest_fore_lower_edge": {
+      "model_seconds": 125.33333333333333,
+      "leg": 2,
+      "sole_xyz_mean": [
+        175.06402561418227,
+        408.14750178299937,
+        0.18642433983586043
+      ]
+    },
+    "elbow_pivot_peak_error_mm": 4.449557262054371e-13,
+    "rein_slack_m": [
+      0.07996328098685668,
+      0.10421790136851383
+    ],
+    "bit_centreline_peak_error_mm": 0.7359775280955174,
+    "bit_hoop_cross_section_radius_mm": 9.0,
+    "reins_vs_horse_body_centreline_intersections": {
+      "1": 0,
+      "2": 0
+    },
+    "min_lateral_hoof_to_narrowest_shaft_center_m": 0.06138609946957968
+  }
+}

@@ -1,0 +1,267 @@
+{
+ "window_duct": [
+  {
+   "a": [
+    -102.51,
+    408.102,
+    3.654
+   ],
+   "b": [
+    -102.51,
+    413.337,
+    3.654
+   ],
+   "fraction": null
+  },
+  {
+   "a": [
+    -102.51,
+    408.102,
+    4.451
+   ],
+   "b": [
+    -102.51,
+    413.337,
+    4.451
+   ],
+   "fraction": null
+  },
+  {
+   "a": [
+    -101.55,
+    408.102,
+    3.654
+   ],
+   "b": [
+    -101.55,
+    413.337,
+    3.654
+   ],
+   "fraction": null
+  },
+  {
+   "a": [
+    -101.55,
+    408.102,
+    4.451
+   ],
+   "b": [
+    -101.55,
+    413.337,
+    4.451
+   ],
+   "fraction": null
+  }
+ ],
+ "rays": {
+  "landing": {
+   "pan": {
+    "static_fraction": 0.125618,
+    "from_eye": [
+     -101.318,
+     403.498,
+     5.188
+    ],
+    "to": [
+     -96.263,
+     408.989,
+     4.529
+    ],
+    "door_samples": {
+     "0": null,
+     "0.18": null,
+     "0.45": null,
+     "0.62": null,
+     "0.74": null,
+     "0.95": null,
+     "1.34": null
+    }
+   },
+   "paper": {
+    "static_fraction": 0.615308,
+    "from_eye": [
+     -101.318,
+     403.498,
+     5.188
+    ],
+    "to": [
+     -100.286,
+     404.86,
+     4.466
+    ],
+    "door_samples": {
+     "0": null,
+     "0.18": null,
+     "0.45": null,
+     "0.62": null,
+     "0.74": null,
+     "0.95": null,
+     "1.34": null
+    }
+   },
+   "mug": {
+    "static_fraction": null,
+    "from_eye": [
+     -101.318,
+     403.498,
+     5.188
+    ],
+    "to": [
+     -98.044,
+     403.897,
+     4.383
+    ],
+    "door_samples": {
+     "0": 0.215945,
+     "0.18": 0.215945,
+     "0.45": 0.25818,
+     "0.62": 0.332728,
+     "0.74": null,
+     "0.95": null,
+     "1.34": null
+    }
+   }
+  },
+  "threshold": {
+   "pan": {
+    "static_fraction": null,
+    "from_eye": [
+     -100.147,
+     403.473,
+     5.188
+    ],
+    "to": [
+     -96.263,
+     408.989,
+     4.529
+    ]
+   },
+   "paper": {
+    "static_fraction": 0.644825,
+    "from_eye": [
+     -100.147,
+     403.473,
+     5.188
+    ],
+    "to": [
+     -100.286,
+     404.86,
+     4.466
+    ]
+   },
+   "mug": {
+    "static_fraction": null,
+    "from_eye": [
+     -100.147,
+     403.473,
+     5.188
+    ],
+    "to": [
+     -98.044,
+     403.897,
+     4.383
+    ]
+   }
+  },
+  "papers": {
+   "pan": {
+    "static_fraction": null,
+    "from_eye": [
+     -99.534,
+     405.0,
+     5.188
+    ],
+    "to": [
+     -96.263,
+     408.989,
+     4.529
+    ]
+   },
+   "paper": {
+    "static_fraction": null,
+    "from_eye": [
+     -99.534,
+     405.0,
+     5.188
+    ],
+    "to": [
+     -100.286,
+     404.86,
+     4.466
+    ]
+   },
+   "mug": {
+    "static_fraction": null,
+    "from_eye": [
+     -99.534,
+     405.0,
+     5.188
+    ],
+    "to": [
+     -98.044,
+     403.897,
+     4.383
+    ]
+   }
+  },
+  "supper": {
+   "pan": {
+    "static_fraction": null,
+    "from_eye": [
+     -97.722,
+     404.968,
+     5.188
+    ],
+    "to": [
+     -96.263,
+     408.989,
+     4.529
+    ]
+   },
+   "paper": {
+    "static_fraction": null,
+    "from_eye": [
+     -97.722,
+     404.968,
+     5.188
+    ],
+    "to": [
+     -100.286,
+     404.86,
+     4.466
+    ]
+   },
+   "mug": {
+    "static_fraction": null,
+    "from_eye": [
+     -97.722,
+     404.968,
+     5.188
+    ],
+    "to": [
+     -98.044,
+     403.897,
+     4.383
+    ]
+   }
+  }
+ },
+ "textiles": {
+  "curtain_peak_displacement_m": 0.09850245714187622,
+  "cloth_pins_max_displacement_m": 0.0,
+  "wait_vs_door_obbs_min_m": 0.6993412785976217
+ },
+ "support": {
+  "method": "0.084m max tread samples, nearest upper support between +/- 0.175m from designed feet; inside private plot only.",
+  "samples": 355,
+  "largest_offset": [
+   0.10750005000000001,
+   [
+    -101.38913,
+    407.02988,
+    2.0975
+   ]
+  ],
+  "missing": []
+ }
+}

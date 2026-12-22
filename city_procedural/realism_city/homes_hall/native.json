@@ -1,0 +1,46 @@
+{
+ "native-00.jpg": {
+  "width": 3840,
+  "height": 2160,
+  "sha256": "13f231865e18aedf94c32ecdfbf144040846331de3c442ebf59813f7436f73f9",
+  "crop": [
+   1173,
+   804,
+   1821,
+   1182
+  ]
+ },
+ "native-01.jpg": {
+  "width": 3840,
+  "height": 2160,
+  "sha256": "e1211d5063e806bba8d4d446e822d5aea746acd735fb82301013e5891349815a",
+  "crop": [
+   1711,
+   1288,
+   2359,
+   1666
+  ]
+ },
+ "native-02.jpg": {
+  "width": 3840,
+  "height": 2160,
+  "sha256": "398cd62db74dffe9df5c08adb589fdda53eaed64266c6b115d879940aee75e3f",
+  "crop": [
+   1442,
+   843,
+   2090,
+   1221
+  ]
+ },
+ "native-03.jpg": {
+  "width": 3840,
+  "height": 2160,
+  "sha256": "cfe5b8f5a0f146dfb441951a249031a71e4a7bfa1950fe2546d71ad7593dc2e5",
+  "crop": [
+   1135,
+   906,
+   1783,
+   1284
+  ]
+ }
+}

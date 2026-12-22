@@ -1,0 +1,43 @@
+# 使用许可声明 / License Notice
+
+版权所有 (c) 2026 `canace-bot`  
+Copyright (c) 2026 `canace-bot`
+
+---
+
+## 中文简要说明（优先阅读）
+
+本仓库中**由作者原创制作**的三维场景（`.blend`）、程序化城市建模代码、动作适配与渲染脚本、数字绘景提示词及配套文档，采用类似 **CC BY-NC 4.0（署名-非商业性使用 4.0 国际）** 的授权条款发布：
+
+1. **允许使用**：你可以自由下载、学习、使用、修改及二次分享本仓库中的原创资产，用于个人学习、研究、同人非商业创作、技术展示等非商业用途。
+2. **必须署名**：无论以何种形式使用、修改或再分发本仓库中的原创资产，**请标明出处**（包括作者署名及本仓库链接），并注明是否进行了修改。
+3. **商用须授权**：**任何商业用途均需事先获得作者本人的书面授权**。商业用途包括但不限于：直接或间接售卖模型/贴图/源码、用于收费产品/游戏/影视/广告/课程、付费委托项目或任何以营利为目的的使用。
+4. **适用范围与第三方素材**：
+   - 本声明**仅适用于作者原创部分**。仓库内包含的第三方开源/公共领域/CC 授权素材（如 Poly Haven、Friesian Horse、CMU 动作捕捉数据、MakeHuman MPFB 基础网格、Freesound 录音及 SIL OFL 字体）各自继续适用其原始许可协议，详见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
+   - 本项目灵感取材于爱潜水的乌贼所著小说《诡秘之主》中的城市设定（贝克兰德）。原著名称、设定及相关知识产权归原作者及原权利方所有。本项目为独立非商业同人三维创作，不代表原著方授权或背书。
+5. **免责声明**：本仓库所有资产均按“现状（AS IS）”提供，不附带任何明示或默示的担保（包括适销性、特定用途适用性及不侵权担保）。在任何情况下，作者均不对因使用或无法使用本仓库内容而产生的任何直接或间接损失承担责任。
+
+---
+
+## English Summary (CC BY-NC 4.0 Style Terms)
+
+All **original works created by the repository author** in this repository—including Blender scene assemblies (`.blend`), procedural city generation code, animation/rendering scripts, matte-painting prompts, and original documentation—are licensed for **non-commercial use with attribution only**:
+
+1. **Free to Use (Non-Commercial)**: You may download, study, copy, modify, adapt, and redistribute the author's original assets for non-commercial purposes (such as learning, research, fan works, and personal demos).
+2. **Attribution Required**: You **must give appropriate credit** to the author, provide a link to this repository, and indicate if changes were made. Do not suggest that the author endorses you or your use.
+3. **Commercial Use Requires Authorization**: **You may NOT use the author's original assets for commercial purposes without prior explicit written permission from the author.** Commercial use includes selling assets, using them in paid products, commercial games, films, advertisements, paid courses, or commissioned profit-oriented work.
+4. **Third-Party Assets & Original IP**:
+   - Third-party assets included in this repository remain under their respective original licenses (CC0, CC BY 4.0, SIL OFL 1.1, CMU Mocap terms, etc.). See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for full notices and attribution requirements.
+   - This is an independent, non-commercial fan-made 3D project inspired by the fictional city of Backlund from *Lord of the Mysteries* (by Cuttlefish That Loves Diving). All rights to the original novel IP belong to their respective owners. No official authorization or endorsement is implied.
+5. **Disclaimer**: THE WORKS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THESE WORKS.
+
+---
+
+### 署名参考格式 / Suggested Attribution Format
+
+```text
+Backlund 3D Assets (贝克兰德三维城市建模与可复用资产)
+Author: canace-bot
+Source: https://github.com/canace-bot/Backlund-3D-Assets
+License: Attribution-NonCommercial (Commercial use requires author permission)
+```

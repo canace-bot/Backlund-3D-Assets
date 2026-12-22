@@ -1,0 +1,182 @@
+{
+  "01a-rain-above-the-city": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "02a-lighter-wake": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "02b-paddle-and-throttle": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "02c-river-horn": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "03a-rail-pressure": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "03b-platform-and-bogies": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "04a-gate-and-fire": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "04b-thresholds-and-brush": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "04c-trades-and-stairs": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "04d-one-table": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "04e-avenue-rain": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "04f-avenue-wheels": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "05a-nave": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "05b-flying-buttress": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "06a-street-through-glass": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "06b-Minsk": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "06c-shared-door": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "06d-cast-iron-and-paper": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "06e-unmarked": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "07a-brick-and-water": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "07b-borrowed-daylight": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "08a-intermittent-foundry": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "09a-bend-and-coal": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "09b-gas-mantle": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "09c-wing-flock": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "10a-river-and-vault": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "10b-ferry-ring": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "11a-dock-air": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "11b-rope-and-winch": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "11c-clerk-and-handcart": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "11d-brake-wheels-and-shed": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "12a-under-hire": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "13a-roof-air": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "14a-escapement": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "14b-tower-bell": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "15a-shadow-air": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "16a-rain-returns": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "M1-glass-breath": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "M2-iron-pulse": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "M3-two-sides-of-linen": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "M4-paper-round": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "M5-borrowed-fire": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "M6-through-the-arch": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "M7-under-hire": {
+    "offset_frames": 0,
+    "db": 0.0
+  },
+  "M8-cinders": {
+    "offset_frames": 0,
+    "db": 0.0
+  }
+}

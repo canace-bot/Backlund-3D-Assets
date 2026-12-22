@@ -1,0 +1,202 @@
+{
+  "case": "CPU only, no renderer or footage changes. All R1 clock samples, geometric buffer checks; assembly A/B at selected instants.",
+  "sha256": "5aae7fe8b7ba13184903de3b528495fb368f4ea7ea106cfadd908211e76fc70e",
+  "source_speed_m_s": 21.3374881370793,
+  "omega": 25.371567344921882,
+  "pitch_ms": 15.47791968702804,
+  "active_frames": 252,
+  "passive_platform_frames": 60,
+  "per_frame_alpha_rows": 161280,
+  "shadow_rows": 1728,
+  "outer_margin_world_min_m": 0.11496759962719205,
+  "max_phase_residual_rad": 5.685084662844708e-14,
+  "assembly": [
+    {
+      "t": 8.01,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 48,
+      "glass_vertices": 216
+    },
+    {
+      "t": 9.301666666666666,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 48,
+      "glass_vertices": 216
+    },
+    {
+      "t": 9.551666666666666,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 48,
+      "glass_vertices": 216
+    },
+    {
+      "t": 10.218333333333334,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 48,
+      "glass_vertices": 216
+    },
+    {
+      "t": 10.468333333333334,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 48,
+      "glass_vertices": 216
+    },
+    {
+      "t": 10.51,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 0,
+      "glass_vertices": 0
+    },
+    {
+      "t": 12.968333333333334,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 0,
+      "glass_vertices": 0
+    },
+    {
+      "t": 16.0,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 48,
+      "glass_vertices": 216
+    },
+    {
+      "t": 20.125,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 48,
+      "glass_vertices": 324
+    },
+    {
+      "t": 20.375,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 48,
+      "glass_vertices": 378
+    },
+    {
+      "t": 21.208333333333332,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 48,
+      "glass_vertices": 432
+    },
+    {
+      "t": 23.958333333333332,
+      "camera": 3,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 48,
+      "glass_vertices": 324
+    },
+    {
+      "t": 8.01,
+      "camera": 2,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 0,
+      "glass_vertices": 0
+    },
+    {
+      "t": 9.25,
+      "camera": 2,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 0,
+      "glass_vertices": 0
+    },
+    {
+      "t": 10.51,
+      "camera": 2,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 0,
+      "glass_vertices": 0
+    },
+    {
+      "t": 15.99,
+      "camera": 2,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 0,
+      "glass_vertices": 0
+    },
+    {
+      "t": 24.0,
+      "camera": 4,
+      "primitive_match": true,
+      "raw_multiset_glass_fog_match": true,
+      "boxes_removed": 0,
+      "glass_vertices": 0
+    }
+  ],
+  "comparison": [
+    {
+      "ms": 0.0,
+      "shutter_deg": 0.0,
+      "sweep_deg": 0.0,
+      "pattern_pct": 100.0,
+      "on_time_ratio": 1.0,
+      "contrast": 1.0,
+      "projected_alpha_mean": 0.3762624853523799,
+      "projected_alpha_mean_delta_pct": 0.0,
+      "raster_pattern_pct": 100.0,
+      "exterior_pixels": 0
+    },
+    {
+      "ms": 12.0,
+      "shutter_deg": 103.68,
+      "sweep_deg": 17.444204741951562,
+      "pattern_pct": 26.63472589107357,
+      "on_time_ratio": 0.9999572908521857,
+      "contrast": 0.2898266405856702,
+      "projected_alpha_mean": 0.3772984743118286,
+      "projected_alpha_mean_delta_pct": 0.27533676616164904,
+      "raster_pattern_pct": 26.65605874623557,
+      "exterior_pixels": 0
+    },
+    {
+      "ms": 12.5,
+      "shutter_deg": 108.0,
+      "sweep_deg": 18.171046606199546,
+      "pattern_pct": 22.398951070185095,
+      "on_time_ratio": 0.9999572910128978,
+      "contrast": 0.23823357496224323,
+      "projected_alpha_mean": 0.3772897720336914,
+      "projected_alpha_mean_delta_pct": 0.27302394506576455,
+      "raster_pattern_pct": 22.414853537315395,
+      "exterior_pixels": 0
+    },
+    {
+      "ms": 13.0,
+      "shutter_deg": 112.32,
+      "sweep_deg": 18.897888470447526,
+      "pattern_pct": 18.267371195978573,
+      "on_time_ratio": 0.9999572927866854,
+      "contrast": 0.19060920669446468,
+      "projected_alpha_mean": 0.37730059027671814,
+      "projected_alpha_mean_delta_pct": 0.27589913019525625,
+      "raster_pattern_pct": 18.283651928761362,
+      "exterior_pixels": 0
+    }
+  ],
+  "diagnostic": "Synthetic linear-light study, 16th angular harmonic at the actual stage speed, sampled at 36 wood-free radial slices and compared with a raster of the alpha mesh. Orthographic +Y side; crank, rim and rod shown schematically. Not GPU footage or perceptual acceptance."
+}

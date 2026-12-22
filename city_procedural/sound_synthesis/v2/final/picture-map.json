@@ -1,0 +1,337 @@
+{
+  "seconds": 159.0,
+  "frames": 3816,
+  "fps": 24,
+  "boundaries": [
+    0,
+    10,
+    21,
+    32,
+    43,
+    51,
+    64,
+    78,
+    87,
+    96,
+    105,
+    116,
+    126,
+    135,
+    144,
+    149,
+    159
+  ],
+  "design": "16 movements; intercut neighbourhood inserts. Source-clock IDs are world animation, not footage.",
+  "pieces": [
+    {
+      "beat": 1,
+      "name": "the red witness",
+      "start": 0,
+      "end": 10,
+      "first": 0,
+      "last": 240,
+      "t0": 0,
+      "t1": 8
+    },
+    {
+      "beat": 2,
+      "name": "waterline",
+      "start": 10,
+      "end": 21,
+      "first": 240,
+      "last": 504,
+      "t0": 8,
+      "t1": 16
+    },
+    {
+      "beat": 3,
+      "name": "arrival",
+      "start": 21,
+      "end": 24.25,
+      "first": 504,
+      "last": 582,
+      "t0": 8.34,
+      "t1": 11.59
+    },
+    {
+      "beat": 3,
+      "name": "two whistles",
+      "start": 24.25,
+      "end": 32,
+      "first": 582,
+      "last": 768,
+      "t0": 16,
+      "t1": 24
+    },
+    {
+      "beat": 4,
+      "name": "the broad avenue",
+      "start": 32,
+      "end": 36,
+      "first": 768,
+      "last": 864,
+      "t0": 27.6,
+      "t1": 31.99
+    },
+    {
+      "beat": 4,
+      "name": "a private arrival",
+      "start": 36,
+      "end": 40.5,
+      "first": 864,
+      "last": 972,
+      "t0": 25.2,
+      "t1": 29.7
+    },
+    {
+      "beat": 4,
+      "name": "the side bell",
+      "start": 40.5,
+      "end": 43,
+      "first": 972,
+      "last": 1032,
+      "t0": 28.83,
+      "t1": 31.33
+    },
+    {
+      "beat": 5,
+      "name": "flying buttresses",
+      "start": 43,
+      "end": 51,
+      "first": 1032,
+      "last": 1224,
+      "t0": 32,
+      "t1": 40
+    },
+    {
+      "beat": 6,
+      "name": "a letter for the house",
+      "start": 51,
+      "end": 53.75,
+      "first": 1224,
+      "last": 1290,
+      "t0": 26.15,
+      "t1": 28.9
+    },
+    {
+      "beat": 6,
+      "name": "the furnished let",
+      "start": 53.75,
+      "end": 57.25,
+      "first": 1290,
+      "last": 1374,
+      "t0": 26,
+      "t1": 29.5
+    },
+    {
+      "beat": 6,
+      "name": "vacant chair",
+      "start": 57.25,
+      "end": 59.5,
+      "first": 1374,
+      "last": 1428,
+      "t0": 29.5,
+      "t1": 31.75
+    },
+    {
+      "beat": 6,
+      "name": "unmarked threshold",
+      "start": 59.5,
+      "end": 64,
+      "first": 1428,
+      "last": 1536,
+      "t0": 41.5,
+      "t1": 46
+    },
+    {
+      "beat": 7,
+      "name": "across the East",
+      "start": 64,
+      "end": 69,
+      "first": 1536,
+      "last": 1656,
+      "t0": 47.05,
+      "t1": 52.05
+    },
+    {
+      "beat": 7,
+      "name": "borrowed daylight",
+      "start": 69,
+      "end": 72,
+      "first": 1656,
+      "last": 1728,
+      "t0": 48.05,
+      "t1": 51.05
+    },
+    {
+      "beat": 7,
+      "name": "shared water",
+      "start": 72,
+      "end": 75.5,
+      "first": 1728,
+      "last": 1812,
+      "t0": 48.35,
+      "t1": 51.85
+    },
+    {
+      "beat": 7,
+      "name": "the red selvedge",
+      "start": 75.5,
+      "end": 78,
+      "first": 1812,
+      "last": 1872,
+      "t0": 49.16,
+      "t1": 51.66
+    },
+    {
+      "beat": 8,
+      "name": "foundry",
+      "start": 78,
+      "end": 87,
+      "first": 1872,
+      "last": 2088,
+      "t0": 54,
+      "t1": 62
+    },
+    {
+      "beat": 9,
+      "name": "the fuel merchant",
+      "start": 87,
+      "end": 89,
+      "first": 2088,
+      "last": 2136,
+      "t0": 49.01,
+      "t1": 51.01
+    },
+    {
+      "beat": 9,
+      "name": "gas and black wings",
+      "start": 89,
+      "end": 96,
+      "first": 2136,
+      "last": 2304,
+      "t0": 62,
+      "t1": 68
+    },
+    {
+      "beat": 10,
+      "name": "an arch overhead",
+      "start": 96,
+      "end": 102,
+      "first": 2304,
+      "last": 2448,
+      "t0": 68,
+      "t1": 74.25
+    },
+    {
+      "beat": 10,
+      "name": "two ways across",
+      "start": 102,
+      "end": 105,
+      "first": 2448,
+      "last": 2520,
+      "t0": 71.046,
+      "t1": 74.046
+    },
+    {
+      "beat": 11,
+      "name": "cranes",
+      "start": 105,
+      "end": 108,
+      "first": 2520,
+      "last": 2592,
+      "t0": 77.27,
+      "t1": 81.56
+    },
+    {
+      "beat": 11,
+      "name": "end of shift",
+      "start": 108,
+      "end": 111,
+      "first": 2592,
+      "last": 2664,
+      "t0": 77.16,
+      "t1": 80.16
+    },
+    {
+      "beat": 11,
+      "name": "freight trolley",
+      "start": 111,
+      "end": 114,
+      "first": 2664,
+      "last": 2736,
+      "t0": 77.61,
+      "t1": 80.61
+    },
+    {
+      "beat": 11,
+      "name": "under the tea",
+      "start": 114,
+      "end": 116,
+      "first": 2736,
+      "last": 2784,
+      "t0": 28.69,
+      "t1": 30.69
+    },
+    {
+      "beat": 12,
+      "name": "under hire",
+      "start": 116,
+      "end": 118,
+      "first": 2784,
+      "last": 2832,
+      "t0": 9.03,
+      "t1": 11.03
+    },
+    {
+      "beat": 12,
+      "name": "wet road",
+      "start": 118,
+      "end": 126,
+      "first": 2832,
+      "last": 3024,
+      "t0": 82,
+      "t1": 90
+    },
+    {
+      "beat": 13,
+      "name": "north spires",
+      "start": 126,
+      "end": 135,
+      "first": 3024,
+      "last": 3240,
+      "t0": 90,
+      "t1": 98
+    },
+    {
+      "beat": 14,
+      "name": "clockwise",
+      "start": 135,
+      "end": 144,
+      "first": 3240,
+      "last": 3456,
+      "t0": 98,
+      "t1": 106
+    },
+    {
+      "beat": 15,
+      "name": "pressure in cloud",
+      "start": 144,
+      "end": 149,
+      "first": 3456,
+      "last": 3576,
+      "t0": 106,
+      "t1": 113
+    },
+    {
+      "beat": 16,
+      "name": "city beneath the moon",
+      "start": 149,
+      "end": 159,
+      "first": 3576,
+      "last": 3816,
+      "t0": 113,
+      "t1": 120
+    }
+  ]
+}

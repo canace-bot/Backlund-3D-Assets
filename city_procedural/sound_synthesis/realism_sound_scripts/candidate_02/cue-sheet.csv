@@ -1,0 +1,353 @@
+﻿seconds,nearest_frame_zero_based,sample_zero_based,bus,clip,event
+0.0,0,0,Music,M1-glass-breath,bow 40
+0.69,17,33120,Music,M1-glass-breath,felt 52
+1.533,37,73584,Music,M1-glass-breath,bow 47
+2.414,58,115872,Music,M1-glass-breath,felt 59
+3.093,74,148464,Music,M1-glass-breath,felt 60
+4.01,96,192480,Music,M1-glass-breath,bow 55~54
+4.741,114,227568,Music,M1-glass-breath,reed 59
+5.876,141,282048,Music,M1-glass-breath,bow 36
+6.641,159,318768,Music,M1-glass-breath,felt 48
+7.371,177,353808,Music,M1-glass-breath,felt 55
+7.981,192,383088,Music,M1-glass-breath,bow 52~50
+8.501,204,408048,Music,M1-glass-breath,felt 64
+8.61,207,413280,Music,M1-glass-breath,reed 57
+10.85,260,520800,Music,M1-glass-breath,bow 35
+11.49,276,551520,Music,M1-glass-breath,felt 47
+12.091,290,580368,Music,M1-glass-breath,reed 54
+12.42,298,596160,Music,M1-glass-breath,felt 54
+14.875,357,714000,SFX,02c-river-horn,river whistle
+16.6,398,796800,Music,M1-glass-breath,bow 31
+17.31,415,830880,Music,M1-glass-breath,bow 38
+17.41,418,835680,SFX,02c-river-horn,valve opens
+17.547,421,842256,Music,M1-glass-breath,felt 55
+18.21,437,874080,Music,M1-glass-breath,felt 52
+18.93,454,908640,Music,M2-iron-pulse,pizz 40
+19.34,464,928320,Music,M2-iron-pulse,felt 40
+19.46,467,934080,Music,M2-iron-pulse,bow 40
+19.58,470,939840,Music,M2-iron-pulse,pizz 47
+20.15,484,967200,Music,M2-iron-pulse,pizz 48
+20.18,484,968640,Foley,03b-platform-and-bogies,coal draught
+21.0,504,1008000,SFX,03a-rail-pressure,valve opens
+21.58,518,1035840,Music,M2-iron-pulse,bow 47
+21.9,526,1051200,Music,M2-iron-pulse,pizz 40
+22.398,538,1075104,Music,M2-iron-pulse,felt 47
+22.63,543,1086240,Music,M2-iron-pulse,reed 55
+22.66,544,1087680,Music,M2-iron-pulse,pizz 35
+22.88,549,1098240,Music,M2-iron-pulse,bow 36
+23.091,554,1108368,Music,M2-iron-pulse,felt 48
+23.77,570,1140960,SFX,03a-rail-pressure,valve opens
+24.25,582,1164000,Foley,03b-platform-and-bogies,far platform coupling
+24.28,583,1165440,Music,M2-iron-pulse,felt 55
+24.674,592,1184352,Music,M2-iron-pulse,pizz 36
+25.12,603,1205760,Music,M2-iron-pulse,pizz 43
+25.6,614,1228800,SFX,03a-rail-pressure,rail whistle
+27.02,648,1296960,Music,M2-iron-pulse,bow 35
+27.63,663,1326240,SFX,03a-rail-pressure,rail whistle
+28.89,693,1386720,Music,M2-iron-pulse,pizz 35
+29.54,709,1417920,Music,M2-iron-pulse,bow 40
+29.71,713,1426080,Music,M2-iron-pulse,pizz 40
+30.187,724,1448976,Music,M2-iron-pulse,felt 52
+30.3,727,1454400,SFX,03a-rail-pressure,valve opens
+30.31,727,1454880,Music,M2-iron-pulse,pizz 47
+30.63,735,1470240,Music,M2-iron-pulse,pizz 48
+30.68,736,1472640,Music,M2-iron-pulse,reed 59
+30.96,743,1486080,Music,M2-iron-pulse,bow 55~54
+31.07,746,1491360,Music,M2-iron-pulse,felt 59
+31.634,759,1518432,Music,M2-iron-pulse,pizz 43
+31.72,761,1522560,Music,M2-iron-pulse,felt 60
+32.061,769,1538928,Music,M2-iron-pulse,pizz 47
+32.59,782,1564320,Music,M2-iron-pulse,pizz 50
+32.956,791,1581888,Foley,04f-avenue-wheels,wet carriage 5.62 m/s
+33.17,796,1592160,Music,M2-iron-pulse,pizz 43
+33.197,797,1593456,Music,M2-iron-pulse,bow 43
+34.181,820,1640688,Music,M2-iron-pulse,felt 55
+34.37,825,1649760,Music,M2-iron-pulse,bow 50~52
+35.58,854,1707840,Music,M2-iron-pulse,reed 66
+35.604,854,1708992,Music,M2-iron-pulse,felt 59
+36.061,865,1730928,Foley,04f-avenue-wheels,wet carriage 4.27 m/s
+36.316,872,1743168,Music,M2-iron-pulse,felt 62
+37.74,906,1811520,Music,M3-two-sides-of-linen,bow 48
+38.283,919,1837584,Music,M3-two-sides-of-linen,felt 55
+38.297,919,1838256,Music,M3-two-sides-of-linen,felt 64
+38.53,925,1849440,Music,M3-two-sides-of-linen,reed 67
+39.156,940,1879488,Music,M3-two-sides-of-linen,bow 55~52
+39.48,948,1895040,Foley,04b-thresholds-and-brush,waiting carriage
+39.814,956,1911072,Music,M3-two-sides-of-linen,felt 71
+40.742,978,1955616,Music,M3-two-sides-of-linen,felt 72
+41.373,993,1985904,Foley,04b-thresholds-and-brush,compressed runner pile
+41.889,1005,2010672,Foley,04b-thresholds-and-brush,bristle over primed linen
+41.896,1006,2011008,Foley,04b-thresholds-and-brush,compressed runner pile
+42.119,1011,2021712,Music,M3-two-sides-of-linen,bow 45
+42.402,1018,2035296,Music,M3-two-sides-of-linen,felt 52
+42.419,1018,2036112,Foley,04b-thresholds-and-brush,compressed runner pile
+42.54,1021,2041920,Music,M3-two-sides-of-linen,reed 64
+42.717,1025,2050416,Foley,04b-thresholds-and-brush,bristle over primed linen
+43.12,1035,2069760,Foley,04b-thresholds-and-brush,bristle over primed linen
+43.297,1039,2078256,Music,M3-two-sides-of-linen,felt 59
+43.98,1056,2111040,Foley,04b-thresholds-and-brush,bristle over primed linen
+44.203,1061,2121744,Music,M3-two-sides-of-linen,felt 60
+44.47,1067,2134560,Foley,04b-thresholds-and-brush,brush against jar
+45.768,1098,2196864,Foley,04c-trades-and-stairs,bell pull cord
+45.9,1102,2203200,Foley,04c-trades-and-stairs,servants bell
+46.43,1114,2228640,Music,M3-two-sides-of-linen,bow 35
+46.828,1124,2247744,Music,M3-two-sides-of-linen,felt 47
+47.2,1133,2265600,Foley,04c-trades-and-stairs,first timber step
+48.064,1154,2307072,Music,M3-two-sides-of-linen,felt 54
+49.07,1178,2355360,Music,M3-two-sides-of-linen,bow 36
+49.08,1178,2355840,Foley,04d-one-table,linen
+49.237,1182,2363376,Music,M3-two-sides-of-linen,felt 48
+49.298,1183,2366304,Music,M3-two-sides-of-linen,felt 55
+49.672,1192,2384256,Foley,04d-one-table,porcelain
+50.12,1203,2405760,Music,M3-two-sides-of-linen,bow 43
+50.37,1209,2417760,Foley,04d-one-table,cover travels
+50.72,1217,2434560,Foley,04d-one-table,same cover across cut
+51.034,1225,2449632,Foley,04d-one-table,same cover across cut
+51.72,1241,2482560,Music,M3-two-sides-of-linen,felt 64
+52.86,1269,2537280,Music,M3-two-sides-of-linen,bow 40
+53.061,1273,2546928,Music,M3-two-sides-of-linen,felt 40
+53.097,1274,2548656,Music,M3-two-sides-of-linen,felt 47
+53.14,1275,2550720,Music,M3-two-sides-of-linen,reed 52
+53.272375,1279,2557074,Foley,05a-nave,distant nave steps
+53.43,1282,2564640,Music,M3-two-sides-of-linen,bow 47~48
+54.07,1298,2595360,Music,M3-two-sides-of-linen,reed 59
+54.321,1304,2607408,Music,M3-two-sides-of-linen,bow 55~54
+56.374,1353,2705952,Music,M3-two-sides-of-linen,reed 64
+56.446,1355,2709408,Foley,05a-nave,clasp inside arcade
+58.698,1409,2817504,Music,M3-two-sides-of-linen,felt 59
+59.657,1432,2863536,Music,M3-two-sides-of-linen,felt 60
+60.83,1460,2919840,Music,M4-paper-round,bow 40
+61.034,1465,2929632,Music,M4-paper-round,felt 52
+62.73,1506,3011040,Foley,06b-Minsk,wrought iron
+62.89,1509,3018720,Music,M4-paper-round,felt 59
+63.43,1522,3044640,Music,M4-paper-round,felt 60
+63.61,1527,3053280,Music,M4-paper-round,bow 48
+63.77,1530,3060960,Music,M4-paper-round,reed 55
+64.20364583333334,1541,3081775,Foley,06b-Minsk,Minsk stair
+65.317,1568,3135216,Music,M4-paper-round,bow 52~50
+66.614,1599,3197472,Music,M4-paper-round,felt 55
+66.683,1600,3200784,Music,M4-paper-round,felt 64
+66.814,1604,3207072,Foley,06b-Minsk,napkin
+67.01,1608,3216480,Music,M4-paper-round,reed 59
+67.53,1621,3241440,Music,M4-paper-round,felt 62
+68.1,1634,3268800,Foley,06b-Minsk,breakfast
+68.841,1652,3304368,Music,M4-paper-round,felt 59
+69.56,1669,3338880,Music,M4-paper-round,bow 35
+70.18,1684,3368640,Foley,06c-shared-door,shared landing thumb-latch
+70.343,1688,3376464,Foley,06c-shared-door,wood over threshold
+71.514,1716,3432672,Foley,06c-shared-door,stopped leaf
+71.84,1724,3448320,Music,M4-paper-round,felt 47
+72.419,1738,3476112,Music,M4-paper-round,bow 42
+72.6,1742,3484800,Foley,06d-cast-iron-and-paper,cast iron stove
+73.214,1757,3514272,Music,M4-paper-round,felt 54
+73.86,1773,3545280,Music,M4-paper-round,reed 59
+74.11,1779,3557280,Music,M4-paper-round,bow 43
+74.42,1786,3572160,Music,M4-paper-round,felt 55
+75.005,1800,3600240,Music,M4-paper-round,pizz 47
+75.32,1808,3615360,Music,M4-paper-round,pizz 48
+75.9,1822,3643200,Foley,06d-cast-iron-and-paper,paper edge
+77.14,1851,3702720,Music,M4-paper-round,bow 35
+77.143,1851,3702864,Music,M4-paper-round,felt 54
+77.47,1859,3718560,Foley,06d-cast-iron-and-paper,pencil touches desk
+77.86,1869,3737280,Music,M4-paper-round,pizz 47
+78.471,1883,3766608,Music,M4-paper-round,felt 47
+79.39,1905,3810720,Music,M4-paper-round,reed 56
+79.538,1909,3817824,Music,M4-paper-round,felt 50
+80.12,1923,3845760,Music,M4-paper-round,bow 38~41
+80.337,1928,3856176,Music,M4-paper-round,felt 53
+82.076,1970,3939648,Music,M4-paper-round,felt 52
+83.2,1997,3993600,Foley,06e-unmarked,bolt
+83.91,2014,4027680,Music,M5-borrowed-fire,bow 40
+84.199,2021,4041552,Music,M5-borrowed-fire,felt 40
+84.51,2028,4056480,Music,M5-borrowed-fire,reed 52
+86.008,2064,4128384,Music,M5-borrowed-fire,felt 47
+86.09,2066,4132320,Music,M5-borrowed-fire,bow 47~48
+86.619,2079,4157712,Music,M5-borrowed-fire,felt 48
+87.2,2093,4185600,Foley,07b-borrowed-daylight,puddle
+88.65,2128,4255200,Music,M5-borrowed-fire,bow 43
+89.217,2141,4282416,Music,M5-borrowed-fire,felt 43
+89.49,2148,4295520,Music,M5-borrowed-fire,reed 54
+89.74,2154,4307520,Foley,07b-borrowed-daylight,barrow at passage mouth
+90.478,2171,4342944,Music,M5-borrowed-fire,felt 50
+91.008,2184,4368384,Music,M5-borrowed-fire,bow 38
+92.7,2225,4449600,Foley,07b-borrowed-daylight,washboard
+93.36,2241,4481280,Music,M5-borrowed-fire,bow 35
+93.91,2254,4507680,Music,M5-borrowed-fire,reed 53
+93.992,2256,4511616,Music,M5-borrowed-fire,felt 47
+95.278,2287,4573344,Music,M5-borrowed-fire,bow 36
+95.821,2300,4599408,Music,M5-borrowed-fire,felt 48
+96.03,2305,4609440,Music,M5-borrowed-fire,bow 48~47
+96.043,2305,4610064,Music,M5-borrowed-fire,reed 52
+96.757,2322,4644336,Foley,07b-borrowed-daylight,linen pulled tight
+97.404,2338,4675392,Music,M5-borrowed-fire,felt 52
+97.9,2350,4699200,Music,M5-borrowed-fire,pizz 47
+98.435,2362,4724880,Music,M5-borrowed-fire,pizz 48
+98.966,2375,4750368,Music,M5-borrowed-fire,bow 35
+99.118,2379,4757664,Music,M5-borrowed-fire,pizz 35
+99.16,2380,4759680,Music,M5-borrowed-fire,felt 35
+99.64,2391,4782720,SFX,08a-intermittent-foundry,valve opens
+99.81,2395,4790880,Music,M5-borrowed-fire,pizz 42
+100.18,2404,4808640,Music,M5-borrowed-fire,pizz 43
+101.046,2425,4850208,Music,M5-borrowed-fire,reed 50
+101.237,2430,4859376,Music,M5-borrowed-fire,pizz 35
+101.44,2435,4869120,SFX,08a-intermittent-foundry,valve opens
+101.88,2445,4890240,Music,M5-borrowed-fire,bow 38~40
+101.96,2447,4894080,SFX,08a-intermittent-foundry,valve opens
+101.966,2447,4894368,Music,M5-borrowed-fire,pizz 38
+103.035,2473,4945680,Music,M5-borrowed-fire,pizz 47
+103.732,2490,4979136,Music,M5-borrowed-fire,pizz 48
+104.226,2501,5002848,Music,M5-borrowed-fire,felt 35
+104.28,2503,5005440,Music,M5-borrowed-fire,bow 35
+104.33,2504,5007840,SFX,08a-intermittent-foundry,valve opens
+105.164,2524,5047872,Music,M5-borrowed-fire,pizz 35
+106.15,2548,5095200,SFX,08a-intermittent-foundry,valve opens
+106.211,2549,5098128,Music,M5-borrowed-fire,pizz 42
+106.91,2566,5131680,Music,M5-borrowed-fire,pizz 43
+107.12,2571,5141760,SFX,08a-intermittent-foundry,valve opens
+107.29,2575,5149920,Music,M5-borrowed-fire,pizz 47
+107.74,2586,5171520,Music,M5-borrowed-fire,bow 40
+108.01,2592,5184480,Foley,09a-bend-and-coal,wet carriage 4.27 m/s
+108.13,2595,5190240,Music,M5-borrowed-fire,reed 52
+108.432,2602,5204736,Music,M5-borrowed-fire,felt 47
+109.48,2628,5255040,Music,M5-borrowed-fire,felt 54
+109.664,2632,5263872,Music,M5-borrowed-fire,bow 47
+110.751,2658,5316048,Music,M5-borrowed-fire,felt 55
+110.88,2661,5322240,Foley,09a-bend-and-coal,sacking
+111.29,2671,5341920,Foley,09a-bend-and-coal,coal shifts
+112.092,2690,5380416,Music,M5-borrowed-fire,reed 59
+112.159,2692,5383632,Music,M5-borrowed-fire,bow 48
+112.913,2710,5419824,Music,M5-borrowed-fire,felt 52
+112.97,2711,5422560,SFX,09b-gas-mantle,gas jet
+113.192,2717,5433216,Music,M5-borrowed-fire,bow 55
+113.87,2733,5465760,Music,M5-borrowed-fire,felt 59
+115.65,2776,5551200,SFX,09b-gas-mantle,mantle snuff
+116.5,2796,5592000,SFX,09c-wing-flock,flock rises
+117.802,2827,5654496,SFX,09c-wing-flock,near wing
+118.36,2841,5681280,Music,M6-through-the-arch,bow 40
+118.77,2850,5700960,Music,M6-through-the-arch,felt 52
+119.63,2871,5742240,Music,M6-through-the-arch,reed 55
+120.313,2888,5775024,Music,M6-through-the-arch,bow 47~48
+121.08,2906,5811840,Music,M6-through-the-arch,felt 59
+122.66,2944,5887680,Music,M6-through-the-arch,felt 60
+124.33,2984,5967840,Music,M6-through-the-arch,reed 59
+124.86,2997,5993280,Music,M6-through-the-arch,bow 36
+125.112,3003,6005376,Music,M6-through-the-arch,felt 48
+125.213,3005,6010224,Music,M6-through-the-arch,felt 55
+125.924,3022,6044352,Foley,10b-ferry-ring,ferry mooring ring
+126.75,3042,6084000,Music,M6-through-the-arch,felt 59
+127.63,3063,6126240,Music,M6-through-the-arch,bow 43
+127.707,3065,6129936,Music,M6-through-the-arch,pizz 40
+128.0,3072,6144000,Foley,11b-rope-and-winch,hoist body from displacement
+128.22,3077,6154560,Foley,11b-rope-and-winch,strain
+128.22,3077,6154560,Foley,11b-rope-and-winch,tension travels
+130.21,3125,6250080,Music,M6-through-the-arch,pizz 47
+130.303,3127,6254544,Music,M6-through-the-arch,bow 35
+130.771,3139,6277008,Music,M6-through-the-arch,felt 47
+131.58,3158,6315840,Music,M6-through-the-arch,pizz 48
+132.15,3172,6343200,Music,M6-through-the-arch,bow 47~48
+133.338,3200,6400224,Foley,11b-rope-and-winch,traverse begins
+134.60897916666667,3231,6461231,Foley,11c-clerk-and-handcart,clerk crossing
+134.616,3231,6461568,Music,M6-through-the-arch,felt 52
+134.758,3234,6468384,Music,M6-through-the-arch,reed 55
+135.351,3248,6496848,Music,M6-through-the-arch,felt 55
+135.62,3255,6509760,Music,M6-through-the-arch,bow 38
+135.86,3261,6521280,Foley,11c-clerk-and-handcart,register
+137.271,3295,6589008,Music,M6-through-the-arch,felt 54
+138.5,3324,6648000,Foley,11d-brake-wheels-and-shed,brake from measured yaw
+138.5,3324,6648000,Foley,11d-brake-wheels-and-shed,wheel velocity
+138.564,3326,6651072,Music,M6-through-the-arch,bow 35
+138.62,3327,6653760,Music,M6-through-the-arch,pizz 35
+139.45,3347,6693600,Foley,11d-brake-wheels-and-shed,slow turn
+139.7,3353,6705600,Music,M6-through-the-arch,felt 42
+140.68,3376,6752640,Music,M6-through-the-arch,bow 42~43
+140.73,3378,6755040,Music,M6-through-the-arch,pizz 42
+141.98,3408,6815040,Music,M6-through-the-arch,reed 54
+142.65,3424,6847200,Foley,11d-brake-wheels-and-shed,wheel contact
+143.304,3439,6878592,Music,M6-through-the-arch,felt 47
+143.48,3444,6887040,Music,M6-through-the-arch,bow 35
+143.81014583333334,3451,6902887,Foley,11d-brake-wheels-and-shed,hoop rattle
+144.68,3472,6944640,Music,M6-through-the-arch,pizz 47
+144.95725,3479,6957948,Foley,11d-brake-wheels-and-shed,hoop rattle
+145.72683333333333,3497,6994888,Foley,11d-brake-wheels-and-shed,hoop rattle
+145.961,3503,7006128,Music,M6-through-the-arch,bow 36
+146.1,3506,7012800,Foley,11d-brake-wheels-and-shed,crest
+146.47189583333332,3515,7030651,Foley,11d-brake-wheels-and-shed,hoop rattle
+146.481,3516,7031088,Music,M6-through-the-arch,felt 48
+146.953,3527,7053744,Music,M6-through-the-arch,reed 55
+147.17,3532,7064160,Foley,11d-brake-wheels-and-shed,shed lip
+147.21695833333334,3533,7066414,Foley,11d-brake-wheels-and-shed,hoop rattle
+147.96202083333333,3551,7102177,Foley,11d-brake-wheels-and-shed,hoop rattle
+148.62,3567,7133760,Music,M6-through-the-arch,pizz 48
+148.73104166666667,3570,7139090,Foley,11d-brake-wheels-and-shed,hoop rattle
+148.792,3571,7142016,Music,M6-through-the-arch,bow 43~47
+149.47,3587,7174560,Music,M6-through-the-arch,felt 40
+149.87322916666668,3597,7193915,Foley,11d-brake-wheels-and-shed,hoop rattle
+150.167,3604,7208016,Music,M6-through-the-arch,pizz 43
+150.63,3615,7230240,Music,M6-through-the-arch,pizz 47
+150.96,3623,7246080,Foley,11d-brake-wheels-and-shed,rests
+151.018,3624,7248864,Foley,12a-under-hire,harness
+151.05,3625,7250400,Music,M7-under-hire,bow 40
+151.12,3627,7253760,Music,M7-under-hire,pizz 35
+151.134,3627,7254432,Music,M7-under-hire,felt 40
+151.63,3639,7278240,Music,M7-under-hire,pizz 40
+151.72,3641,7282560,Music,M7-under-hire,reed 52
+152.0,3648,7296000,Foley,12a-under-hire,wet carriage 11.75 m/s
+152.14,3651,7302720,Music,M7-under-hire,pizz 47
+152.384,3657,7314432,Music,M7-under-hire,bow 47~48
+152.62,3663,7325760,Music,M7-under-hire,pizz 48
+153.208,3677,7353984,Music,M7-under-hire,felt 47
+153.658,3688,7375584,Music,M7-under-hire,pizz 43
+153.758,3690,7380384,Music,M7-under-hire,felt 48
+154.21,3701,7402080,Music,M7-under-hire,pizz 47
+154.64,3711,7422720,Music,M7-under-hire,pizz 48
+154.92,3718,7436160,Music,M7-under-hire,bow 36
+155.48,3732,7463040,Music,M7-under-hire,reed 55
+155.61,3735,7469280,Music,M7-under-hire,pizz 36
+156.026,3745,7489248,Music,M7-under-hire,felt 52
+156.17,3748,7496160,Music,M7-under-hire,pizz 43
+156.31,3751,7502880,Music,M7-under-hire,bow 52~54
+156.625,3759,7518000,Music,M7-under-hire,pizz 47
+157.502,3780,7560096,Music,M7-under-hire,felt 59
+157.643,3783,7566864,Music,M7-under-hire,pizz 35
+157.923,3790,7580304,Music,M7-under-hire,bow 35
+158.1,3794,7588800,Music,M7-under-hire,reed 59
+158.13,3795,7590240,Music,M7-under-hire,pizz 42
+158.286,3799,7597728,Music,M7-under-hire,felt 60
+158.713,3809,7618224,Music,M7-under-hire,pizz 47
+159.33,3824,7647840,Music,M7-under-hire,pizz 54
+159.95,3839,7677600,Music,M7-under-hire,bow 36
+160.068,3842,7683264,Music,M7-under-hire,felt 48
+160.194,3845,7689312,Music,M7-under-hire,felt 55
+160.74,3858,7715520,Music,M7-under-hire,bow 43~45
+160.78,3859,7717440,Music,M7-under-hire,reed 64
+162.085,3890,7780080,Music,M7-under-hire,bow 52~50
+163.68,3928,7856640,Music,M7-under-hire,felt 62
+164.54,3949,7897920,Music,M7-under-hire,reed 59
+164.56,3949,7898880,Music,M7-under-hire,bow 35
+165.306,3967,7934688,Music,M7-under-hire,felt 59
+166.041,3985,7969968,Music,M7-under-hire,felt 60
+169.12,4059,8117760,Foley,14a-escapement,escapement
+169.62,4071,8141760,Foley,14a-escapement,escapement
+170.12,4083,8165760,Foley,14a-escapement,escapement
+170.62,4095,8189760,Foley,14a-escapement,escapement
+171.12,4107,8213760,Foley,14a-escapement,escapement
+171.62,4119,8237760,Foley,14a-escapement,escapement
+171.83,4124,8247840,Foley,14a-escapement,hammer arm
+172.25,4134,8268000,SFX,14b-tower-bell,strike
+177.4,4258,8515200,SFX,14b-tower-bell,orbit opens the reflection
+183.0,4392,8784000,Music,M8-cinders,bow 40
+183.214,4397,8794272,Music,M8-cinders,felt 52
+183.79,4411,8821920,Music,M8-cinders,reed 52
+183.991,4416,8831568,Music,M8-cinders,bow 47~48
+185.083,4442,8883984,Music,M8-cinders,felt 59
+185.79,4459,8917920,Music,M8-cinders,felt 60
+186.418,4474,8948064,Music,M8-cinders,reed 64
+186.514,4476,8952672,Music,M8-cinders,bow 55~54
+188.18,4516,9032640,Music,M8-cinders,bow 36
+188.445,4523,9045360,Music,M8-cinders,felt 48
+189.118,4539,9077664,Music,M8-cinders,felt 55
+189.69,4553,9105120,Music,M8-cinders,reed 59
+189.762,4554,9108576,Music,M8-cinders,felt 67
+190.17,4564,9128160,Music,M8-cinders,bow 40
+190.433,4570,9140784,Music,M8-cinders,felt 52
+190.449,4571,9141552,Music,M8-cinders,felt 59

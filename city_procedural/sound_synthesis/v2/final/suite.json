@@ -1,0 +1,17 @@
+{
+  "sha256": "fc398b9f7e2231af31e7bead1fffac4bef48a81be47abfe13cc99dd2890136ad",
+  "bytes": 25568008,
+  "loudness": {
+    "input_i": -16.88,
+    "input_tp": -3.01,
+    "input_lra": 9.6
+  },
+  "fold_db": -1.80350180864587,
+  "aac_sha256": "df862dc0e3d340061a479619eeef733fb5f80c03b9ad3d1dd29f9ecb2223af7d",
+  "aac_bytes": 4497782,
+  "aac": {
+    "input_i": -16.89,
+    "input_tp": -3.01,
+    "input_lra": 9.6
+  }
+}

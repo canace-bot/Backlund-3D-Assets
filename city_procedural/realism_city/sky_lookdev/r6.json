@@ -1,0 +1,37 @@
+{
+ "verified": [
+  {
+   "source": "R6_151-194",
+   "sha": "e64d21f766794e99305033122f10450242383643c1b23fc15b8a4251e4ea5c4d",
+   "total": 1032,
+   "tail_frames": 384
+  },
+  {
+   "source": "p37",
+   "sha": "79c5a8ba2f1787571bfa3c865c6c1eda39e9ac205705ccdd248f95378657998c",
+   "total": 120,
+   "tail_frames": 120
+  },
+  {
+   "source": "p38",
+   "sha": "ba225a2cd0ffc1817f13f5c2bde0517bb22cde966ccc9089978c6522bcdeb6f2",
+   "total": 264,
+   "tail_frames": 264
+  }
+ ],
+ "tail_pixel_perfect": true,
+ "mismatch_count": 0,
+ "sampled": [
+  4272,
+  4303,
+  4322,
+  4338,
+  4361,
+  4391,
+  4392,
+  4444,
+  4524,
+  4592,
+  4655
+ ]
+}

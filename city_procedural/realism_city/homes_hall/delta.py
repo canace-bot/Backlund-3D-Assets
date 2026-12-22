@@ -1,0 +1,14 @@
+from pathlib import Path
+import zlib,json,hashlib
+d=Path("realism_city/homes_hall");p=d/"hall_stage.py"
+x=p.read_bytes()
+assert zlib.crc32(x)==1639049262
+a=x.decode().split("\n");b=[]
+for r in [[0,74],[59,60],[75,106],[63,64],[107,135],[63,64],[136,245],[182,183],[246,281],[63,64],[282,292],[63,64],[293,312],[63,64],[313,321],[37,38],[113,114],[323,332],[156,157],[333,344],[156,157],[345,364],[156,157],[365,393],[156,157],[394,410],[156,157],[411,549],"def breakfast_service(s,m,p,sg):","    # Two uneven eggs, a waved rasher and small grilled mushrooms in brown sauce.","    # Vary silhouettes, highlights, spacing. The serving side carries unused silverware.","    if sg==1:","        m.lathe(p+Z*.024,[(.0,.134,None),(.012,.14,SILVER),(.027,.138,SILVER),(.067,.127,SILVER),","             (.103,.084,SILVER),(.119,.035,SILVER),(.125,.023,BRONZE),(.151,.016,GOLD),(.149,.001,GOLD)],32)","        return","    for i,(x,y,a) in enumerate(((-.049,-.057,.617),(.023,-.022,.985))):","        c=p+V((x,y,.012*i+.023));R=rz(a)","        def Q(v,h=0.):","            r=1.+.072*cos(3*v+i)+.043*sin(7*v-2*i)+.058*cos(5*v+3*i)","            return c+R@V((.071*r*cos(v),.039*r*sin(v),h))",[454,455],"            a0=tau*j/22;v=tau*(j+1)/22","            m.tri(c+Z*.008,Q(a0),Q(v),('E4D6A7',14))","            m.q(Q(a0),Q(v),Q(v,-.003),Q(a0,-.003),('A27339',14))","        oval(s,c+V((-.013+.024*i,.002,.009)),(.021,.019,.009),('CC8728',14),a)",[636,637],"        a=p+V((-.092+.017*cos(5.217*i),-.016+.032*i,.035))","        oval(s,a,(.022,.021,.014),('805437',31),i)","        oval(s,a+.014*Z,(.012,.007,.009),('B18463',31),i)","        oval(s,a-.01*Z,(.032,.027,.003),('895130',14),i)","    q=p+V((.047,.059,.024));R=rz(-.361)","    for v,c in ((-.021,'7B352B'),(-.012,'BD7746'),(-.007,'8B4535'),(.003,'A54A32'),(.009,'CE9667')):","        row=[]","        for j in range(16):","            u=(j-7.5)*.0097","            a=q+R@V((u,v+.008*sin(.541*j),.003*cos(5.291*j)+.01))","            b=a+R@V((.0,.0097,.0005))","            if row:m.q(row[0],a,b,row[1],(c,31))","            row=(a,b)",[869,870],[549,571],[63,64],[572,597],[164,165],[598,604],"        breakfast_service(s,m,p,sg)",[616,698],[523,524],[699,700],[695,696],[701,719],[63,64],[720,722],[438,439],[723,751],[736,737],[752,766],[460,461],[767,774],[762,763],[775,782],[471,472],[783,792],[231,232],[793,797],[63,64],[798,828],[734,735],[736,738],[831,849],[460,461],[850,862],[522,523],[863,867],[492,493],[868,885],[182,183],[886,887],[736,737],[888,933],"        ('Image maker',(-8.214,3.171,1.469),(-10.71,4.186,2.803),1.034),",[934,947],[869,870]]:
+    b.extend(a[r[0]:r[1]] if isinstance(r,list) else [r])
+raw="\n".join(b).encode();assert len(raw)==50272 and zlib.crc32(raw)==2200519844
+compile(raw,p.name,"exec")
+t=p.with_suffix(".tmp");t.write_bytes(raw)
+assert raw==t.read_bytes()
+print(len(raw),hashlib.sha256(raw).hexdigest())
+t.replace(p)

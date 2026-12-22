@@ -1,0 +1,275 @@
+{
+  "source_hash": "e5c71e6e9d325c8b558306783b2460ca85f392195410391d614634f0b806119f",
+  "context": "CPU. Stage isolated; no rendering, no integration. Source 82..90 = cut 152..160 at 24 Hz. Half-open clip, pure end boundary also sampled. Last packed camera is mid-range diagnostic.",
+  "method": "Wheel paths measured against independent 24 Hz centre-offset chords; axle orientation measured independently of tyre phase. Shoe slip uses every sole vertex, measured only over consecutive loaded frames. Unlocked comparison is new rig without curve compensation; original 44-facet tyre measured against full nominal radius. Lane floor equals geometry z=0; shader relief, occlusion and shutter blur not simulated.",
+  "wheel_order": "rear -y, rear +y, front -y, front +y; metres relative to vehicle body",
+  "radii_and_offsets": [
+    [
+      -1.93,
+      -0.954,
+      0.712
+    ],
+    [
+      -1.93,
+      0.954,
+      0.712
+    ],
+    [
+      0.181,
+      -0.954,
+      0.526
+    ],
+    [
+      0.181,
+      0.954,
+      0.526
+    ]
+  ],
+  "traffic": {
+    "seconds": 208.0,
+    "vehicles": 80,
+    "frame_count": 4992,
+    "poses": 399360,
+    "centre_max_difference_to_float32_ledger_mm": 0.0,
+    "all_moving": 80,
+    "actual_arc_vs_chord_peak_mm": 0.005155634520942476,
+    "speed_change": 0.0,
+    "sharpest_curve_per_m": 0.07006860338715372
+  },
+  "skeleton": [
+    {
+      "stride_m": 2.327,
+      "max_reach_ratio": 0.8447354114508542,
+      "sagittal_length_peak_error_mm": 3.3306690738754696e-13,
+      "min_skin_z_m": 0.16519822213525054,
+      "minimum_shoe_z_m": 0.0,
+      "maximum_swing_height_m": 0.19627366168617152,
+      "same_side_centreline_min_m": 0.28310810733674424,
+      "ankle_to_hoof_top_centres_mm": 1.7791735318947562e-12,
+      "shared_coronet_seam_peak_mm": 0.0
+    },
+    {
+      "stride_m": 5.875,
+      "max_reach_ratio": 0.9792290545271161,
+      "sagittal_length_peak_error_mm": 3.885780586188048e-13,
+      "min_skin_z_m": 0.16401586811532942,
+      "minimum_shoe_z_m": 0.0,
+      "maximum_swing_height_m": 0.3465454318627416,
+      "same_side_centreline_min_m": 0.21482820664816485,
+      "ankle_to_hoof_top_centres_mm": 1.7817696036042145e-12,
+      "shared_coronet_seam_peak_mm": 0.0
+    }
+  ],
+  "straight": {
+    "vehicle": 0,
+    "start": 82.0,
+    "through_boundary": 90.0,
+    "frames_before_boundary": 192,
+    "speed_m_s": [
+      11.75,
+      11.75
+    ],
+    "centre_start": [
+      -510.0000000000007,
+      244.3000000000001,
+      0.0
+    ],
+    "centre_end": [
+      -416.0000000000007,
+      244.3000000000001,
+      0.0
+    ],
+    "centre_arc_travel_m": 93.99999999999997,
+    "peak_relative_steer_deg": 0.0,
+    "wheel_paths_m": [
+      93.99999999999997,
+      93.99999999999997,
+      93.99999999999997,
+      93.99999999999997
+    ],
+    "wheel_turns": [
+      21.01202900370528,
+      21.01202900370528,
+      28.44213811908395,
+      28.44213811908395
+    ],
+    "inner_outer_peak_speed_split_m_s": 0.0,
+    "common_distance_vs_wheel_chord_peak_mm_per_frame": 5.6843418860808015e-11,
+    "own_distance_vs_wheel_chord_peak_mm_per_frame": 5.6843418860808015e-11,
+    "side_axis_vertical_error": 0.0,
+    "angular_sign_no_reverse": true,
+    "original_facet_max_gap_mm": 1.8080343818641653,
+    "band_max_gap_mm": 2.288818357065736e-05,
+    "planted_adjacent_pairs": 128,
+    "unlocked_pin_median_and_worst_mm": [
+      5.6843418860808015e-11,
+      5.6843418860808015e-11
+    ],
+    "planted_pin_median_and_worst_mm": [
+      5.6843418860808015e-11,
+      5.6843418860808015e-11
+    ],
+    "planted_full_sole_median_and_worst_mm": [
+      5.6843418860808015e-11,
+      5.6843418860808015e-11
+    ],
+    "reach_max": 0.9543878323822017,
+    "rein_endpoint_error_mm": 4.4754520913118095e-13,
+    "driver_seat_shift_mm": 3.469446951953614e-15,
+    "glove_grip_relative_radii": [
+      0.9999999999999968,
+      1.0000000000000033
+    ],
+    "next_rein_point_min_glove_radii": 3.3064249274580226,
+    "glove_motion_range_mm": [
+      [
+        28.470952776480484,
+        14.710940362396368,
+        73.92067822701343
+      ],
+      [
+        24.908778857404723,
+        5.419818065269089,
+        62.325104450245746
+      ]
+    ],
+    "spray_old_max_height_m": 0.8001906275749207,
+    "spray_new_max_height_m": 0.469150573015213,
+    "spray_new_p95_m": 0.2546449601650238,
+    "spray_particle_count_unchanged": true
+  },
+  "curve": {
+    "vehicle": 55,
+    "start": 122.66666666666667,
+    "through_boundary": 126.66666666666667,
+    "frames_before_boundary": 96,
+    "speed_m_s": [
+      3.5115732689689065,
+      3.5115732689689065
+    ],
+    "centre_start": [
+      187.2287106651962,
+      407.62986671199025,
+      0.0
+    ],
+    "centre_end": [
+      173.4218652118189,
+      407.32597678684596,
+      0.0
+    ],
+    "centre_arc_travel_m": 14.04629307587561,
+    "peak_relative_steer_deg": 8.24587666261361,
+    "wheel_paths_m": [
+      14.638337090195648,
+      13.549905874324054,
+      14.593144180740808,
+      13.500286866297074
+    ],
+    "wheel_turns": [
+      3.2721400372894234,
+      3.028840587540145,
+      4.415534280641876,
+      4.084861954239112
+    ],
+    "inner_outer_peak_speed_split_m_s": 0.47198823319331495,
+    "common_distance_vs_wheel_chord_peak_mm_per_frame": 11.049693351307843,
+    "own_distance_vs_wheel_chord_peak_mm_per_frame": 0.05640728560041275,
+    "side_axis_vertical_error": 0.0,
+    "angular_sign_no_reverse": true,
+    "original_facet_max_gap_mm": 1.801350602770535,
+    "band_max_gap_mm": 2.288818357065736e-05,
+    "planted_adjacent_pairs": 116,
+    "unlocked_pin_median_and_worst_mm": [
+      13.321923442413897,
+      33.3502069987824
+    ],
+    "planted_pin_median_and_worst_mm": [
+      0.0,
+      3.750911963176954e-09
+    ],
+    "planted_full_sole_median_and_worst_mm": [
+      0.0,
+      3.7582270445060046e-09
+    ],
+    "reach_max": 0.843382004538608,
+    "rein_endpoint_error_mm": 4.4754520913118095e-13,
+    "driver_seat_shift_mm": 3.469446951953614e-15,
+    "glove_grip_relative_radii": [
+      0.9999999999999968,
+      1.0000000000000042
+    ],
+    "next_rein_point_min_glove_radii": 3.3042142066577695,
+    "glove_motion_range_mm": [
+      [
+        24.40097567197452,
+        14.759469175358253,
+        66.39316867674295
+      ],
+      [
+        21.2759085308446,
+        5.572200261018207,
+        55.23791820045343
+      ]
+    ],
+    "lane_nominal_y": 392.0,
+    "direction_sign": -1.0,
+    "time_peak": 124.66666666666667
+  },
+  "packed": [
+    {
+      "t": 82.0,
+      "eye_distance_to_cab_m": 13.30389416674617,
+      "triangles": 87022,
+      "packed_primitives": 4698,
+      "low_vertex_z_m": 0.0,
+      "finite": true,
+      "min_normal_mag": 0.9999998807907104
+    },
+    {
+      "t": 85.0,
+      "eye_distance_to_cab_m": 7.181734661463484,
+      "triangles": 92748,
+      "packed_primitives": 4915,
+      "low_vertex_z_m": 0.0,
+      "finite": true,
+      "min_normal_mag": 0.9999998807907104
+    },
+    {
+      "t": 86.0,
+      "eye_distance_to_cab_m": 6.111834334953229,
+      "triangles": 92742,
+      "packed_primitives": 4915,
+      "low_vertex_z_m": 0.0,
+      "finite": true,
+      "min_normal_mag": 0.9999998807907104
+    },
+    {
+      "t": 87.125,
+      "eye_distance_to_cab_m": 6.16185563437248,
+      "triangles": 87034,
+      "packed_primitives": 4698,
+      "low_vertex_z_m": 0.0,
+      "finite": true,
+      "min_normal_mag": 0.9999998807907104
+    },
+    {
+      "t": 89.95833333333333,
+      "eye_distance_to_cab_m": 12.401452665535214,
+      "triangles": 81332,
+      "packed_primitives": 4481,
+      "low_vertex_z_m": 0.0,
+      "finite": true,
+      "min_normal_mag": 0.9999998807907104
+    },
+    {
+      "t": 86.0,
+      "eye_distance_to_cab_m": 39.42283602177801,
+      "triangles": 75142,
+      "packed_primitives": 3885,
+      "low_vertex_z_m": 0.0,
+      "finite": true,
+      "min_normal_mag": 0.9999998807907104
+    }
+  ],
+  "limits": "One actual chase and the tightest sampled curve; lane-centre ledger checks do not prove clearance from every actor. Far LOD >111 m keeps simple baseline legs. No softened road displacement or tyre deformation test."
+}

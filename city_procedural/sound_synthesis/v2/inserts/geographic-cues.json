@@ -1,0 +1,296 @@
+{
+  "clock": "Local offsets only. No master timecode.",
+  "fps": 24,
+  "sample_rate": 48000,
+  "units": "metres; Z is ground or prop height, not camera eye",
+  "cues": [
+    {
+      "name": "A1-bench",
+      "zone": "南岸车站·站台",
+      "space": "roof",
+      "seconds": 2.5,
+      "frame": 12,
+      "hit": "木条压座，铁脚回响",
+      "position": [
+        201.244,
+        -252.233,
+        11.765
+      ],
+      "peak": -10,
+      "note": "可接车厢震动。木条受力先发闷声，铁托轻颤随后消失，不做翻椅。",
+      "local_sample": 24000,
+      "file": "A1-bench.wav",
+      "position_role": "prop_approx"
+    },
+    {
+      "name": "A2-clock",
+      "zone": "南岸车站·雨棚",
+      "space": "roof",
+      "seconds": 5,
+      "frame": 12,
+      "hit": "擒纵器第一拍",
+      "position": [
+        226.841,
+        -261.72,
+        14.161
+      ],
+      "peak": -14,
+      "note": "半秒一小拍，保留钟壳和棚底的两层远声。不可把站钟铺满天桥。",
+      "local_sample": 24000,
+      "file": "A2-clock.wav",
+      "position_role": "prop_approx"
+    },
+    {
+      "name": "B1-boards",
+      "zone": "乔伍德区·明斯克街书房",
+      "space": "room",
+      "seconds": 3.5,
+      "frame": 24,
+      "hit": "第三块地板受力",
+      "position": [
+        -191.92,
+        414.32,
+        0.568
+      ],
+      "peak": -13,
+      "note": "木梯过门，旧板轻响。脚步归镜头，不把空书桌拍成有人。",
+      "local_sample": 48000,
+      "file": "B1-boards.wav",
+      "position_role": "listening_point"
+    },
+    {
+      "name": "B2-nib",
+      "zone": "明斯克街书桌／誊抄间备选",
+      "space": "room",
+      "seconds": 3.5,
+      "frame": 12,
+      "hit": "笔尖触纸",
+      "position": [
+        -195.41,
+        414.693,
+        1.405
+      ],
+      "peak": -15,
+      "note": "仅在写字动作或画外誊抄间使用；椅子空着时让纸张保持安静。",
+      "local_sample": 24000,
+      "file": "B2-nib.wav",
+      "position_role": "prop_approx"
+    },
+    {
+      "name": "B3-cup",
+      "zone": "明斯克街书房",
+      "space": "room",
+      "seconds": 2,
+      "frame": 12,
+      "hit": "厚瓷杯底落碟",
+      "position": [
+        -194.685,
+        414.806,
+        1.419
+      ],
+      "peak": -13,
+      "note": "只用半次回弹；空椅场景从画外隔门传入，或干脆不用。",
+      "local_sample": 24000,
+      "file": "B3-cup.wav",
+      "position_role": "prop_approx"
+    },
+    {
+      "name": "C1-walk-in",
+      "zone": "东区·砖拱至合院",
+      "space": "alley",
+      "seconds": 6,
+      "frame": 72,
+      "hit": "走出拱洞，雨丝变宽",
+      "position": [
+        151.68,
+        280.15,
+        0.134
+      ],
+      "peak": -15,
+      "note": "同一阵细雨从窄巷转为开院。先听到近墙两次回声，抬头才有高处滴水。",
+      "local_sample": 144000,
+      "file": "C1-walk-in.wav",
+      "position_role": "listening_point"
+    },
+    {
+      "name": "C2-pump",
+      "zone": "东区·公用水泵",
+      "space": "court",
+      "seconds": 4,
+      "frame": 18,
+      "hit": "泵柄落底，止回片作响",
+      "position": [
+        149.65,
+        292.43,
+        1.06
+      ],
+      "peak": -11,
+      "note": "铁柄、阀声、断续水头，末次空程较慢。水声可接搓衣板。",
+      "local_sample": 36000,
+      "file": "C2-pump.wav",
+      "position_role": "prop_approx"
+    },
+    {
+      "name": "C3-board",
+      "zone": "东区·檐下洗衣",
+      "space": "court",
+      "seconds": 4.5,
+      "frame": 12,
+      "hit": "湿布咬住第一道锌棱",
+      "position": [
+        147.34,
+        296.14,
+        0.96
+      ],
+      "peak": -11,
+      "note": "衣物吸水，回程轻；手停了，木盆还往外滴水。保留末尾半秒。",
+      "local_sample": 24000,
+      "file": "C3-board.wav",
+      "position_role": "prop_approx"
+    },
+    {
+      "name": "C4-cold-pot",
+      "zone": "东区·共用后屋备选",
+      "space": "room",
+      "seconds": 3,
+      "frame": 18,
+      "hit": "冷壶搁木板，盖沿一跳",
+      "position": [
+        156.38,
+        311.43,
+        0.204
+      ],
+      "peak": -12,
+      "note": "这是后屋听点，非壶的固定位置。无鸣笛、无沸水；可移给码头茶摊。",
+      "local_sample": 36000,
+      "file": "C4-cold-pot.wav",
+      "position_role": "listening_point"
+    },
+    {
+      "name": "D1-fender",
+      "zone": "塔索克河·北渡口",
+      "space": "river",
+      "seconds": 5.5,
+      "frame": 42,
+      "hit": "船身抵住护舷，木梁轻回",
+      "position": [
+        156.0,
+        35.91,
+        -3.646
+      ],
+      "peak": -10,
+      "note": "以第二个涌浪为低点，先推水，后压木。小渡船不借用大轮船的汽笛。",
+      "local_sample": 84000,
+      "file": "D1-fender.wav",
+      "position_role": "listening_point"
+    },
+    {
+      "name": "D2-bread",
+      "zone": "塔索克河·北码头上街",
+      "space": "shed",
+      "seconds": 3,
+      "frame": 18,
+      "hit": "面包落在包纸上",
+      "position": [
+        149.0,
+        64.0,
+        0.094
+      ],
+      "peak": -13,
+      "note": "在水声之上先冒出一声纸响，再有柜面和盘沿。不要拟造可辨对白。",
+      "local_sample": 36000,
+      "file": "D2-bread.wav",
+      "position_role": "listening_point"
+    },
+    {
+      "name": "E1-docket",
+      "zone": "南岸货栈·账房",
+      "space": "shed",
+      "seconds": 3,
+      "frame": 24,
+      "hit": "一张回执压印",
+      "position": [
+        797.53987,
+        -208.46329,
+        1.418
+      ],
+      "peak": -11,
+      "note": "柜台递单。纸角与铅字声先后分开，离开账房时只留棚下的反射。",
+      "local_sample": 48000,
+      "file": "E1-docket.wav",
+      "position_role": "listening_point"
+    },
+    {
+      "name": "E2-bale",
+      "zone": "南岸货栈·手推车",
+      "space": "shed",
+      "seconds": 3,
+      "frame": 18,
+      "hit": "麻绳绷紧，双边布包落车",
+      "position": [
+        812.95601,
+        -207.98045,
+        1.148
+      ],
+      "peak": -11,
+      "note": "湿衣声纹换成干布摩擦，接车轮小跳。静物近景只听细绳，不勉强落车。",
+      "local_sample": 36000,
+      "file": "E2-bale.wav",
+      "position_role": "listening_point"
+    },
+    {
+      "name": "F1-call",
+      "zone": "皇后区·宅邸侧门",
+      "space": "stone",
+      "seconds": 4.5,
+      "frame": 12,
+      "hit": "铜铃初触，弹簧回震",
+      "position": [
+        -361.44,
+        340.0,
+        1.9
+      ],
+      "peak": -12,
+      "note": "不与王宫或教堂的大钟混用。可仅取首次敲击后 0.28 秒往后的尾音。",
+      "local_sample": 24000,
+      "file": "F1-call.wav",
+      "position_role": "prop_approx"
+    },
+    {
+      "name": "F2-doorway",
+      "zone": "皇后区·侧院门内听感",
+      "space": "room",
+      "seconds": 5,
+      "frame": 54,
+      "hit": "从雨声退到门内听点",
+      "position": [
+        -359.98,
+        339.725,
+        0.403
+      ],
+      "peak": -16,
+      "note": "可作画外主观听感，不暗示门自动打开。瓷器相碰比门外铜铃远得多。",
+      "local_sample": 108000,
+      "file": "F2-doorway.wav",
+      "position_role": "listening_point"
+    },
+    {
+      "name": "F3-twine",
+      "zone": "皇后区·送货门听点",
+      "space": "stone",
+      "seconds": 2.5,
+      "frame": 12,
+      "hit": "拂去干布边角的细响",
+      "position": [
+        -359.98,
+        337.67,
+        0.099
+      ],
+      "peak": -15,
+      "note": "侧门接货的备选；沿用货栈的两次麻绳触声，去掉轮与水。未入镜就不贴硬同步。",
+      "local_sample": 24000,
+      "file": "F3-twine.wav",
+      "position_role": "listening_point"
+    }
+  ]
+}

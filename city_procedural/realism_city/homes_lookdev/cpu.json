@@ -1,0 +1,55 @@
+{
+ "immutable": {
+  "review\\batch_next\\hearth_r.py": "3920211790b9632ae5e11ff2b8a66cf7039a0be6cc3b15e6b28dc4a3ccc2f7cf",
+  "review\\batch_next\\aperture_r.py": "1ed4fa9cda28402e118eef9f75ee4ef331248bc62316543f33bfabcbeb6e0fe7",
+  "homes_hall\\bk_hall_r.py": "706747b7f6cec7dbc2ca1ce50375b46efdf475fd6b3e3669597e20ef9eda0a3e",
+  "homes_shared\\bk_shared_r.py": "a84dac8011c18206e2e9cffa14f6d87bad259dd6fec4265761691fea7f6d71ed"
+ },
+ "objs": [
+  32490,
+  34722,
+  "00954a7cb4bdcc8978ff3964f073e6ed552db80b5cf8b2167da6a204465cf77e"
+ ],
+ "air": [
+  9972,
+  11012,
+  "b553c0da9fefd6b8fc3701b6ec0df9d8354575df473238b0a45e34c04830573f"
+ ],
+ "vertex": [
+  749,
+  749,
+  "758b2e14adddd826dfd3b371a4668ce432e7d980c4d447d7962f2677d513c6bf"
+ ],
+ "immutable_fixed": 12662,
+ "added_by_prim": [
+  101,
+  0,
+  0,
+  0,
+  67
+ ],
+ "distance_added": {
+  "family-hearth": 0.54327,
+  "family-art": 2.21517,
+  "family-dining": 7.62284,
+  "staff-dining": 18.24328,
+  "shared-stair": 0.42829,
+  "shared-papers": 0.42829,
+  "shared-table": 0.42829,
+  "shared-kitchen": 0.42829
+ },
+ "translucent_vertices": 18,
+ "depth_cases": {
+  "fire": [
+   0.0,
+   0.294,
+   0.588
+  ],
+  "pan": [
+   0.0,
+   0.333,
+   0.666
+  ]
+ },
+ "candidate_sha": "dc3a850835fdbb17138124989d335197c78c06e7c6f1e7372de639304d9dd797"
+}

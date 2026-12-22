@@ -1,0 +1,224 @@
+{
+  "source_sha256": "d818ab2c06071add8d0c084c118d8bf1cca329328a2d25aae58f3bf64746fafb",
+  "scope": "CPU. Side-on synthetic alpha using actual tessellation, constant hub and rim diagrams. Fourier ratio is the m-spoke harmonic vs sharp, evaluated over 19 wood radii. Not footage nor measured perceptual reversal.",
+  "stats": {
+    "0.712": {
+      "0.0": {
+        "physical_degrees_per_frame": 39.39755,
+        "sweep_degrees": 0.0,
+        "pattern_ratio": 1.0,
+        "removed_carrier_pct": 0.0,
+        "mean_spoke_coverage_ratio": 1.0,
+        "alpha_peak_minus_trough": 1.0,
+        "raw_coverage_pixels_outside_rim": 0
+      },
+      "12.5": {
+        "physical_degrees_per_frame": 39.39755,
+        "sweep_degrees": 11.819266,
+        "pattern_ratio": 0.6869815867858247,
+        "removed_carrier_pct": 31.301841321417527,
+        "mean_spoke_coverage_ratio": 1.0000358801847524,
+        "alpha_peak_minus_trough": 0.6434851359437012,
+        "vertex_count": 28938,
+        "min_radial_margin_m": 0.06299996376037598,
+        "outside_rim_vertices": 0,
+        "area_m2": 0.345398,
+        "raw_coverage_pixels_outside_rim": 0
+      },
+      "20.5": {
+        "physical_degrees_per_frame": 39.39755,
+        "sweep_degrees": 19.383597,
+        "pattern_ratio": 0.29500600599890253,
+        "removed_carrier_pct": 70.49939940010975,
+        "mean_spoke_coverage_ratio": 1.0000358825091258,
+        "alpha_peak_minus_trough": 0.3266003228443517,
+        "vertex_count": 38136,
+        "min_radial_margin_m": 0.06299996376037598,
+        "outside_rim_vertices": 0,
+        "area_m2": 0.345453,
+        "raw_coverage_pixels_outside_rim": 0
+      },
+      "25.0": {
+        "physical_degrees_per_frame": 39.39755,
+        "sweep_degrees": 23.638533,
+        "pattern_ratio": 0.08687639244820522,
+        "removed_carrier_pct": 91.31236075517948,
+        "mean_spoke_coverage_ratio": 1.000035884949717,
+        "alpha_peak_minus_trough": 0.08781226473236842,
+        "vertex_count": 40236,
+        "min_radial_margin_m": 0.06299996376037598,
+        "outside_rim_vertices": 0,
+        "area_m2": 0.345457,
+        "raw_coverage_pixels_outside_rim": 0
+      }
+    },
+    "0.526": {
+      "0.0": {
+        "physical_degrees_per_frame": 53.32901,
+        "sweep_degrees": 0.0,
+        "pattern_ratio": 1.0,
+        "removed_carrier_pct": 0.0,
+        "mean_spoke_coverage_ratio": 1.0,
+        "alpha_peak_minus_trough": 1.0,
+        "raw_coverage_pixels_outside_rim": 0
+      },
+      "12.5": {
+        "physical_degrees_per_frame": 53.32901,
+        "sweep_degrees": 15.998703,
+        "pattern_ratio": 0.5936132970308622,
+        "removed_carrier_pct": 40.63867029691378,
+        "mean_spoke_coverage_ratio": 0.9999707660584828,
+        "alpha_peak_minus_trough": 0.6115740218220812,
+        "vertex_count": 27432,
+        "min_radial_margin_m": 0.06300002336502075,
+        "outside_rim_vertices": 0,
+        "area_m2": 0.191425,
+        "raw_coverage_pixels_outside_rim": 0
+      },
+      "20.5": {
+        "physical_degrees_per_frame": 53.32901,
+        "sweep_degrees": 26.237872,
+        "pattern_ratio": 0.1397037515237935,
+        "removed_carrier_pct": 86.02962484762065,
+        "mean_spoke_coverage_ratio": 0.9999707667112848,
+        "alpha_peak_minus_trough": 0.14338539061631628,
+        "vertex_count": 34488,
+        "min_radial_margin_m": 0.06300002336502075,
+        "outside_rim_vertices": 0,
+        "area_m2": 0.191434,
+        "raw_coverage_pixels_outside_rim": 0
+      },
+      "25.0": {
+        "physical_degrees_per_frame": 53.32901,
+        "sweep_degrees": 31.997405,
+        "pattern_ratio": 0.06196928313948199,
+        "removed_carrier_pct": 93.8030716860518,
+        "mean_spoke_coverage_ratio": 0.9999707689353745,
+        "alpha_peak_minus_trough": 0.06242397969462074,
+        "vertex_count": 34560,
+        "min_radial_margin_m": 0.06300002336502075,
+        "outside_rim_vertices": 0,
+        "area_m2": 0.191405,
+        "raw_coverage_pixels_outside_rim": 0
+      }
+    }
+  },
+  "comparison": [
+    {
+      "t": 81.75,
+      "expected_removed_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_other_instances_unchanged": true,
+      "raw_vertices_match": true,
+      "billboards_match": true
+    },
+    {
+      "t": 82.0,
+      "expected_removed_counts": [
+        26,
+        0,
+        104,
+        52,
+        0
+      ],
+      "all_other_instances_unchanged": true,
+      "raw_vertices_match": true,
+      "billboards_match": true
+    },
+    {
+      "t": 82.625,
+      "expected_removed_counts": [
+        26,
+        0,
+        104,
+        52,
+        0
+      ],
+      "all_other_instances_unchanged": true,
+      "raw_vertices_match": true,
+      "billboards_match": true
+    },
+    {
+      "t": 85.45833333333333,
+      "expected_removed_counts": [
+        26,
+        0,
+        104,
+        52,
+        0
+      ],
+      "all_other_instances_unchanged": true,
+      "raw_vertices_match": true,
+      "billboards_match": true
+    },
+    {
+      "t": 86.5,
+      "expected_removed_counts": [
+        26,
+        0,
+        104,
+        52,
+        0
+      ],
+      "all_other_instances_unchanged": true,
+      "raw_vertices_match": true,
+      "billboards_match": true
+    },
+    {
+      "t": 88.0,
+      "expected_removed_counts": [
+        26,
+        0,
+        104,
+        52,
+        0
+      ],
+      "all_other_instances_unchanged": true,
+      "raw_vertices_match": true,
+      "billboards_match": true
+    },
+    {
+      "t": 89.95833333333333,
+      "expected_removed_counts": [
+        26,
+        0,
+        104,
+        52,
+        0
+      ],
+      "all_other_instances_unchanged": true,
+      "raw_vertices_match": true,
+      "billboards_match": true
+    },
+    {
+      "t": 90.0,
+      "expected_removed_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_other_instances_unchanged": true,
+      "raw_vertices_match": true,
+      "billboards_match": true
+    }
+  ],
+  "integrity": {
+    "frames": 192,
+    "source_seconds": "82..90 (end exclusive)",
+    "exposure_ms": 20.5,
+    "alpha_vertices_per_frame": 145248,
+    "min_world_float32_radial_margin_m": 0.06297023346407882,
+    "shadow_vertices_per_frame": 24648,
+    "all_finite": true,
+    "all_alpha_in_range": true,
+    "depth_order": "far -Y then near +Y, far axle first within pair",
+    "limits": "Assembly deltas measured at 8 sampled instants only. Mesh buffers evaluated at all 192. No GPU shader, final shutter, or perceived motion result implied."
+  }
+}

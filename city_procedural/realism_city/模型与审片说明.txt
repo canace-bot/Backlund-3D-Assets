@@ -1,0 +1,42 @@
+雾都余烬  /  贝克兰德城市模型
+内部制作与复核说明     •     第二轮动态审片（axis02）     •     不是成片
+
+包内有什么
+  一套以米为单位的原创程序化城市；两个河岸、铁路线、桥梁、居民院落、角色住处、升降与陆运在同一坐标系。影片可以切换镜头，并非一次行走模拟。地势、地址之间的距离和建筑构造是视觉设计，不是小说原图。室内和时期细节按跨章节空间考据转译，不声称人物和事件同时发生。没有游戏模型、影视画面或官方插图。
+
+  当前场景和 194 秒的剪辑定义由 review/batch_next/queue2.py 调用同目录的 cut.py 与 cinema.py。目录外旧版脚本用于重现先前的美术测试，不应与这套镜位混用。关键数据清单位于 review/cut/axis02：
+    sheet.json                39 个连续取段，共 16 个叙事段；first 含，last 不含。
+    run.json                  冻结的场景及源文件哈希、开关和分辨率。
+    source/                   运行时使用的源码与着色器快照，保留了相对目录。
+    sound-candidates.json     两份 48 kHz、24 位立体声候选和替换范围。
+    proof-index.jpg           实拍 4 个轮迹和轮辐对照点；仅代表这些镜位。
+    R1…R6                     便于复检的无声分卷；整轨另行对齐。
+  这里的 896×504/24p 是检查动作和节奏的预览，不会被放大作成片。4K 原生图像对照见 review/proofs/still-trialC*、still-trialD*。final、old、v1 等历史名字不能当作当前交片标志。
+
+空间与几何
+  东为 +X，北为 +Y，+Z 朝上；街道标高 0，河面约 −4.6 m，观者通常高出脚下 1.65 m。早期审图见 direction/world.json，但其 120 秒旧时序已不适用。
+  planning/lots.py、cadastre.py       地块、非正交偏移和通道保护
+  planning/ground.py、service.py      沿街石路、坡道、卸货带和服务院边界
+  homes_minsk/、homes_hall/、homes_shared/ 独立住处模型。宫廷高地与霍尔家宅不是同一个地方
+  weather/、tack/、wharf_edge/         微风雨滴、马车、码头货轨
+  review/batch_next/                  替换镜位、运行时分层和材质。主片前保留的审片版本
+  native_lab/                         原生采样与新增镜位的独立对照，不默认写回第二版
+  共享几何接口：fixed(s) 送静态实例；mesh() 送 Nx10、float32 顶点三角表，列为 XYZ、单位法线、sRGB 色及材质码；moving(s,t)、move_mesh(t)、billboards(t) 用剪辑映射后的模型秒。camera_at(f) 的参数是影片帧号，不要拿片中秒直接当模型秒。
+  映射普查 review/survey.json 记录 3,728 个普通楼体地块，分 13 类用途、12 类屋顶，其中 2,883 个偏转超过 2°。地块数是程序化体量统计，不是 3,728 座单独雕刻的精模，也不是同一画面的可见数量。特别建筑另搭。6 桥均为概念设计。路灯布置、可见灯罩和逐片元计算范围不是相同数字。
+
+范围与已知边界
+  • 45 条步行分支，共 34,489 个采样位、4,757.66 m 累计路径。按高度分层做静态净空与脚底支撑检查，不保证地图任意位置可走或任意时刻无碰撞。review/clearance-d.json。
+  • 镜位中心静态检查 4,656 帧。另做 80 辆活动马车的摄影机体积抽测、同车道间隔、道路边界和回环排班。时间表测试为 208 秒，4,992×80 = 399,360 组车位，零重置。不是所有市民都参与交通模拟。review/traffic.json 及 review/cut/transit-cam-A/B.json。
+  • 从装船边线到货棚，红绳标识同一箱，升起、移送、过坡、入棚。849 位姿，轨道长 77.6042 m，非全刚体求解。检查包括导向、轮接地和局部通行窗口，位置按分镜有省略。review/cargoCheckC.json 与 review/ramp-times.json。
+  • 马车近景只对转动辐条与铆钉作 20.5 ms 局部曝光。位置、转速、轮缘、车厢及手缰未减速；周期混叠仍不能保证完全消失。review/cut/exposure-measure.json。
+  • 室内、阳台、火焰、蒸汽、水面为近景程序化和实时光照近似，未使用外采演员、空间扫描或离线路径追踪。远处楼房以体量、外立面及大气层为主，无全城室内。
+
+在本机复核
+  进入 Backlund_20261213 项目根目录（realism_city 的上级），用 PowerShell 运行：
+    py -B realism_city/review/verify_pack.py axis02
+  只读检查哈希，不启用显卡，也不更改任何视频。脚本和原生测试依赖 Python 3.12、NumPy、Pillow、ModernGL、glcontext 及 FFmpeg/ffprobe；环境另见 review/cut/axis02/compatibility.json。复现需保留完整项目树。若只移植快照，另建独立根目录，按 source/ 的相对路径还原，提供空的 edit/temp 供生成固定随机种子的噪声缓存，准备相同依赖。不要覆盖现有项目。
+  调试单帧时，在项目根目录临时 PowerShell 进程中执行：
+    $env:BK_FEATURES='+exposure'; $env:BK_SPAN='20.5'
+    py -B realism_city/local_gpu.py realism_city/review/batch_next/paired.py myCheck 896 332 2224 3756
+  输出在 realism_city/review/proofs/；myCheck 为输出前缀，请换成未用名称。896 为检查宽度，改 3840 是原生全尺寸并启用较高光照质量。不要与其他项目批量渲染同时运行。显卡选择只对当前进程生效，不修改系统。显卡驱动或版本变化可能令逐像素结果不同。
+  不要把相片对照、实验静帧、静音分卷或中途待续片段当作正式影片。

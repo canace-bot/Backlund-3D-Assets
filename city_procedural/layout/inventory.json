@@ -1,0 +1,264 @@
+{
+  "title": "贝克兰德｜连续世界 · 美术设定模型",
+  "status": "original noncommercial scene study; design coordinates, not a reproduction of a canonical map or filming footage",
+  "metres": "east +X; north +Y; up +Z; street = 0.000; river = -4.600; eye = local surface +1.650",
+  "base_parcels": 3730,
+  "parcel_bands": {
+    "west": 811,
+    "east": 2047,
+    "port": 872
+  },
+  "facade_families": {
+    "unaltered": 3335,
+    "garden": 136,
+    "rental": 138,
+    "sharing": 121
+  },
+  "avenue_axes_520m_extent": 39,
+  "survey_lamps": 3969,
+  "bridges_x": [
+    -972,
+    -565,
+    -245,
+    110,
+    507,
+    939
+  ],
+  "rail": "3 active consists: lead 22 passenger coaches, companions 4 each. Engine and tender excluded from coach count.",
+  "traffic": "80 moving horse vehicles; parked specimens excluded. 1 steam packet and 1 ferry landing.",
+  "counts_scope": "Ordinary buildings = one placed mass for each surveyed parcel. Excludes custom hero structures, rear sheds, occupants and distant uncounted silhouettes. Axial extents do not promise uninterrupted paving.",
+  "mesh_totals": {
+    "instances": 255668,
+    "raw_triangles": 318726
+  },
+  "modules": {
+    "core": {
+      "instances": 36629,
+      "triangles": 13758
+    },
+    "detail": {
+      "instances": 123441,
+      "triangles": 0
+    },
+    "bk_arch": {
+      "instances": 24417,
+      "triangles": 141934
+    },
+    "bk_transit": {
+      "instances": 19126,
+      "triangles": 15720
+    },
+    "bk_fx": {
+      "instances": 2500,
+      "triangles": 0
+    },
+    "bk_sodela": {
+      "instances": 8690,
+      "triangles": 40215
+    },
+    "bk_queen": {
+      "instances": 6961,
+      "triangles": 36046
+    },
+    "bk_cherwood": {
+      "instances": 3930,
+      "triangles": 28
+    },
+    "bk_eastyard": {
+      "instances": 2859,
+      "triangles": 6720
+    },
+    "bk_parishes": {
+      "instances": 767,
+      "triangles": 604
+    },
+    "bk_quaylife": {
+      "instances": 6257,
+      "triangles": 34298
+    },
+    "bk_station": {
+      "instances": 10824,
+      "triangles": 138
+    },
+    "bk_transfer": {
+      "instances": 5043,
+      "triangles": 2130
+    },
+    "bk_station_link": {
+      "instances": 1890,
+      "triangles": 20752
+    },
+    "bk_threshold": {
+      "instances": 2334,
+      "triangles": 6383
+    }
+  },
+  "inspection": {
+    "checks": "six sphere samples between +0.322 and +1.65 m at intervals <= 14 cm; oriented bounds for instances, nearest triangle for raw mesh",
+    "supports": "each centreline point within 0.157 m of a box top or triangle at its feet, including interpolated stair treads",
+    "paths": 35,
+    "samples": 31538,
+    "sum_of_distinct_path_lengths_m": 4369.55,
+    "obstacles": {},
+    "no_support": {}
+  },
+  "walk": {
+    "length_m": 3709.42,
+    "poses": 26653,
+    "max_3d_step_m": 0.14,
+    "legs": [
+      [
+        "煤气灯下的站台",
+        75.88
+      ],
+      [
+        "南岸出站口",
+        166.17
+      ],
+      [
+        "铁路高架桥下",
+        658.06
+      ],
+      [
+        "西岸引桥",
+        824.64
+      ],
+      [
+        "沿街转向皇后区",
+        1137.52
+      ],
+      [
+        "私人车道",
+        1202.52
+      ],
+      [
+        "正门台阶",
+        1236.31
+      ],
+      [
+        "折回街面",
+        1270.11
+      ],
+      [
+        "杂役通道",
+        1311.13
+      ],
+      [
+        "门铃与收货处",
+        1342.97
+      ],
+      [
+        "退回辅门",
+        1374.82
+      ],
+      [
+        "西侧转角",
+        1631.88
+      ],
+      [
+        "明斯克街的出租屋",
+        1656.82
+      ],
+      [
+        "沿原门退出",
+        1681.75
+      ],
+      [
+        "穿过两类街区",
+        2116.67
+      ],
+      [
+        "红砖拱洞前",
+        2158.36
+      ],
+      [
+        "共用院落到后屋",
+        2207.22
+      ],
+      [
+        "从后屋折回",
+        2256.08
+      ],
+      [
+        "北岸桥头",
+        2477.96
+      ],
+      [
+        "公共渡口街面",
+        2527.03
+      ],
+      [
+        "渡船踏板",
+        2574.02
+      ],
+      [
+        "踏阶上岸",
+        2621.02
+      ],
+      [
+        "回到桥面",
+        2670.09
+      ],
+      [
+        "河面中跨",
+        2836.67
+      ],
+      [
+        "前往货栈",
+        3045.89
+      ],
+      [
+        "行李线与货栈",
+        3636.42
+      ],
+      [
+        "装卸班组下工处",
+        3709.42
+      ]
+    ],
+    "notes": "An out-and-back eye survey; total includes repeated stretches. Not a playback duration. Exterior roads and selected interior visits; public entry, side gates and the boat landing turn back at closed thresholds."
+  },
+  "versions": {
+    "Python": "3.12.0",
+    "numpy": "2.5.3",
+    "Pillow": "12.3.0",
+    "moderngl": "5.13.0"
+  },
+  "sources": {
+    "architecture/bk_arch.py": "5d609a73d91299b0e698384af7bd261821a366757aa45695a5484d3ce4d863b7",
+    "architecture/bk_queen.py": "2326b248c69c7b2a5a711a8f5d67c0428bd5144a4a86dfc5adec093c05ab449e",
+    "architecture/bk_sodela.py": "546f00135e83d22a3e522f0be6f29513ddba3ecb551d86dca79bba09fedac9ca",
+    "architecture_transition/bk_threshold.py": "7eace8bdc90b9f7bcebb0af9d622cd70808fb3a3a7e628175892e851574a9777",
+    "district_bridge/bk_transfer.py": "921be2d625b2942d7583a785f692ccd3f038802ec92157ccfa646e096dc278c2",
+    "district_work/bk_quaylife.py": "79d4befc9552d7dee0c0a20675f1d4df251072c6bb107d43b614084ffa76f351",
+    "edit/camera.py": "f4532bf1ebf2ba2abbc043190b74ea74836f5c8eef9840c3aa9edc371043a283",
+    "edit/coal.py": "86e980ab6d796a0e340685814f56732f52eba0db54cb221b8ca14cd010c5d367",
+    "edit/fieldcheck.py": "431007fc7ddb6c48490232852b1af26d17e972231c2bb1d10938e9af4fb651bc",
+    "edit/seam.py": "5128071b16de415e618ae68add35ef3c3b17a4f53083e0dd46785443bb15cde3",
+    "edit/seamb.py": "c565950dd54fc2e2e9b53310c11f1d9edb6fd41670fcc72befdbd319fe065e13",
+    "edit/social.py": "6d760504eddcb3cdbb0ab4004ea983c8000109105aeaab27f442f8ed133fce80",
+    "edit/src/air.glsl": "863af18a3e1eae2ce4cea23c3f2655e035377d008f27a73d93004eeca71171a2",
+    "edit/src/bloom.glsl": "8c084a87a0f04112726a09761b6b9558ea12346d16b9a1eff6424d65b4660005",
+    "edit/src/dustf.glsl": "90e60ebeca81036c6dbd83d3e8d363fcca0159ab82fc25e6d9ac12aec552f8e9",
+    "edit/src/dustv.glsl": "5304f839891ac844eb01076ef8b85ef5e38dab0713e2c50ed3f6c7087bbc539a",
+    "edit/src/final.glsl": "05261a1759a244b2c2315c3fb5f474b5c6c0b6088d124106027acf82ee65cc4a",
+    "edit/src/objs.glsl": "de5ab922c26be4286c2897bcb1e98e0d07c28c0e41dbee268203fc9692d729b4",
+    "edit/src/quad.glsl": "951a6710fded8c6daf74dfeab89dc83ed7ce387f3d6f84409cdd5837ac462e93",
+    "edit/src/vertex.glsl": "b49315e8d3a6b9f37a62a3853f7a406d0a4d810de2b0229b1433485306427b5e",
+    "edit/studio.py": "288dcf2c53150993b28bb520fda033d975ff417ae11cd3a38b7b4f7d6858c9e6",
+    "edit/visits.py": "da514d0529089ad87e999a22e0abde0f250b1038802f24118f402e0d999af496",
+    "edit/walkbook.py": "fdeeaa3678fd334aaed912b827c9b81489f7adecfe10ec16f72d154154d40ab8",
+    "edit/world.py": "cafd4d119578b9a9f96235defbdc840f00bc7022e445214fa168123f4a1ab839",
+    "fx/bk_fx.py": "c38df32ab2988ea475bc9282e30185a668520922fbc37cc2d4b9492833b161a6",
+    "layout/bk_cherwood.py": "e51425e74737b25092c926cf51ec2988ead99ba5b1a2faf5c11e63e65d25e241",
+    "layout/bk_city.py": "e23e6e3dbd173bff0be83f36a33c3200d2b79d31505c94649372ed40d1228080",
+    "layout/bk_eastyard.py": "838d0b9e98f3cb650bbc7265c15557d4a92643fb35e23f1aebe99c7deb6de391",
+    "layout/bk_parishes.py": "4b0c2e6515006d279ca202042a3221166379e8e6b49c2b148d8f84eb40cd5319",
+    "layout/city.py": "3edfca102a32ede71f14483693be2539dda9db7299031bc56ef7744f75dd8212",
+    "layout/fittings.py": "24c56eac8513a06fc5adc786bdc10355939c01acd2eabaf3fd308764e11da47e",
+    "layout/linen.py": "1e76f3398365fcf7808b313f8da3a897d24163f1a7edaf8b51207ecd99f28ed2",
+    "station/bk_station.py": "a345e9f2e59ab2f1aa05a0045275f31453af74ec19bcb2cf65f647e2c1c46bcb",
+    "station_link/bk_station_link.py": "b91c4419e42a20d4c7494289889a9242635d2cbe2d94f06b5a66e7b73b21e527",
+    "transport/bk_transit.py": "81dab34d46c9280a48586311afc9fdd3630eb373631b20836a9eaf9ad9dff831"
+  }
+}

@@ -1,0 +1,208 @@
+def rail(s,m,a,b,y,h,rust=False):
+    x=(a+b)*.5;w=b-a
+    B(s,x,y,.301,w,.225,.351,CLAY)
+    B(s,x,y,.495,w+.02,.292,.077,ASH)
+    for z0 in (.601,h-.164):B(s,x,y,z0,w,.033,.037,IRON)
+    n=max(2,round(w/.139))
+    for i in range(n+1):
+        q=a+w*i/n
+        if i==0 or i==n:
+            B(s,q,y,.843,.17,.173,1.214,IRON)
+            B(s,q,y,1.451,.197,.202,.092,ZINC)
+            ball(s,(q,y,1.558),.078,DULLGOLD if not rust else IRON)
+        else:
+            g=h+.041*sin(i*.362) if rust else h
+            pipe(s,(q,y,.534),(q+.012*rust*sin(1.731*i),y,g),.0118,IRON)
+            m.lathe((q,y,g-.07),[(.0,.012,None),(.038,.021,IRON),(.091,.01,ZINC),(.12,.029,IRON),(.193,.002,IRON)],4,pi*.25)
+def shrub(s,m,p,h,seed,dead=False):
+    # Radial branches have distinct silhouettes; broad leaves are folded along live veins.
+    rng=random.Random(seed);P=V(p);U=rng.uniform
+    stem=P+Z*h*.381
+    pipe(s,P,stem,.024*h,TWIG)
+    for j in range(8):
+        a=j*2.391+seed;D=V((cos(a),sin(a),0));W=V((-sin(a),cos(a),0))
+        origin=P+Z*h*U(.15,.328);mid=stem+h*(D*U(.08,.281)+Z*U(.0,.281))
+        tip=mid+h*(D*U(.082,.27)+Z*U(.077,.389))
+        pipe(s,origin,mid,.012*h,TWIG);pipe(s,mid,tip,.008*h,TWIG)
+        for t in range(4):
+            q=mid+(tip-mid)*t/4
+            r=q+h*(D*U(-.06,.169)+W*U(-.153,.153)+Z*U(.089,.204))
+            pipe(s,q,r,.0056*h,WOOD)
+            if dead and rng.random()<.91:continue
+            for l in range(10):
+                a0=U(0,tau);d=V((cos(a0),sin(a0),0));w=V((-sin(a0),cos(a0),0))
+                v0=q+(r-q)*U(.33,1.088)
+                v1=v0+h*(d*.068+Z*U(-.019,.072));v2=v1+h*(d*.064-Z*U(.0,.051));e=w*.033*h
+                c=rng.choice([('43563B',31),('596041',31),('4B4F30',31),('767144',31),('67633B',31),('735135',31)])
+                m.q(v0,v1+e,v2,v1-.009*Z,c);m.q(v0,v1-e,v2,v1-.009*Z,tone(c,.77))
+def front(s,m):
+    # Unequal front garden, bent gate and slate paths. The gate opens inward
+    # against the east fence and never occupies the route.
+    y=-6.89
+    B(s,-.37,-3.876,.069,7.691,7.672,.144,SETTS)
+    B(s,-1.63,-4.265,.166,4.794,4.117,.174,MUD)
+    rail(s,m,-4.132,1.246,y,1.24);rail(s,m,2.895,3.388,y,1.23,True)
+    p=V((2.892,-6.791,.157));d=V((-.105,.99,0))
+    for h in (.068,.181,.856,1.053):bar(s,p+h*Z,p+1.437*d+h*Z,.031,IRON)
+    for i in range(11):
+        q=p+i*.141*d
+        pipe(s,q,q+Z*(1.161+.05*sin(i/3)),.018,IRON)
+    for j in range(5):
+        for sig in (-1,1):arc(s,p+Z*.661+d*(.169+j*.272),.112,sig*pi*.51,sig*pi*1.52,.011,IRON,rz(pi*.533)@rx(pi*.5),8)
+    for y0 in (-6.3,-2.231):B(s,-1.65,y0,.247,4.956,.139,.214,BRICK)
+    for x in (-4.049,.754):B(s,x,-4.269,.241,.114,4.109,.201,CLAY)
+    for i,(x,y,h) in enumerate([(-3.51,-5.44,1.45),(-2.81,-5.74,.74),(-3.446,-3.936,.958),(-2.615,-4.114,.89),(-2.917,-2.736,.61),(.166,-4.497,.87),(-.416,-5.439,.42)]):
+        shrub(s,m,(x,y,.231),h,342+i*61)
+    rng=random.Random(516)
+    for j in range(10):
+        v=-7.306+j*.627;x=2.077-.133*sin((j/9.)*pi)
+        pad(m,(x,v,.151),1.362,.615,.036,tone(SLAB,rng.uniform(.882,1.109)),.006,rng.uniform(-.004,.004))
+    for j in range(47):
+        x=rng.uniform(-4.,3.153);v=rng.uniform(-6.653,-1.724)
+        if x>1.5 and x<2.38:continue
+        a=rng.random()*tau;p=V((x,v,.26 if -3.9<x<.68 and -6.26<v<-2.21 else .178))
+        d=V((cos(a),sin(a),.109))
+        w=V((-sin(a),cos(a),0))
+        m.q(p-.06*d,p+w*.022,p+.056*d,p-.006*Z,('815530',31))
+        m.q(p-.06*d,p-w*.022,p+.056*d,p-.006*Z,('79523A',31))
+    # Cast boot scraper and external iron water spigot tucked by the landing.
+    for x in (.837,1.108):cyl(s,(x,-1.09,.24),.017,.177,IRON)
+    B(s,.971,-1.099,.335,.314,.052,.044,IRON)
+    f=F(s,m,-3.637,-.012)
+    f.C(0,.71,.113,.029,.221,IRON);f.T(0,.69,.226,.027,.139,GOLD)
+    f.B(0,.775,.186,.111,.032,.024,DULLGOLD)
+def annex(s,m,x,w,f0,d,z,dr,sg,seed):
+    c=RUSSET if sg==1 else CLAY
+    B(s,x,f0+.5*d,.5*z,w,d,z,c)
+    roof(s,m,x,w,f0,d,z,2.216 if sg==1 else 2.703,c,[x+sg*(.5*w-1.5)])
+    f=F(s,m,x,f0)
+    f.B(0,.419,.048,w,.631,.142,SLAB)
+    f.B(0,3.887,.068,w,.099,.179,ASH)
+    u=dr-x
+    f.B(u,1.669,.03,1.34,2.652,.184,EBONY)
+    f.B(u,1.705,.142,1.178,2.413,.074,PINE if sg==1 else WALNUT)
+    for sign in (-1,1):
+        f.B(u+.692*sign,1.743,.182,.158,2.83,.465,ASH)
+        for v in (1.036,2.011):
+            inset(f,u+sign*.266,v,.222,.453,.763,EBONY if sg>0 else POLISH,.041,.046)
+    f.B(u,2.73,.238,1.099,.277,.073,('906539',4) if sg<0 else PANE)
+    f.B(u,3.108,.195,1.744,.187,.636,LIME)
+    f.B(u,1.468,.248,.423,.082,.059,GOLD)
+    f.C(u+.454,1.444,.302,.043,.115,GOLD)
+    for j in range(3):
+        h=.269+.117*j
+        B(s,dr,f0-.947+j*.312,.5*h,1.719,.32,h,SLAB)
+    for j in range(3):
+        u0=sg*(.28*w-j*w*.291)
+        window(f,u0,5.817,1.381,1.902,seed+j,j==1 and sg<0,False,CREAM if sg<0 else PINE)
+        if sg>0:window(f,u0,8.726,1.204,1.368,seed-j,False)
+    for j,u0 in enumerate([i for i in (-.338*w,-.086*w,.135*w,.352*w) if abs(i-u)>1.249]):
+        dim=.281 if sg>0 else .0
+        if dim:
+            f.B(u0,2.006,.169,1.891,2.744,.337,c)
+        window(f.sub(0,0,dim),u0,2.083,1.411,1.893,seed+j,j==1 and sg>0)
+    downpipe(f,w*.5-.255 if sg>0 else -w*.5+.23,z-.138)
+    # Differing front fence lines leave a staggered but continuous pedestrian edge.
+    y=-6.638 if sg<0 else -7.212
+    rail(s,m,x-.5*w+.167,dr-.846,y,1.23,True)
+    rail(s,m,dr+.846,x+.5*w-.164,y,1.387)
+    b=f0-y
+    B(s,x,y+b*.5,.066,w,b,.132,SETTS)
+    B(s,dr,y+b*.5,.116,1.424,b,.106,SLAB)
+    for i in range(4):
+        px=x+sg*(.195*w-i*.641)
+        shrub(s,m,(px,y+1.029+i*.51,.118),1.311+.762*sin(i*seed),seed*11+i)
+    back=F(s,m,x,f0+d,pi)
+    for x0 in (-.29*w,.0,.292*w):
+        window(back,x0,5.596,1.229,1.753,seed,False)
+        if x0!=0.:window(back,x0,1.951,1.113,1.72,seed+7,False)
+def rear(s,m):
+    for i,(x,w,y,t) in enumerate(((-9.487,10.463,11.436,-9.73),(-.37,7.701,11.467,1.701),(9.075,11.17,13.15,8.87))):
+        rng=random.Random(i*53+4)
+        B(s,x,.5*(22.602+y),.065,w,22.604-y,.13,SETTS)
+        B(s,x-w*.5+.101,.5*(22.64+y),.762,.176,22.64-y,1.509,CLAY)
+        B(s,x-w*.5+.101,.5*(22.64+y),1.563,.27,22.64-y,.108,SLAB)
+        for a,b in ((x-w*.5+.13,t-.676),(t+.673,x+w*.5-.126)):
+            B(s,.5*(a+b),22.468,.74,b-a,.167,1.461,CLAY)
+            B(s,.5*(a+b),22.468,1.519,b-a,.226,.104,ASH)
+        # Separate back doors, kitchen paths, a wood or coal shelter and a short peg line.
+        B(s,t,y+.029,1.594,1.191,.136,2.27,GREEN if i==0 else WALNUT)
+        B(s,t,y+.127,2.216,.921,.047,.736,DULL)
+        for j in (-1,0,1):B(s,t+.273*j,y+.154,2.22,.028,.037,.737,OAK)
+        B(s,t,y+.307,2.854,1.557,.81,.109,TILE)
+        for j in range(2):B(s,t,y+.251+j*.316,.213-.075*j,1.218,.341,.423-.16*j,SLAB)
+        B(s,t,.5*(y+22.464),.115,1.058,22.515-y,.082,SLAB)
+        v=18.342+.613*sin(i*4.32);a=x-1.813
+        B(s,a,v,1.16,2.416,2.681,2.32,WOOD)
+        s.box((a,v,2.334),(2.616,2.896,.147),*TILE,rx(-.081))
+        B(s,a,v+1.385,1.122,1.26,.145,2.117,WALNUT)
+        for k in range(13):B(s,a+(k-6)*.094,v+1.466,1.136,.087,.026,1.976,tone(WOOD,rng.uniform(.86,1.244)))
+        for u in (.411,1.773):B(s,a,v+1.488,u,1.201,.04,.089,IRON)
+        p1=V((a+1.108,v+1.287,2.066));p2=V((x+w*.5-.296,v-.687,1.91))
+        pipe(s,p2-Z*1.834,p2,.032,IRON)
+        knots=[p1+(p2-p1)*q-Z*.249*sin(q*pi) for q in np.linspace(0,1,14)]
+        tube(s,knots,.006,WOOD)
+        if i!=1:
+            for j in range(2,11,3):
+                prev=[]
+                for k in range(12):
+                    u=k/11;d=knots[j-1]+(knots[j+1]-knots[j-1])*u
+                    row=[d+V((.049*sin(v*3.1),.067*sin(v*3.71+u*17),-.787*v)) for v in np.linspace(0,1,5)]
+                    if prev:ribbon(m,prev,row,(('B5A284',31),('655648',31),('968B7F',31))[j//4])
+                    prev=row
+        shrub(s,m,(x+w*.5-.882,20.643,.135),2.618+.412*i,701+i,True)
+@lru_cache(1)
+def local():
+    s=Shapes();m=Mesh()
+    mainhouse(s,m);study(s,m);breakfast(s,m);front(s,m)
+    annex(s,m,-9.45,10.387,-.338,11.774,7.733,-6.723,-1,832)
+    annex(s,m,9.06,11.12,.843,12.307,9.941,6.232,1,514)
+    rear(s,m)
+    return s.freeze(),m.pack()
+@lru_cache(1)
+def make():
+    a,m=local()
+    g=[b.copy() for b in a]
+    for b in g:b[:,:3]+=WORLD
+    t=m.copy();t[:,:3]+=WORLD
+    return g,t
+def fixed(s):
+    for dst,src in zip(s.parts,make()[0]):dst.extend(src)
+def mesh():return make()[1]
+def lights():
+    return [(X+x,Y+y,z,r,g,b,k) for x,y,z,r,g,b,k in [
+        (-2.276,.399,1.871,.93,.496,.237,3.27),
+        (-2.07,3.927,1.08,.362,.124,.048,2.767),
+        (2.014,3.647,2.779,.746,.466,.244,4.142),
+        (2.081,-.679,3.632,.931,.587,.286,4.276),
+        (-9.76,-.758,2.089,.524,.351,.186,2.844),
+        (9.849,.209,2.244,.374,.218,.132,2.847)]]
+def billboards(t):
+    # Short steam curls above the only cup. No persistent floating glyphs.
+    p=[]
+    for j in range(9):
+        v=(t*.758+j/9)%1.
+        p.append((X-.909+.027*sin(v*6.2+t*.6),Y+.357+.067*v*v,1.498+.239*v,.021+.061*v,.757,.734,.698,.103*(1.-v),1.))
+    return np.asarray(p,'f4')
+def walks():
+    begin=[(2.08,-17.,0.),(2.08,-11.12,0.),(2.08,-11.023,.134),(2.08,-8.273,.134),
+           (2.08,-8.2,0.),(2.08,-7.71,.169),(2.08,-6.74,.169),(1.954,-4.3,.169),(2.08,-1.47,.169)]
+    inside=begin+[(2.08,-1.168,.299),(2.08,-.837,.441),(2.08,-.506,.583),
+               (2.08,-.167,.583),(2.08,.612,.603),(2.08,2.756,.603)]
+    room=inside+[(1.389,2.756,.583),(.881,2.756,.583),(.29,2.756,.583),(-.35,2.756,.604),(-.617,1.561,.604)]
+    return {name:[(X+x,Y+y,h) for x,y,h in path] for name,path in {
+      '15-door':inside,'15-room':room,'15-window':begin[:8]+[(1.592,-2.067,.145),(.526,-1.731,.14),(-1.508,-1.904,.14)],
+      '15-landing':inside+[(2.157,4.781,.601)]+[(2.154,5.12+j*.271,.583+.177*(j+1)) for j in range(18)]+[(2.154,10.314,3.7745)]
+      }.items()}
+def viewpoints():
+    return [('Grouped street corner',(-9.4,-16.9,0.),(-.21,.42,3.934),.976),
+        ('Gate',(.66,-8.743,.134),(-.172,-.128,2.763),.946),
+        ('Stoop brass',(.831,-2.921,.14),(1.553,.063,2.148),1.042),
+        ('Bay',(-1.427,-2.091,.14),(-1.474,.704,1.649),1.001),
+        ('Breakfast',(-.489,1.516,.605),(-1.386,.288,1.494),1.043),
+        ('Room',(.58,2.518,.583),(-1.692,1.368,1.623),.832),
+        ('Hall',(1.985,-.72,.441),(2.027,4.129,1.965),.928),
+        ('Walk through',(-1.817,2.475,.605),(-2.201,4.368,1.784),.86)]
+if __name__=='__main__':
+    p,t=make();print('Minsk',sum(len(a) for a in p),'instances',len(t)//3,'triangles')
+    assert np.isfinite(t).all() and all(np.isfinite(a).all() for a in p)

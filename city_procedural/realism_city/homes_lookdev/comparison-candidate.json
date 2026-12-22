@@ -1,0 +1,237 @@
+{
+ "camera_identical": true,
+ "pictures": [
+  {
+   "name": "Fire 41.50",
+   "xywh": [
+    245,
+    182,
+    464,
+    261
+   ],
+   "sources": [
+    {
+     "sha256": "ada873f4b9b193f4c6fa54c65d25d6923eec43635369e96ef54bc62ee89f553b",
+     "min": 0,
+     "max": 255,
+     "mean": 76.24527128198353,
+     "over250": 896,
+     "neutral_clip": 0
+    },
+    {
+     "sha256": "e22e37ea09a4755e6cf669e15195ad4ec66e32cf415bd32fb10bbcb8b6cf7dd4",
+     "min": 0,
+     "max": 255,
+     "mean": 77.78843253181839,
+     "over250": 291,
+     "neutral_clip": 0
+    }
+   ],
+   "delta_mae": 5.08491049015722,
+   "count_over3": 29103
+  },
+  {
+   "name": "Fire 43.17",
+   "xywh": [
+    437,
+    173,
+    464,
+    261
+   ],
+   "sources": [
+    {
+     "sha256": "e412fa69245b6b79483a8e76c9ae3134a144916e9a772f226c0b21c5c245e18a",
+     "min": 0,
+     "max": 255,
+     "mean": 70.46733110934954,
+     "over250": 1679,
+     "neutral_clip": 0
+    },
+    {
+     "sha256": "e863f1c1281c84ff0474a76f5732b102b8bffcbc43b70db7adc89731966927b0",
+     "min": 0,
+     "max": 255,
+     "mean": 71.19308748403576,
+     "over250": 230,
+     "neutral_clip": 0
+    }
+   ],
+   "delta_mae": 8.41137644779143,
+   "count_over3": 44401
+  },
+  {
+   "name": "Fire dogs, close",
+   "xywh": [
+    247,
+    151,
+    464,
+    261
+   ],
+   "sources": [
+    {
+     "sha256": "2655194a20762d436497b18271e576a1403bf3fbba33be0f9cba080c0fc2f4fe",
+     "min": 0,
+     "max": 255,
+     "mean": 91.94552340687893,
+     "over250": 9352,
+     "neutral_clip": 0
+    },
+    {
+     "sha256": "dc2b34b6e0039673e22c351c035bcb4b6f70f9104c72370b82d1e6b469b4bcd0",
+     "min": 0,
+     "max": 255,
+     "mean": 100.88867419738406,
+     "over250": 4077,
+     "neutral_clip": 0
+    }
+   ],
+   "delta_mae": 30.286172766107367,
+   "count_over3": 110301
+  },
+  {
+   "name": "Transom 70.00",
+   "xywh": [
+    314,
+    0,
+    464,
+    261
+   ],
+   "sources": [
+    {
+     "sha256": "c27b732d4da5cdd722a089229f09146b5a336c01177d64ca916b1ee6a774d1e4",
+     "min": 4,
+     "max": 143,
+     "mean": 57.30237922226626,
+     "over250": 0,
+     "neutral_clip": 0
+    },
+    {
+     "sha256": "63159cbfcf626991b41425b8fab514cb29b58ce69bf6fa6b9c0a2ed078d858a3",
+     "min": 4,
+     "max": 143,
+     "mean": 56.32302538864667,
+     "over250": 0,
+     "neutral_clip": 0
+    }
+   ],
+   "delta_mae": 1.0119484079799181,
+   "count_over3": 9142
+  },
+  {
+   "name": "Stove 74.79",
+   "xywh": [
+    282,
+    123,
+    464,
+    261
+   ],
+   "sources": [
+    {
+     "sha256": "7ff328e32b0d158798a298d79b8dd89acb3e9dd940d4a15b29f7d5781db5438b",
+     "min": 0,
+     "max": 212,
+     "mean": 69.52710067380103,
+     "over250": 0,
+     "neutral_clip": 0
+    },
+    {
+     "sha256": "72c529f1124e5e9e3edce8e11a929510dc8496434326800673780446adf6f7e4",
+     "min": 0,
+     "max": 207,
+     "mean": 67.02667679570176,
+     "over250": 0,
+     "neutral_clip": 0
+    }
+   ],
+   "delta_mae": 3.1931507905051304,
+   "count_over3": 22474
+  },
+  {
+   "name": "Frying 75.96",
+   "xywh": [
+    242,
+    113,
+    464,
+    261
+   ],
+   "sources": [
+    {
+     "sha256": "467eed67f1c8983f109a335eb0b38e8ef986195f472c96d4b5ab8265e2c5bd32",
+     "min": 7,
+     "max": 204,
+     "mean": 73.6320930770247,
+     "over250": 0,
+     "neutral_clip": 0
+    },
+    {
+     "sha256": "67be0ac7a77ac6216ffa7a75d26462e2ff6ddf7728e224d5c91bde9e83d0c814",
+     "min": 4,
+     "max": 205,
+     "mean": 67.43109778922799,
+     "over250": 0,
+     "neutral_clip": 0
+    }
+   ],
+   "delta_mae": 7.842410930550051,
+   "count_over3": 41369
+  },
+  {
+   "name": "Frying 76.17",
+   "xywh": [
+    277,
+    115,
+    464,
+    261
+   ],
+   "sources": [
+    {
+     "sha256": "6e508bec9f3c457ba0b6857711e0a5a8f0c4ac26b8d9013fa9baa8e077b2717c",
+     "min": 1,
+     "max": 205,
+     "mean": 64.18457964504339,
+     "over250": 0,
+     "neutral_clip": 0
+    },
+    {
+     "sha256": "734f922a86a5c7e0022543a6c06e9e760f211bf53ef03d9df1b4869806b46d84",
+     "min": 0,
+     "max": 202,
+     "mean": 58.199817236975385,
+     "over250": 0,
+     "neutral_clip": 0
+    }
+   ],
+   "delta_mae": 8.647107720086316,
+   "count_over3": 45977
+  },
+  {
+   "name": "Landing, off-axis",
+   "xywh": [
+    198,
+    81,
+    464,
+    261
+   ],
+   "sources": [
+    {
+     "sha256": "f00bfc77bfc39660c0de6892a17db4f1c1238b8bd80be026fc9a3e39cba34539",
+     "min": 0,
+     "max": 152,
+     "mean": 56.797978046417406,
+     "over250": 0,
+     "neutral_clip": 0
+    },
+    {
+     "sha256": "844e838b5b210742cd0ecee98fb652ed7beb434df21913feb089f31d19191a14",
+     "min": 0,
+     "max": 152,
+     "mean": 46.004114920509096,
+     "over250": 0,
+     "neutral_clip": 0
+    }
+   ],
+   "delta_mae": 11.866032500990883,
+   "count_over3": 86929
+  }
+ ]
+}

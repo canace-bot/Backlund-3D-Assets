@@ -1,0 +1,3195 @@
+[
+  {
+    "clip": "01a-rain-above-the-city",
+    "bus": "Environment",
+    "start_sample": -31200,
+    "first": 0,
+    "last": 10.55,
+    "frames": 684960,
+    "gain": 1.0,
+    "room": "air",
+    "sends": null,
+    "events": [],
+    "hash": "1f7045bb13ee5b3c8e558c727d3b57ea7d91756119b4f6ca27a435efbe192e1b",
+    "start_on_cut": -31200,
+    "gain_db": -0.5,
+    "db_curve": []
+  },
+  {
+    "clip": "02a-lighter-wake",
+    "bus": "Environment",
+    "start_sample": 434400,
+    "first": 9.7,
+    "last": 20.0,
+    "frames": 619680,
+    "gain": 1.0,
+    "room": "river",
+    "sends": null,
+    "events": [],
+    "hash": "2b8f64c2d291586d3f626650a67fc68b6488d52aa738c1c85a1c00518dd1cd9b",
+    "start_on_cut": 434400,
+    "gain_db": 0.0,
+    "db_curve": []
+  },
+  {
+    "clip": "02b-paddle-and-throttle",
+    "bus": "Foley",
+    "start_sample": 448800,
+    "first": 10.0,
+    "last": 20.0,
+    "frames": 611520,
+    "gain": 1.0,
+    "room": "quay",
+    "sends": null,
+    "events": [],
+    "hash": "744410462cdfe82a5f85c9e8ea993f9dfcc8952158dcafcb832fc99fc9572080",
+    "start_on_cut": 448800,
+    "gain_db": 0.0,
+    "db_curve": []
+  },
+  {
+    "clip": "02c-river-horn",
+    "bus": "SFX",
+    "start_sample": 682800,
+    "first": 14.875,
+    "last": 18.5,
+    "frames": 299280,
+    "gain": 1.0,
+    "room": "river",
+    "sends": null,
+    "events": [
+      {
+        "name": "river whistle",
+        "seconds": 14.875,
+        "frame": 357,
+        "sample": 714000
+      },
+      {
+        "name": "valve opens",
+        "seconds": 17.41,
+        "frame": 418,
+        "sample": 835680
+      }
+    ],
+    "hash": "fcc7b5d6c2d92831aba44d9a3107b23a77cc50a3776651577f2b8ae78c15c374",
+    "start_on_cut": 682800,
+    "gain_db": -2.0,
+    "db_curve": []
+  },
+  {
+    "clip": "03a-rail-pressure",
+    "bus": "SFX",
+    "start_sample": 920160,
+    "first": 19.82,
+    "last": 33.0,
+    "frames": 817920,
+    "gain": 1.0,
+    "room": "station",
+    "sends": null,
+    "events": [
+      {
+        "name": "valve opens",
+        "seconds": 21.0,
+        "frame": 504,
+        "sample": 1008000
+      },
+      {
+        "name": "valve opens",
+        "seconds": 23.77,
+        "frame": 570,
+        "sample": 1140960
+      },
+      {
+        "name": "rail whistle",
+        "seconds": 25.6,
+        "frame": 614,
+        "sample": 1228800
+      },
+      {
+        "name": "rail whistle",
+        "seconds": 27.63,
+        "frame": 663,
+        "sample": 1326240
+      },
+      {
+        "name": "valve opens",
+        "seconds": 30.3,
+        "frame": 727,
+        "sample": 1454400
+      }
+    ],
+    "hash": "1dde4a1abe56cfa910b8552180d2f4a2f1d35585c3438c3f8562297dcaa10a2b",
+    "start_on_cut": 920160,
+    "gain_db": -2.7,
+    "db_curve": []
+  },
+  {
+    "clip": "03b-platform-and-bogies",
+    "bus": "Foley",
+    "start_sample": 914880,
+    "first": 19.71,
+    "last": 33.0,
+    "frames": 823200,
+    "gain": 1.0,
+    "room": "station",
+    "sends": null,
+    "events": [
+      {
+        "name": "coal draught",
+        "seconds": 20.18,
+        "frame": 484,
+        "sample": 968640
+      },
+      {
+        "name": "far platform coupling",
+        "seconds": 24.25,
+        "frame": 582,
+        "sample": 1164000
+      }
+    ],
+    "hash": "2f82f2d1cce27455624650abb089d0d93741faf95d0308498609f73d11808761",
+    "start_on_cut": 914880,
+    "gain_db": -0.7,
+    "db_curve": []
+  },
+  {
+    "clip": "04a-gate-and-fire",
+    "bus": "Environment",
+    "start_sample": 1792320,
+    "first": 37.99,
+    "last": 45.24,
+    "frames": 487680,
+    "gain": 1.0,
+    "room": "hall",
+    "sends": null,
+    "events": [],
+    "hash": "e2149008ae11bc8ad3d943417a3c4916a903c155979eecb7e567aa3a12a25e74",
+    "start_on_cut": 1792320,
+    "gain_db": 1.0,
+    "db_curve": []
+  },
+  {
+    "clip": "04b-thresholds-and-brush",
+    "bus": "Foley",
+    "start_sample": 1792800,
+    "first": 38.0,
+    "last": 45.19,
+    "frames": 472320,
+    "gain": 1.0,
+    "room": null,
+    "sends": [
+      [
+        "street",
+        [
+          40.92,
+          0.9,
+          41.23,
+          0.0
+        ]
+      ],
+      [
+        "hall",
+        [
+          41.0,
+          0.0,
+          41.26,
+          1.0
+        ]
+      ]
+    ],
+    "events": [
+      {
+        "name": "waiting carriage",
+        "seconds": 39.48,
+        "frame": 948,
+        "sample": 1895040
+      },
+      {
+        "name": "compressed runner pile",
+        "seconds": 41.373,
+        "frame": 993,
+        "sample": 1985904
+      },
+      {
+        "name": "compressed runner pile",
+        "seconds": 41.896,
+        "frame": 1006,
+        "sample": 2011008
+      },
+      {
+        "name": "compressed runner pile",
+        "seconds": 42.419,
+        "frame": 1018,
+        "sample": 2036112
+      },
+      {
+        "name": "bristle over primed linen",
+        "seconds": 41.889,
+        "frame": 1005,
+        "sample": 2010672
+      },
+      {
+        "name": "bristle over primed linen",
+        "seconds": 42.717,
+        "frame": 1025,
+        "sample": 2050416
+      },
+      {
+        "name": "bristle over primed linen",
+        "seconds": 43.12,
+        "frame": 1035,
+        "sample": 2069760
+      },
+      {
+        "name": "bristle over primed linen",
+        "seconds": 43.98,
+        "frame": 1056,
+        "sample": 2111040
+      },
+      {
+        "name": "brush against jar",
+        "seconds": 44.47,
+        "frame": 1067,
+        "sample": 2134560
+      }
+    ],
+    "hash": "50ecfbde866495be03ca1edf6c9b8e3c318512940c29683671e06d2d1043fa0a",
+    "start_on_cut": 1792800,
+    "gain_db": 0.9,
+    "db_curve": []
+  },
+  {
+    "clip": "04c-trades-and-stairs",
+    "bus": "Foley",
+    "start_sample": 2126880,
+    "first": 44.96,
+    "last": 49.18,
+    "frames": 329760,
+    "gain": 1.0,
+    "room": null,
+    "sends": [
+      [
+        "kitchen",
+        [
+          46.78,
+          0.97,
+          47.42,
+          0.33
+        ]
+      ],
+      [
+        "study",
+        [
+          46.94,
+          0.0,
+          47.39,
+          0.81
+        ]
+      ]
+    ],
+    "events": [
+      {
+        "name": "bell pull cord",
+        "seconds": 45.768,
+        "frame": 1098,
+        "sample": 2196864
+      },
+      {
+        "name": "servants bell",
+        "seconds": 45.9,
+        "frame": 1102,
+        "sample": 2203200
+      },
+      {
+        "name": "first timber step",
+        "seconds": 47.2,
+        "frame": 1133,
+        "sample": 2265600
+      }
+    ],
+    "hash": "6dd7a8f22522e413d5e4007cdb33ea2ec14ba8f9a13d53bac918c010493c3c7a",
+    "start_on_cut": 2126880,
+    "gain_db": -0.4,
+    "db_curve": []
+  },
+  {
+    "clip": "04d-one-table",
+    "bus": "Foley",
+    "start_sample": 2316480,
+    "first": 48.91,
+    "last": 53.21,
+    "frames": 346080,
+    "gain": 1.0,
+    "room": "hall",
+    "sends": null,
+    "events": [
+      {
+        "name": "linen",
+        "seconds": 49.08,
+        "frame": 1178,
+        "sample": 2355840
+      },
+      {
+        "name": "porcelain",
+        "seconds": 49.672,
+        "frame": 1192,
+        "sample": 2384256
+      },
+      {
+        "name": "cover travels",
+        "seconds": 50.37,
+        "frame": 1209,
+        "sample": 2417760
+      },
+      {
+        "name": "same cover across cut",
+        "seconds": 50.72,
+        "frame": 1217,
+        "sample": 2434560
+      },
+      {
+        "name": "same cover across cut",
+        "seconds": 51.034,
+        "frame": 1225,
+        "sample": 2449632
+      }
+    ],
+    "hash": "5859b5c08444f6996982f65a045f0c1f99de21b52a8c077d4a704b5adc625c58",
+    "start_on_cut": 2316480,
+    "gain_db": 1.0,
+    "db_curve": []
+  },
+  {
+    "clip": "04e-avenue-rain",
+    "bus": "Environment",
+    "start_sample": 1548480,
+    "first": 32.91,
+    "last": 38.57,
+    "frames": 412800,
+    "gain": 1.0,
+    "room": "street",
+    "sends": null,
+    "events": [],
+    "hash": "8dffea729f6dbe5b010bc55ec1cd0bbf8adb62815e2eee406312cabf0ab1d6f1",
+    "start_on_cut": 1548480,
+    "gain_db": 0.0,
+    "db_curve": []
+  },
+  {
+    "clip": "04f-avenue-wheels",
+    "bus": "Foley",
+    "start_sample": 1552320,
+    "first": 32.99,
+    "last": 38.34,
+    "frames": 397920,
+    "gain": 1.0,
+    "room": "street",
+    "sends": null,
+    "events": [
+      {
+        "name": "wet carriage 5.62 m/s",
+        "seconds": 32.956,
+        "frame": 791,
+        "sample": 1581888
+      },
+      {
+        "name": "wet carriage 4.27 m/s",
+        "seconds": 36.061,
+        "frame": 865,
+        "sample": 1730928
+      }
+    ],
+    "hash": "c2cdcda0d8bda419128b4cecc607fe2f1509ecbdbd95d8494d6db1a8fccca7f2",
+    "start_on_cut": 1552320,
+    "gain_db": 0.4,
+    "db_curve": []
+  },
+  {
+    "clip": "05a-nave",
+    "bus": "Foley",
+    "start_sample": 2512800,
+    "first": 53.0,
+    "last": 60.27,
+    "frames": 710880,
+    "gain": 1.0,
+    "room": "nave",
+    "sends": null,
+    "events": [
+      {
+        "name": "distant nave steps",
+        "seconds": 53.272375,
+        "frame": 1279,
+        "sample": 2557074
+      },
+      {
+        "name": "clasp inside arcade",
+        "seconds": 56.446,
+        "frame": 1355,
+        "sample": 2709408
+      }
+    ],
+    "hash": "c58e7e2f3573bb51bf066cb60a547f15f5ca84d2486611049fcfb4bc7ce90220",
+    "start_on_cut": 2512800,
+    "gain_db": -0.71,
+    "db_curve": []
+  },
+  {
+    "clip": "05b-flying-buttress",
+    "bus": "Environment",
+    "start_sample": 2509920,
+    "first": 52.94,
+    "last": 61.38,
+    "frames": 583680,
+    "gain": 1.0,
+    "room": "air",
+    "sends": null,
+    "events": [],
+    "hash": "f72590621567d69cd121c344b02c18400714e147f2398228ba5da7e6407fa7b3",
+    "start_on_cut": 2509920,
+    "gain_db": 0.0,
+    "db_curve": []
+  },
+  {
+    "clip": "06a-street-through-glass",
+    "bus": "Environment",
+    "start_sample": 2889600,
+    "first": 60.85,
+    "last": 84.52,
+    "frames": 1252320,
+    "gain": 1.0,
+    "room": "yard",
+    "sends": null,
+    "events": [],
+    "hash": "55ddaa5c607c0e02f501969a51c9a45ce348bda7fc088dbf15b7af2530c8f048",
+    "start_on_cut": 2889600,
+    "gain_db": 0.0,
+    "db_curve": []
+  },
+  {
+    "clip": "06b-Minsk",
+    "bus": "Foley",
+    "start_sample": 2914080,
+    "first": 61.36,
+    "last": 69.96,
+    "frames": 512640,
+    "gain": 1.0,
+    "room": "study",
+    "sends": null,
+    "events": [
+      {
+        "name": "wrought iron",
+        "seconds": 62.73,
+        "frame": 1506,
+        "sample": 3011040
+      },
+      {
+        "name": "Minsk stair",
+        "seconds": 64.20365,
+        "frame": 1541,
+        "sample": 3081775
+      },
+      {
+        "name": "napkin",
+        "seconds": 66.814,
+        "frame": 1604,
+        "sample": 3207072
+      },
+      {
+        "name": "breakfast",
+        "seconds": 68.1,
+        "frame": 1634,
+        "sample": 3268800
+      }
+    ],
+    "hash": "0ecf6efd520d109c2f949e4d0e403dc3b7dc2369fb4663483958dfa869501505",
+    "start_on_cut": 2914080,
+    "gain_db": 1.5,
+    "db_curve": []
+  },
+  {
+    "clip": "06c-shared-door",
+    "bus": "Foley",
+    "start_sample": 3327840,
+    "first": 69.98,
+    "last": 72.56,
+    "frames": 213120,
+    "gain": 1.0,
+    "room": "narrow",
+    "sends": null,
+    "events": [
+      {
+        "name": "shared landing thumb-latch",
+        "seconds": 70.18,
+        "frame": 1684,
+        "sample": 3368640
+      },
+      {
+        "name": "wood over threshold",
+        "seconds": 70.343,
+        "frame": 1688,
+        "sample": 3376464
+      },
+      {
+        "name": "stopped leaf",
+        "seconds": 71.514,
+        "frame": 1716,
+        "sample": 3432672
+      }
+    ],
+    "hash": "a847be3c8e2900decae7f403e338bd2dfb1c0d5d4e0ae94b332f72fcd151fbb8",
+    "start_on_cut": 3327840,
+    "gain_db": 0.3,
+    "db_curve": []
+  },
+  {
+    "clip": "06d-cast-iron-and-paper",
+    "bus": "Foley",
+    "start_sample": 3428160,
+    "first": 72.07,
+    "last": 79.1,
+    "frames": 426720,
+    "gain": 1.0,
+    "room": "narrow",
+    "sends": null,
+    "events": [
+      {
+        "name": "cast iron stove",
+        "seconds": 72.6,
+        "frame": 1742,
+        "sample": 3484800
+      },
+      {
+        "name": "paper edge",
+        "seconds": 75.9,
+        "frame": 1822,
+        "sample": 3643200
+      },
+      {
+        "name": "pencil touches desk",
+        "seconds": 77.47,
+        "frame": 1859,
+        "sample": 3718560
+      }
+    ],
+    "hash": "23f3df22e79a0768fae24a5c7e6a9ebfd1dbde2057f22c87cd15d9d9ab0de0de",
+    "start_on_cut": 3428160,
+    "gain_db": 1.2,
+    "db_curve": []
+  },
+  {
+    "clip": "06e-unmarked",
+    "bus": "Foley",
+    "start_sample": 3783840,
+    "first": 79.48,
+    "last": 84.05,
+    "frames": 360480,
+    "gain": 1.0,
+    "room": "street",
+    "sends": null,
+    "events": [
+      {
+        "name": "bolt",
+        "seconds": 83.2,
+        "frame": 1997,
+        "sample": 3993600
+      }
+    ],
+    "hash": "edd87d50e2c319902fe02b914565bf51b12546b8ca51a493ece199cf340d865d",
+    "start_on_cut": 3783840,
+    "gain_db": 0.8,
+    "db_curve": []
+  },
+  {
+    "clip": "07a-brick-and-water",
+    "bus": "Environment",
+    "start_sample": 3987840,
+    "first": 83.73,
+    "last": 99.54,
+    "frames": 875040,
+    "gain": 1.0,
+    "room": "yard",
+    "sends": null,
+    "events": [],
+    "hash": "4e4343a6d6f47b3047aca2c761ff83b16ee26fb08c24f71e5b09eaeaba68a1bf",
+    "start_on_cut": 3987840,
+    "gain_db": 0.0,
+    "db_curve": []
+  },
+  {
+    "clip": "07b-borrowed-daylight",
+    "bus": "Foley",
+    "start_sample": 4001280,
+    "first": 84.01,
+    "last": 99.03,
+    "frames": 837120,
+    "gain": 1.0,
+    "room": "yard",
+    "sends": [
+      [
+        "yard",
+        [
+          88.82,
+          1.0,
+          89.23,
+          0.31,
+          90.62,
+          0.41,
+          91.21,
+          1.05
+        ]
+      ],
+      [
+        "under",
+        [
+          88.71,
+          0.0,
+          89.52,
+          0.88,
+          90.22,
+          0.78,
+          91.53,
+          0.0
+        ]
+      ]
+    ],
+    "events": [
+      {
+        "name": "puddle",
+        "seconds": 87.2,
+        "frame": 2093,
+        "sample": 4185600
+      },
+      {
+        "name": "barrow at passage mouth",
+        "seconds": 89.74,
+        "frame": 2154,
+        "sample": 4307520
+      },
+      {
+        "name": "washboard",
+        "seconds": 92.7,
+        "frame": 2225,
+        "sample": 4449600
+      },
+      {
+        "name": "linen pulled tight",
+        "seconds": 96.757,
+        "frame": 2322,
+        "sample": 4644336
+      }
+    ],
+    "hash": "0a8b6494a088ebbaea7c092a30919897e10a11847455793c6e63e9770433d255",
+    "start_on_cut": 4001280,
+    "gain_db": -0.3,
+    "db_curve": []
+  },
+  {
+    "clip": "08a-intermittent-foundry",
+    "bus": "SFX",
+    "start_sample": 4713600,
+    "first": 98.85,
+    "last": 108.0,
+    "frames": 600480,
+    "gain": 1.0,
+    "room": "shed",
+    "sends": null,
+    "events": [
+      {
+        "name": "valve opens",
+        "seconds": 99.64,
+        "frame": 2391,
+        "sample": 4782720
+      },
+      {
+        "name": "valve opens",
+        "seconds": 101.44,
+        "frame": 2435,
+        "sample": 4869120
+      },
+      {
+        "name": "valve opens",
+        "seconds": 101.96,
+        "frame": 2447,
+        "sample": 4894080
+      },
+      {
+        "name": "valve opens",
+        "seconds": 104.33,
+        "frame": 2504,
+        "sample": 5007840
+      },
+      {
+        "name": "valve opens",
+        "seconds": 106.15,
+        "frame": 2548,
+        "sample": 5095200
+      },
+      {
+        "name": "valve opens",
+        "seconds": 107.12,
+        "frame": 2571,
+        "sample": 5141760
+      }
+    ],
+    "hash": "062544f7e95b4880f25231bc0919bdaf686824bd492cf2a06cd45dee216abf70",
+    "start_on_cut": 4713600,
+    "gain_db": -0.8,
+    "db_curve": []
+  },
+  {
+    "clip": "09a-bend-and-coal",
+    "bus": "Foley",
+    "start_sample": 5151360,
+    "first": 107.97,
+    "last": 113.27,
+    "frames": 395520,
+    "gain": 1.0,
+    "room": "street",
+    "sends": null,
+    "events": [
+      {
+        "name": "wet carriage 4.27 m/s",
+        "seconds": 108.01,
+        "frame": 2592,
+        "sample": 5184480
+      },
+      {
+        "name": "sacking",
+        "seconds": 110.88,
+        "frame": 2661,
+        "sample": 5322240
+      },
+      {
+        "name": "coal shifts",
+        "seconds": 111.29,
+        "frame": 2671,
+        "sample": 5341920
+      }
+    ],
+    "hash": "dc4ea2b7c42ca15311b625cf9f769bd39da742a253f007fa20945cb8dcff28c2",
+    "start_on_cut": 5151360,
+    "gain_db": 0.5,
+    "db_curve": []
+  },
+  {
+    "clip": "09b-gas-mantle",
+    "bus": "SFX",
+    "start_sample": 5390400,
+    "first": 112.95,
+    "last": 116.5,
+    "frames": 311520,
+    "gain": 1.0,
+    "room": "street",
+    "sends": null,
+    "events": [
+      {
+        "name": "gas jet",
+        "seconds": 112.97,
+        "frame": 2711,
+        "sample": 5422560
+      },
+      {
+        "name": "mantle snuff",
+        "seconds": 115.65,
+        "frame": 2776,
+        "sample": 5551200
+      }
+    ],
+    "hash": "a70f75ae20e69aed6d831d31071c8f03253368aa1d1e929218c345da1942c67d",
+    "start_on_cut": 5390400,
+    "gain_db": 1.8,
+    "db_curve": []
+  },
+  {
+    "clip": "09c-wing-flock",
+    "bus": "SFX",
+    "start_sample": 5392800,
+    "first": 113.0,
+    "last": 119.24,
+    "frames": 440640,
+    "gain": 1.0,
+    "room": "street",
+    "sends": null,
+    "events": [
+      {
+        "name": "near wing",
+        "seconds": 117.802,
+        "frame": 2827,
+        "sample": 5654496
+      },
+      {
+        "name": "flock rises",
+        "seconds": 116.5,
+        "frame": 2796,
+        "sample": 5592000
+      }
+    ],
+    "hash": "ddf10a4056e3ca56eac01fc7e9776e28a006cfba46ef46a9022ddb93fbfa8f70",
+    "start_on_cut": 5392800,
+    "gain_db": 1.1,
+    "db_curve": []
+  },
+  {
+    "clip": "10a-river-and-vault",
+    "bus": "Environment",
+    "start_sample": 5676000,
+    "first": 118.9,
+    "last": 128.6,
+    "frames": 607200,
+    "gain": 1.0,
+    "room": null,
+    "sends": [
+      [
+        "under",
+        [
+          119.0,
+          0.0,
+          120.55,
+          0.32,
+          122.2,
+          1.69,
+          122.78,
+          0.95,
+          123.38,
+          0.12,
+          124.51,
+          0.04,
+          125.0,
+          0.0
+        ]
+      ],
+      [
+        "river",
+        [
+          119.0,
+          1.0,
+          121.0,
+          0.23,
+          122.87,
+          0.38,
+          123.5,
+          0.89,
+          124.75,
+          0.91,
+          125.21,
+          1.12
+        ]
+      ]
+    ],
+    "events": [],
+    "hash": "3842800e35827538757ece7dd562fcc61196bb1c440d2b4a8eae7d980fe65c65",
+    "start_on_cut": 5676000,
+    "gain_db": 1.4,
+    "db_curve": []
+  },
+  {
+    "clip": "10b-ferry-ring",
+    "bus": "Foley",
+    "start_sample": 5680800,
+    "first": 119.0,
+    "last": 128.5,
+    "frames": 599040,
+    "gain": 1.0,
+    "room": null,
+    "sends": [
+      [
+        "under",
+        [
+          119,
+          0.0,
+          121.0,
+          0.42,
+          122.2,
+          1.7,
+          122.78,
+          0.86,
+          123.26,
+          0.14,
+          124.46,
+          0.05,
+          125.0,
+          0.0
+        ]
+      ],
+      [
+        "quay",
+        [
+          124.6,
+          0.0,
+          125.27,
+          0.83,
+          128,
+          1.04
+        ]
+      ]
+    ],
+    "events": [
+      {
+        "name": "ferry mooring ring",
+        "seconds": 125.924,
+        "frame": 3022,
+        "sample": 6044352
+      }
+    ],
+    "hash": "2e32dfb4bc08bb85833533f845396d4c01966b5729d233d6e02bb8963aad7a4b",
+    "start_on_cut": 5680800,
+    "gain_db": 1.5,
+    "db_curve": []
+  },
+  {
+    "clip": "11a-dock-air",
+    "bus": "Environment",
+    "start_sample": 6084480,
+    "first": 127.41,
+    "last": 151.37,
+    "frames": 1299360,
+    "gain": 1.0,
+    "room": null,
+    "sends": [
+      [
+        "quay",
+        [
+          128.0,
+          0.79,
+          134.4,
+          0.97,
+          134.69,
+          0.45,
+          138.34,
+          0.43,
+          138.61,
+          1,
+          146.83,
+          0.74,
+          147.59,
+          0
+        ]
+      ],
+      [
+        "shed",
+        [
+          145.95999999999998,
+          0,
+          147.07999999999998,
+          0.59,
+          147.64999999999998,
+          0.97
+        ]
+      ]
+    ],
+    "events": [],
+    "hash": "8d781d4497c0777f08175079d0b760e6c666808a36f4abf7e1f85a5307c2a417",
+    "start_on_cut": 6084480,
+    "gain_db": 0.0,
+    "db_curve": []
+  },
+  {
+    "clip": "11b-rope-and-winch",
+    "bus": "Foley",
+    "start_sample": 6112800,
+    "first": 128.0,
+    "last": 139.56,
+    "frames": 686400,
+    "gain": 1.0,
+    "room": "quay",
+    "sends": null,
+    "events": [
+      {
+        "name": "strain",
+        "seconds": 128.22,
+        "frame": 3077,
+        "sample": 6154560
+      },
+      {
+        "name": "tension travels",
+        "seconds": 128.22,
+        "frame": 3077,
+        "sample": 6154560
+      },
+      {
+        "name": "hoist body from displacement",
+        "seconds": 128.0,
+        "frame": 3072,
+        "sample": 6144000
+      },
+      {
+        "name": "traverse begins",
+        "seconds": 133.338,
+        "frame": 3200,
+        "sample": 6400224
+      }
+    ],
+    "hash": "be44cfdfd755e325deb543306f446e84450cba5a3856306a3806ef1a52abedaa",
+    "start_on_cut": 6112800,
+    "gain_db": -0.6,
+    "db_curve": []
+  },
+  {
+    "clip": "11c-clerk-and-handcart",
+    "bus": "Foley",
+    "start_sample": 6424320,
+    "first": 134.49,
+    "last": 138.69,
+    "frames": 317760,
+    "gain": 1.0,
+    "room": "yard",
+    "sends": null,
+    "events": [
+      {
+        "name": "clerk crossing",
+        "seconds": 134.608982,
+        "frame": 3231,
+        "sample": 6461231
+      },
+      {
+        "name": "register",
+        "seconds": 135.86,
+        "frame": 3261,
+        "sample": 6521280
+      }
+    ],
+    "hash": "935a9749146b9375b9b8244ac3d826ee2e07ccd14af0d3e36ad8bf682b7c5cd9",
+    "start_on_cut": 6424320,
+    "gain_db": 1.4,
+    "db_curve": []
+  },
+  {
+    "clip": "11d-brake-wheels-and-shed",
+    "bus": "Foley",
+    "start_sample": 6616800,
+    "first": 138.5,
+    "last": 151.13,
+    "frames": 762720,
+    "gain": 1.0,
+    "room": null,
+    "sends": [
+      [
+        "quay",
+        [
+          138.5,
+          1.0,
+          145.0,
+          0.82,
+          146.92,
+          0.53,
+          147.36999999999998,
+          0
+        ]
+      ],
+      [
+        "shed",
+        [
+          145.82,
+          0,
+          146.82999999999998,
+          0.38,
+          147.35,
+          1.26,
+          150.8,
+          1.07
+        ]
+      ]
+    ],
+    "events": [
+      {
+        "name": "wheel velocity",
+        "seconds": 138.5,
+        "frame": 3324,
+        "sample": 6648000
+      },
+      {
+        "name": "brake from measured yaw",
+        "seconds": 138.5,
+        "frame": 3324,
+        "sample": 6648000
+      },
+      {
+        "name": "slow turn",
+        "seconds": 139.45,
+        "frame": 3347,
+        "sample": 6693600
+      },
+      {
+        "name": "wheel contact",
+        "seconds": 142.65,
+        "frame": 3424,
+        "sample": 6847200
+      },
+      {
+        "name": "crest",
+        "seconds": 146.1,
+        "frame": 3506,
+        "sample": 7012800
+      },
+      {
+        "name": "shed lip",
+        "seconds": 147.17,
+        "frame": 3532,
+        "sample": 7064160
+      },
+      {
+        "name": "rests",
+        "seconds": 150.96,
+        "frame": 3623,
+        "sample": 7246080
+      },
+      {
+        "name": "hoop rattle",
+        "seconds": 143.810143,
+        "frame": 3451,
+        "sample": 6902887
+      },
+      {
+        "name": "hoop rattle",
+        "seconds": 144.957256,
+        "frame": 3479,
+        "sample": 6957948
+      },
+      {
+        "name": "hoop rattle",
+        "seconds": 145.726839,
+        "frame": 3497,
+        "sample": 6994888
+      },
+      {
+        "name": "hoop rattle",
+        "seconds": 146.4719,
+        "frame": 3515,
+        "sample": 7030651
+      },
+      {
+        "name": "hoop rattle",
+        "seconds": 147.216962,
+        "frame": 3533,
+        "sample": 7066414
+      },
+      {
+        "name": "hoop rattle",
+        "seconds": 147.962026,
+        "frame": 3551,
+        "sample": 7102177
+      },
+      {
+        "name": "hoop rattle",
+        "seconds": 148.73105,
+        "frame": 3570,
+        "sample": 7139090
+      },
+      {
+        "name": "hoop rattle",
+        "seconds": 149.873229,
+        "frame": 3597,
+        "sample": 7193915
+      }
+    ],
+    "hash": "ef05df942b6169d2a52a53f1b0ac79f06bf383a3f2ad6790ea6006605f5cca1f",
+    "start_on_cut": 6616800,
+    "gain_db": -0.9,
+    "db_curve": []
+  },
+  {
+    "clip": "12a-under-hire",
+    "bus": "Foley",
+    "start_sample": 7216800,
+    "first": 151.0,
+    "last": 160.14,
+    "frames": 579840,
+    "gain": 1.0,
+    "room": "street",
+    "sends": null,
+    "events": [
+      {
+        "name": "harness",
+        "seconds": 151.018,
+        "frame": 3624,
+        "sample": 7248864
+      },
+      {
+        "name": "wet carriage 11.75 m/s",
+        "seconds": 152.0,
+        "frame": 3648,
+        "sample": 7296000
+      }
+    ],
+    "hash": "3825df0ef2f3d2f7cecea65f1ceefde0ba8758137f95acaa43035a13b8e09e46",
+    "start_on_cut": 7216800,
+    "gain_db": -1.5,
+    "db_curve": []
+  },
+  {
+    "clip": "13a-roof-air",
+    "bus": "Environment",
+    "start_sample": 7634880,
+    "first": 159.71,
+    "last": 172.7,
+    "frames": 802080,
+    "gain": 1.0,
+    "room": "air",
+    "sends": null,
+    "events": [],
+    "hash": "bc079a0da2b3087bbf3b0342d48ae9a2724b3b29d16242d12cc0960eb9898eb7",
+    "start_on_cut": 7634880,
+    "gain_db": 0.0,
+    "db_curve": []
+  },
+  {
+    "clip": "14a-escapement",
+    "bus": "Foley",
+    "start_sample": 8080800,
+    "first": 169.0,
+    "last": 172.5,
+    "frames": 435840,
+    "gain": 1.0,
+    "room": "bronze",
+    "sends": null,
+    "events": [
+      {
+        "name": "escapement",
+        "seconds": 169.12,
+        "frame": 4059,
+        "sample": 8117760
+      },
+      {
+        "name": "escapement",
+        "seconds": 169.62,
+        "frame": 4071,
+        "sample": 8141760
+      },
+      {
+        "name": "escapement",
+        "seconds": 170.12,
+        "frame": 4083,
+        "sample": 8165760
+      },
+      {
+        "name": "escapement",
+        "seconds": 170.62,
+        "frame": 4095,
+        "sample": 8189760
+      },
+      {
+        "name": "escapement",
+        "seconds": 171.12,
+        "frame": 4107,
+        "sample": 8213760
+      },
+      {
+        "name": "escapement",
+        "seconds": 171.62,
+        "frame": 4119,
+        "sample": 8237760
+      },
+      {
+        "name": "hammer arm",
+        "seconds": 171.83,
+        "frame": 4124,
+        "sample": 8247840
+      }
+    ],
+    "hash": "2321d52843e9cd78ac68138ed0bd1f159ceef77016d20fcf90bcf94a7638e0aa",
+    "start_on_cut": 8080800,
+    "gain_db": 1.5,
+    "db_curve": []
+  },
+  {
+    "clip": "14b-tower-bell",
+    "bus": "SFX",
+    "start_sample": 8236800,
+    "first": 172.25,
+    "last": 184.21,
+    "frames": 864480,
+    "gain": 1.0,
+    "room": "bronze",
+    "sends": null,
+    "events": [
+      {
+        "name": "strike",
+        "seconds": 172.25,
+        "frame": 4134,
+        "sample": 8268000
+      },
+      {
+        "name": "orbit opens the reflection",
+        "seconds": 177.4,
+        "frame": 4258,
+        "sample": 8515200
+      }
+    ],
+    "hash": "8c11003554ed4366d340e40778e90d4c604e90a7a2b0cf2c3debfdafae71c6bc",
+    "start_on_cut": 8236800,
+    "gain_db": 1.2,
+    "db_curve": []
+  },
+  {
+    "clip": "15a-shadow-air",
+    "bus": "Environment",
+    "start_sample": 8490720,
+    "first": 177.54,
+    "last": 183.66,
+    "frames": 472320,
+    "gain": 1.0,
+    "room": "air",
+    "sends": null,
+    "events": [],
+    "hash": "212a788e4c8c5be848a672fe55d5839cf34541d1c639adbc98cdfa70599f5ec0",
+    "start_on_cut": 8490720,
+    "gain_db": 1.0,
+    "db_curve": []
+  },
+  {
+    "clip": "16a-rain-returns",
+    "bus": "Environment",
+    "start_sample": 8734080,
+    "first": 182.61,
+    "last": 194.22,
+    "frames": 735840,
+    "gain": 1.0,
+    "room": "air",
+    "sends": null,
+    "events": [],
+    "hash": "fa1b2e6867b9197519a8cf4f6c67064f3cd017e12cad89a2146847ff535e6117",
+    "start_on_cut": 8734080,
+    "gain_db": 1.1,
+    "db_curve": []
+  },
+  {
+    "clip": "M1-glass-breath",
+    "bus": "Music",
+    "start_sample": -31200,
+    "first": 0.0,
+    "last": 19.6,
+    "frames": 1133280,
+    "gain": 1.0,
+    "room": "stage",
+    "sends": null,
+    "events": [
+      {
+        "name": "felt 52",
+        "seconds": 0.69,
+        "frame": 17,
+        "sample": 33120
+      },
+      {
+        "name": "felt 59",
+        "seconds": 2.414,
+        "frame": 58,
+        "sample": 115872
+      },
+      {
+        "name": "felt 60",
+        "seconds": 3.093,
+        "frame": 74,
+        "sample": 148464
+      },
+      {
+        "name": "felt 48",
+        "seconds": 6.641,
+        "frame": 159,
+        "sample": 318768
+      },
+      {
+        "name": "felt 55",
+        "seconds": 7.371,
+        "frame": 177,
+        "sample": 353808
+      },
+      {
+        "name": "felt 64",
+        "seconds": 8.501,
+        "frame": 204,
+        "sample": 408048
+      },
+      {
+        "name": "felt 47",
+        "seconds": 11.49,
+        "frame": 276,
+        "sample": 551520
+      },
+      {
+        "name": "felt 54",
+        "seconds": 12.42,
+        "frame": 298,
+        "sample": 596160
+      },
+      {
+        "name": "felt 55",
+        "seconds": 17.547,
+        "frame": 421,
+        "sample": 842256
+      },
+      {
+        "name": "felt 52",
+        "seconds": 18.21,
+        "frame": 437,
+        "sample": 874080
+      },
+      {
+        "name": "bow 40",
+        "seconds": 0.0,
+        "frame": 0,
+        "sample": 0
+      },
+      {
+        "name": "bow 47",
+        "seconds": 1.533,
+        "frame": 37,
+        "sample": 73584
+      },
+      {
+        "name": "bow 55~54",
+        "seconds": 4.01,
+        "frame": 96,
+        "sample": 192480
+      },
+      {
+        "name": "bow 36",
+        "seconds": 5.876,
+        "frame": 141,
+        "sample": 282048
+      },
+      {
+        "name": "bow 52~50",
+        "seconds": 7.981,
+        "frame": 192,
+        "sample": 383088
+      },
+      {
+        "name": "bow 35",
+        "seconds": 10.85,
+        "frame": 260,
+        "sample": 520800
+      },
+      {
+        "name": "bow 31",
+        "seconds": 16.6,
+        "frame": 398,
+        "sample": 796800
+      },
+      {
+        "name": "bow 38",
+        "seconds": 17.31,
+        "frame": 415,
+        "sample": 830880
+      },
+      {
+        "name": "reed 59",
+        "seconds": 4.741,
+        "frame": 114,
+        "sample": 227568
+      },
+      {
+        "name": "reed 57",
+        "seconds": 8.61,
+        "frame": 207,
+        "sample": 413280
+      },
+      {
+        "name": "reed 54",
+        "seconds": 12.091,
+        "frame": 290,
+        "sample": 580368
+      }
+    ],
+    "hash": "74fff0a4370fbe554fde3cb4a2f45432b9636e30848b0dada49ad3a599119ac3",
+    "start_on_cut": -31200,
+    "gain_db": 0.0,
+    "db_curve": [
+      0,
+      1.6,
+      9,
+      1.0,
+      11,
+      -0.8,
+      14,
+      -1.9,
+      17,
+      -1.5,
+      18.5,
+      0.0
+    ]
+  },
+  {
+    "clip": "M2-iron-pulse",
+    "bus": "Music",
+    "start_sample": 871200,
+    "first": 18.8,
+    "last": 38.07,
+    "frames": 1117440,
+    "gain": 1.0,
+    "room": "stage",
+    "sends": null,
+    "events": [
+      {
+        "name": "felt 40",
+        "seconds": 19.34,
+        "frame": 464,
+        "sample": 928320
+      },
+      {
+        "name": "felt 47",
+        "seconds": 22.398,
+        "frame": 538,
+        "sample": 1075104
+      },
+      {
+        "name": "felt 48",
+        "seconds": 23.091,
+        "frame": 554,
+        "sample": 1108368
+      },
+      {
+        "name": "felt 55",
+        "seconds": 24.28,
+        "frame": 583,
+        "sample": 1165440
+      },
+      {
+        "name": "felt 52",
+        "seconds": 30.187,
+        "frame": 724,
+        "sample": 1448976
+      },
+      {
+        "name": "felt 59",
+        "seconds": 31.07,
+        "frame": 746,
+        "sample": 1491360
+      },
+      {
+        "name": "felt 60",
+        "seconds": 31.72,
+        "frame": 761,
+        "sample": 1522560
+      },
+      {
+        "name": "felt 55",
+        "seconds": 34.181,
+        "frame": 820,
+        "sample": 1640688
+      },
+      {
+        "name": "felt 59",
+        "seconds": 35.604,
+        "frame": 854,
+        "sample": 1708992
+      },
+      {
+        "name": "felt 62",
+        "seconds": 36.316,
+        "frame": 872,
+        "sample": 1743168
+      },
+      {
+        "name": "bow 40",
+        "seconds": 19.46,
+        "frame": 467,
+        "sample": 934080
+      },
+      {
+        "name": "bow 47",
+        "seconds": 21.58,
+        "frame": 518,
+        "sample": 1035840
+      },
+      {
+        "name": "bow 36",
+        "seconds": 22.88,
+        "frame": 549,
+        "sample": 1098240
+      },
+      {
+        "name": "bow 35",
+        "seconds": 27.02,
+        "frame": 648,
+        "sample": 1296960
+      },
+      {
+        "name": "bow 40",
+        "seconds": 29.54,
+        "frame": 709,
+        "sample": 1417920
+      },
+      {
+        "name": "bow 55~54",
+        "seconds": 30.96,
+        "frame": 743,
+        "sample": 1486080
+      },
+      {
+        "name": "bow 43",
+        "seconds": 33.197,
+        "frame": 797,
+        "sample": 1593456
+      },
+      {
+        "name": "bow 50~52",
+        "seconds": 34.37,
+        "frame": 825,
+        "sample": 1649760
+      },
+      {
+        "name": "reed 55",
+        "seconds": 22.63,
+        "frame": 543,
+        "sample": 1086240
+      },
+      {
+        "name": "reed 59",
+        "seconds": 30.68,
+        "frame": 736,
+        "sample": 1472640
+      },
+      {
+        "name": "reed 66",
+        "seconds": 35.58,
+        "frame": 854,
+        "sample": 1707840
+      },
+      {
+        "name": "pizz 40",
+        "seconds": 18.93,
+        "frame": 454,
+        "sample": 908640
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 19.58,
+        "frame": 470,
+        "sample": 939840
+      },
+      {
+        "name": "pizz 48",
+        "seconds": 20.15,
+        "frame": 484,
+        "sample": 967200
+      },
+      {
+        "name": "pizz 40",
+        "seconds": 21.9,
+        "frame": 526,
+        "sample": 1051200
+      },
+      {
+        "name": "pizz 35",
+        "seconds": 22.66,
+        "frame": 544,
+        "sample": 1087680
+      },
+      {
+        "name": "pizz 36",
+        "seconds": 24.674,
+        "frame": 592,
+        "sample": 1184352
+      },
+      {
+        "name": "pizz 43",
+        "seconds": 25.12,
+        "frame": 603,
+        "sample": 1205760
+      },
+      {
+        "name": "pizz 35",
+        "seconds": 28.89,
+        "frame": 693,
+        "sample": 1386720
+      },
+      {
+        "name": "pizz 40",
+        "seconds": 29.71,
+        "frame": 713,
+        "sample": 1426080
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 30.31,
+        "frame": 727,
+        "sample": 1454880
+      },
+      {
+        "name": "pizz 48",
+        "seconds": 30.63,
+        "frame": 735,
+        "sample": 1470240
+      },
+      {
+        "name": "pizz 43",
+        "seconds": 31.634,
+        "frame": 759,
+        "sample": 1518432
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 32.061,
+        "frame": 769,
+        "sample": 1538928
+      },
+      {
+        "name": "pizz 50",
+        "seconds": 32.59,
+        "frame": 782,
+        "sample": 1564320
+      },
+      {
+        "name": "pizz 43",
+        "seconds": 33.17,
+        "frame": 796,
+        "sample": 1592160
+      }
+    ],
+    "hash": "d8da724d7bf42394780930402cb545f758a85d98f3570a600e88e894663e465b",
+    "start_on_cut": 871200,
+    "gain_db": 0.0,
+    "db_curve": [
+      18,
+      -1.0,
+      20,
+      -2.0,
+      22.5,
+      -0.8,
+      25.41,
+      -2.4,
+      30.0,
+      -2.8,
+      31,
+      -0.4
+    ]
+  },
+  {
+    "clip": "M3-two-sides-of-linen",
+    "bus": "Music",
+    "start_sample": 1779360,
+    "first": 37.72,
+    "last": 60.92,
+    "frames": 1306080,
+    "gain": 1.0,
+    "room": "stage",
+    "sends": null,
+    "events": [
+      {
+        "name": "felt 55",
+        "seconds": 38.283,
+        "frame": 919,
+        "sample": 1837584
+      },
+      {
+        "name": "felt 64",
+        "seconds": 38.297,
+        "frame": 919,
+        "sample": 1838256
+      },
+      {
+        "name": "felt 71",
+        "seconds": 39.814,
+        "frame": 956,
+        "sample": 1911072
+      },
+      {
+        "name": "felt 72",
+        "seconds": 40.742,
+        "frame": 978,
+        "sample": 1955616
+      },
+      {
+        "name": "felt 52",
+        "seconds": 42.402,
+        "frame": 1018,
+        "sample": 2035296
+      },
+      {
+        "name": "felt 59",
+        "seconds": 43.297,
+        "frame": 1039,
+        "sample": 2078256
+      },
+      {
+        "name": "felt 60",
+        "seconds": 44.203,
+        "frame": 1061,
+        "sample": 2121744
+      },
+      {
+        "name": "felt 47",
+        "seconds": 46.828,
+        "frame": 1124,
+        "sample": 2247744
+      },
+      {
+        "name": "felt 54",
+        "seconds": 48.064,
+        "frame": 1154,
+        "sample": 2307072
+      },
+      {
+        "name": "felt 48",
+        "seconds": 49.237,
+        "frame": 1182,
+        "sample": 2363376
+      },
+      {
+        "name": "felt 55",
+        "seconds": 49.298,
+        "frame": 1183,
+        "sample": 2366304
+      },
+      {
+        "name": "felt 64",
+        "seconds": 51.72,
+        "frame": 1241,
+        "sample": 2482560
+      },
+      {
+        "name": "felt 40",
+        "seconds": 53.061,
+        "frame": 1273,
+        "sample": 2546928
+      },
+      {
+        "name": "felt 47",
+        "seconds": 53.097,
+        "frame": 1274,
+        "sample": 2548656
+      },
+      {
+        "name": "felt 59",
+        "seconds": 58.698,
+        "frame": 1409,
+        "sample": 2817504
+      },
+      {
+        "name": "felt 60",
+        "seconds": 59.657,
+        "frame": 1432,
+        "sample": 2863536
+      },
+      {
+        "name": "bow 48",
+        "seconds": 37.74,
+        "frame": 906,
+        "sample": 1811520
+      },
+      {
+        "name": "bow 55~52",
+        "seconds": 39.156,
+        "frame": 940,
+        "sample": 1879488
+      },
+      {
+        "name": "bow 45",
+        "seconds": 42.119,
+        "frame": 1011,
+        "sample": 2021712
+      },
+      {
+        "name": "bow 35",
+        "seconds": 46.43,
+        "frame": 1114,
+        "sample": 2228640
+      },
+      {
+        "name": "bow 36",
+        "seconds": 49.07,
+        "frame": 1178,
+        "sample": 2355360
+      },
+      {
+        "name": "bow 43",
+        "seconds": 50.12,
+        "frame": 1203,
+        "sample": 2405760
+      },
+      {
+        "name": "bow 40",
+        "seconds": 52.86,
+        "frame": 1269,
+        "sample": 2537280
+      },
+      {
+        "name": "bow 47~48",
+        "seconds": 53.43,
+        "frame": 1282,
+        "sample": 2564640
+      },
+      {
+        "name": "bow 55~54",
+        "seconds": 54.321,
+        "frame": 1304,
+        "sample": 2607408
+      },
+      {
+        "name": "reed 67",
+        "seconds": 38.53,
+        "frame": 925,
+        "sample": 1849440
+      },
+      {
+        "name": "reed 64",
+        "seconds": 42.54,
+        "frame": 1021,
+        "sample": 2041920
+      },
+      {
+        "name": "reed 52",
+        "seconds": 53.14,
+        "frame": 1275,
+        "sample": 2550720
+      },
+      {
+        "name": "reed 59",
+        "seconds": 54.07,
+        "frame": 1298,
+        "sample": 2595360
+      },
+      {
+        "name": "reed 64",
+        "seconds": 56.374,
+        "frame": 1353,
+        "sample": 2705952
+      }
+    ],
+    "hash": "3bf166e8d6662acf3ca9c50db90f01eee946e12b48cfc0089ba4976eccb5a4ff",
+    "start_on_cut": 1779360,
+    "gain_db": 0.0,
+    "db_curve": [
+      38,
+      -2.0,
+      41.2,
+      -2.0,
+      44,
+      -3.4,
+      45.2,
+      -4.8,
+      47.2,
+      -4.4,
+      49.0,
+      -3.6,
+      52.67,
+      -4.3,
+      53.4,
+      0.0,
+      59.9,
+      -0.6
+    ]
+  },
+  {
+    "clip": "M4-paper-round",
+    "bus": "Music",
+    "start_sample": 2886720,
+    "first": 60.79,
+    "last": 84.09,
+    "frames": 1310880,
+    "gain": 1.0,
+    "room": "stage",
+    "sends": null,
+    "events": [
+      {
+        "name": "felt 52",
+        "seconds": 61.034,
+        "frame": 1465,
+        "sample": 2929632
+      },
+      {
+        "name": "felt 59",
+        "seconds": 62.89,
+        "frame": 1509,
+        "sample": 3018720
+      },
+      {
+        "name": "felt 60",
+        "seconds": 63.43,
+        "frame": 1522,
+        "sample": 3044640
+      },
+      {
+        "name": "felt 55",
+        "seconds": 66.614,
+        "frame": 1599,
+        "sample": 3197472
+      },
+      {
+        "name": "felt 64",
+        "seconds": 66.683,
+        "frame": 1600,
+        "sample": 3200784
+      },
+      {
+        "name": "felt 62",
+        "seconds": 67.53,
+        "frame": 1621,
+        "sample": 3241440
+      },
+      {
+        "name": "felt 59",
+        "seconds": 68.841,
+        "frame": 1652,
+        "sample": 3304368
+      },
+      {
+        "name": "felt 47",
+        "seconds": 71.84,
+        "frame": 1724,
+        "sample": 3448320
+      },
+      {
+        "name": "felt 54",
+        "seconds": 73.214,
+        "frame": 1757,
+        "sample": 3514272
+      },
+      {
+        "name": "felt 55",
+        "seconds": 74.42,
+        "frame": 1786,
+        "sample": 3572160
+      },
+      {
+        "name": "felt 54",
+        "seconds": 77.143,
+        "frame": 1851,
+        "sample": 3702864
+      },
+      {
+        "name": "felt 47",
+        "seconds": 78.471,
+        "frame": 1883,
+        "sample": 3766608
+      },
+      {
+        "name": "felt 50",
+        "seconds": 79.538,
+        "frame": 1909,
+        "sample": 3817824
+      },
+      {
+        "name": "felt 53",
+        "seconds": 80.337,
+        "frame": 1928,
+        "sample": 3856176
+      },
+      {
+        "name": "felt 52",
+        "seconds": 82.076,
+        "frame": 1970,
+        "sample": 3939648
+      },
+      {
+        "name": "bow 40",
+        "seconds": 60.83,
+        "frame": 1460,
+        "sample": 2919840
+      },
+      {
+        "name": "bow 48",
+        "seconds": 63.61,
+        "frame": 1527,
+        "sample": 3053280
+      },
+      {
+        "name": "bow 52~50",
+        "seconds": 65.317,
+        "frame": 1568,
+        "sample": 3135216
+      },
+      {
+        "name": "bow 35",
+        "seconds": 69.56,
+        "frame": 1669,
+        "sample": 3338880
+      },
+      {
+        "name": "bow 42",
+        "seconds": 72.419,
+        "frame": 1738,
+        "sample": 3476112
+      },
+      {
+        "name": "bow 43",
+        "seconds": 74.11,
+        "frame": 1779,
+        "sample": 3557280
+      },
+      {
+        "name": "bow 35",
+        "seconds": 77.14,
+        "frame": 1851,
+        "sample": 3702720
+      },
+      {
+        "name": "bow 38~41",
+        "seconds": 80.12,
+        "frame": 1923,
+        "sample": 3845760
+      },
+      {
+        "name": "reed 55",
+        "seconds": 63.77,
+        "frame": 1530,
+        "sample": 3060960
+      },
+      {
+        "name": "reed 59",
+        "seconds": 67.01,
+        "frame": 1608,
+        "sample": 3216480
+      },
+      {
+        "name": "reed 59",
+        "seconds": 73.86,
+        "frame": 1773,
+        "sample": 3545280
+      },
+      {
+        "name": "reed 56",
+        "seconds": 79.39,
+        "frame": 1905,
+        "sample": 3810720
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 75.005,
+        "frame": 1800,
+        "sample": 3600240
+      },
+      {
+        "name": "pizz 48",
+        "seconds": 75.32,
+        "frame": 1808,
+        "sample": 3615360
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 77.86,
+        "frame": 1869,
+        "sample": 3737280
+      }
+    ],
+    "hash": "d9e37d00c20c5891c9f0297c08dd1402e9a6ffaed3f6dd073dff41bbad1bdd2e",
+    "start_on_cut": 2886720,
+    "gain_db": 0.0,
+    "db_curve": [
+      60,
+      -1.0,
+      62,
+      -2.4,
+      66.42,
+      -3.6,
+      68.78,
+      -3.9,
+      69.77,
+      -4.6,
+      71.33,
+      -4.85,
+      72.43,
+      -3.2,
+      75.68,
+      -4.4,
+      78.01,
+      -2.1,
+      82.89,
+      -3.3,
+      83.23,
+      -5.0
+    ]
+  },
+  {
+    "clip": "M5-borrowed-fire",
+    "bus": "Music",
+    "start_sample": 3992640,
+    "first": 83.83,
+    "last": 115.42,
+    "frames": 1708800,
+    "gain": 1.0,
+    "room": "stage",
+    "sends": null,
+    "events": [
+      {
+        "name": "felt 40",
+        "seconds": 84.199,
+        "frame": 2021,
+        "sample": 4041552
+      },
+      {
+        "name": "felt 47",
+        "seconds": 86.008,
+        "frame": 2064,
+        "sample": 4128384
+      },
+      {
+        "name": "felt 48",
+        "seconds": 86.619,
+        "frame": 2079,
+        "sample": 4157712
+      },
+      {
+        "name": "felt 43",
+        "seconds": 89.217,
+        "frame": 2141,
+        "sample": 4282416
+      },
+      {
+        "name": "felt 50",
+        "seconds": 90.478,
+        "frame": 2171,
+        "sample": 4342944
+      },
+      {
+        "name": "felt 47",
+        "seconds": 93.992,
+        "frame": 2256,
+        "sample": 4511616
+      },
+      {
+        "name": "felt 48",
+        "seconds": 95.821,
+        "frame": 2300,
+        "sample": 4599408
+      },
+      {
+        "name": "felt 52",
+        "seconds": 97.404,
+        "frame": 2338,
+        "sample": 4675392
+      },
+      {
+        "name": "felt 35",
+        "seconds": 99.16,
+        "frame": 2380,
+        "sample": 4759680
+      },
+      {
+        "name": "felt 35",
+        "seconds": 104.226,
+        "frame": 2501,
+        "sample": 5002848
+      },
+      {
+        "name": "felt 47",
+        "seconds": 108.432,
+        "frame": 2602,
+        "sample": 5204736
+      },
+      {
+        "name": "felt 54",
+        "seconds": 109.48,
+        "frame": 2628,
+        "sample": 5255040
+      },
+      {
+        "name": "felt 55",
+        "seconds": 110.751,
+        "frame": 2658,
+        "sample": 5316048
+      },
+      {
+        "name": "felt 52",
+        "seconds": 112.913,
+        "frame": 2710,
+        "sample": 5419824
+      },
+      {
+        "name": "felt 59",
+        "seconds": 113.87,
+        "frame": 2733,
+        "sample": 5465760
+      },
+      {
+        "name": "bow 40",
+        "seconds": 83.91,
+        "frame": 2014,
+        "sample": 4027680
+      },
+      {
+        "name": "bow 47~48",
+        "seconds": 86.09,
+        "frame": 2066,
+        "sample": 4132320
+      },
+      {
+        "name": "bow 43",
+        "seconds": 88.65,
+        "frame": 2128,
+        "sample": 4255200
+      },
+      {
+        "name": "bow 38",
+        "seconds": 91.008,
+        "frame": 2184,
+        "sample": 4368384
+      },
+      {
+        "name": "bow 35",
+        "seconds": 93.36,
+        "frame": 2241,
+        "sample": 4481280
+      },
+      {
+        "name": "bow 36",
+        "seconds": 95.278,
+        "frame": 2287,
+        "sample": 4573344
+      },
+      {
+        "name": "bow 48~47",
+        "seconds": 96.03,
+        "frame": 2305,
+        "sample": 4609440
+      },
+      {
+        "name": "bow 35",
+        "seconds": 98.966,
+        "frame": 2375,
+        "sample": 4750368
+      },
+      {
+        "name": "bow 38~40",
+        "seconds": 101.88,
+        "frame": 2445,
+        "sample": 4890240
+      },
+      {
+        "name": "bow 35",
+        "seconds": 104.28,
+        "frame": 2503,
+        "sample": 5005440
+      },
+      {
+        "name": "bow 40",
+        "seconds": 107.74,
+        "frame": 2586,
+        "sample": 5171520
+      },
+      {
+        "name": "bow 47",
+        "seconds": 109.664,
+        "frame": 2632,
+        "sample": 5263872
+      },
+      {
+        "name": "bow 48",
+        "seconds": 112.159,
+        "frame": 2692,
+        "sample": 5383632
+      },
+      {
+        "name": "bow 55",
+        "seconds": 113.192,
+        "frame": 2717,
+        "sample": 5433216
+      },
+      {
+        "name": "reed 52",
+        "seconds": 84.51,
+        "frame": 2028,
+        "sample": 4056480
+      },
+      {
+        "name": "reed 54",
+        "seconds": 89.49,
+        "frame": 2148,
+        "sample": 4295520
+      },
+      {
+        "name": "reed 53",
+        "seconds": 93.91,
+        "frame": 2254,
+        "sample": 4507680
+      },
+      {
+        "name": "reed 52",
+        "seconds": 96.043,
+        "frame": 2305,
+        "sample": 4610064
+      },
+      {
+        "name": "reed 50",
+        "seconds": 101.046,
+        "frame": 2425,
+        "sample": 4850208
+      },
+      {
+        "name": "reed 52",
+        "seconds": 108.13,
+        "frame": 2595,
+        "sample": 5190240
+      },
+      {
+        "name": "reed 59",
+        "seconds": 112.092,
+        "frame": 2690,
+        "sample": 5380416
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 97.9,
+        "frame": 2350,
+        "sample": 4699200
+      },
+      {
+        "name": "pizz 48",
+        "seconds": 98.435,
+        "frame": 2362,
+        "sample": 4724880
+      },
+      {
+        "name": "pizz 35",
+        "seconds": 99.118,
+        "frame": 2379,
+        "sample": 4757664
+      },
+      {
+        "name": "pizz 42",
+        "seconds": 99.81,
+        "frame": 2395,
+        "sample": 4790880
+      },
+      {
+        "name": "pizz 43",
+        "seconds": 100.18,
+        "frame": 2404,
+        "sample": 4808640
+      },
+      {
+        "name": "pizz 35",
+        "seconds": 101.237,
+        "frame": 2430,
+        "sample": 4859376
+      },
+      {
+        "name": "pizz 38",
+        "seconds": 101.966,
+        "frame": 2447,
+        "sample": 4894368
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 103.035,
+        "frame": 2473,
+        "sample": 4945680
+      },
+      {
+        "name": "pizz 48",
+        "seconds": 103.732,
+        "frame": 2490,
+        "sample": 4979136
+      },
+      {
+        "name": "pizz 35",
+        "seconds": 105.164,
+        "frame": 2524,
+        "sample": 5047872
+      },
+      {
+        "name": "pizz 42",
+        "seconds": 106.211,
+        "frame": 2549,
+        "sample": 5098128
+      },
+      {
+        "name": "pizz 43",
+        "seconds": 106.91,
+        "frame": 2566,
+        "sample": 5131680
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 107.29,
+        "frame": 2575,
+        "sample": 5149920
+      }
+    ],
+    "hash": "49948aa68530ec5d3a4f7894d406a5da60e6114ce247badda427c9b81f160883",
+    "start_on_cut": 3992640,
+    "gain_db": 0.0,
+    "db_curve": [
+      83,
+      -1.7,
+      88.0,
+      -0.8,
+      91.92,
+      -1.1,
+      92.7,
+      -3.4,
+      95.8,
+      -3.5,
+      99.9,
+      -0.8,
+      107.61,
+      -0.4,
+      110.7,
+      -2.0,
+      113.93,
+      -2.4,
+      115.3,
+      -8.0,
+      115.65,
+      -65.0,
+      115.77,
+      -95.0
+    ]
+  },
+  {
+    "clip": "M6-through-the-arch",
+    "bus": "Music",
+    "start_sample": 5641440,
+    "first": 118.18,
+    "last": 151.2,
+    "frames": 1777440,
+    "gain": 1.0,
+    "room": "stage",
+    "sends": null,
+    "events": [
+      {
+        "name": "felt 52",
+        "seconds": 118.77,
+        "frame": 2850,
+        "sample": 5700960
+      },
+      {
+        "name": "felt 59",
+        "seconds": 121.08,
+        "frame": 2906,
+        "sample": 5811840
+      },
+      {
+        "name": "felt 60",
+        "seconds": 122.66,
+        "frame": 2944,
+        "sample": 5887680
+      },
+      {
+        "name": "felt 48",
+        "seconds": 125.112,
+        "frame": 3003,
+        "sample": 6005376
+      },
+      {
+        "name": "felt 55",
+        "seconds": 125.213,
+        "frame": 3005,
+        "sample": 6010224
+      },
+      {
+        "name": "felt 59",
+        "seconds": 126.75,
+        "frame": 3042,
+        "sample": 6084000
+      },
+      {
+        "name": "felt 47",
+        "seconds": 130.771,
+        "frame": 3139,
+        "sample": 6277008
+      },
+      {
+        "name": "felt 52",
+        "seconds": 134.616,
+        "frame": 3231,
+        "sample": 6461568
+      },
+      {
+        "name": "felt 55",
+        "seconds": 135.351,
+        "frame": 3248,
+        "sample": 6496848
+      },
+      {
+        "name": "felt 54",
+        "seconds": 137.271,
+        "frame": 3295,
+        "sample": 6589008
+      },
+      {
+        "name": "felt 42",
+        "seconds": 139.7,
+        "frame": 3353,
+        "sample": 6705600
+      },
+      {
+        "name": "felt 47",
+        "seconds": 143.304,
+        "frame": 3439,
+        "sample": 6878592
+      },
+      {
+        "name": "felt 48",
+        "seconds": 146.481,
+        "frame": 3516,
+        "sample": 7031088
+      },
+      {
+        "name": "felt 40",
+        "seconds": 149.47,
+        "frame": 3587,
+        "sample": 7174560
+      },
+      {
+        "name": "bow 40",
+        "seconds": 118.36,
+        "frame": 2841,
+        "sample": 5681280
+      },
+      {
+        "name": "bow 47~48",
+        "seconds": 120.313,
+        "frame": 2888,
+        "sample": 5775024
+      },
+      {
+        "name": "bow 36",
+        "seconds": 124.86,
+        "frame": 2997,
+        "sample": 5993280
+      },
+      {
+        "name": "bow 43",
+        "seconds": 127.63,
+        "frame": 3063,
+        "sample": 6126240
+      },
+      {
+        "name": "bow 35",
+        "seconds": 130.303,
+        "frame": 3127,
+        "sample": 6254544
+      },
+      {
+        "name": "bow 47~48",
+        "seconds": 132.15,
+        "frame": 3172,
+        "sample": 6343200
+      },
+      {
+        "name": "bow 38",
+        "seconds": 135.62,
+        "frame": 3255,
+        "sample": 6509760
+      },
+      {
+        "name": "bow 35",
+        "seconds": 138.564,
+        "frame": 3326,
+        "sample": 6651072
+      },
+      {
+        "name": "bow 42~43",
+        "seconds": 140.68,
+        "frame": 3376,
+        "sample": 6752640
+      },
+      {
+        "name": "bow 35",
+        "seconds": 143.48,
+        "frame": 3444,
+        "sample": 6887040
+      },
+      {
+        "name": "bow 36",
+        "seconds": 145.961,
+        "frame": 3503,
+        "sample": 7006128
+      },
+      {
+        "name": "bow 43~47",
+        "seconds": 148.792,
+        "frame": 3571,
+        "sample": 7142016
+      },
+      {
+        "name": "reed 55",
+        "seconds": 119.63,
+        "frame": 2871,
+        "sample": 5742240
+      },
+      {
+        "name": "reed 59",
+        "seconds": 124.33,
+        "frame": 2984,
+        "sample": 5967840
+      },
+      {
+        "name": "reed 55",
+        "seconds": 134.758,
+        "frame": 3234,
+        "sample": 6468384
+      },
+      {
+        "name": "reed 54",
+        "seconds": 141.98,
+        "frame": 3408,
+        "sample": 6815040
+      },
+      {
+        "name": "reed 55",
+        "seconds": 146.953,
+        "frame": 3527,
+        "sample": 7053744
+      },
+      {
+        "name": "pizz 40",
+        "seconds": 127.707,
+        "frame": 3065,
+        "sample": 6129936
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 130.21,
+        "frame": 3125,
+        "sample": 6250080
+      },
+      {
+        "name": "pizz 48",
+        "seconds": 131.58,
+        "frame": 3158,
+        "sample": 6315840
+      },
+      {
+        "name": "pizz 35",
+        "seconds": 138.62,
+        "frame": 3327,
+        "sample": 6653760
+      },
+      {
+        "name": "pizz 42",
+        "seconds": 140.73,
+        "frame": 3378,
+        "sample": 6755040
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 144.68,
+        "frame": 3472,
+        "sample": 6944640
+      },
+      {
+        "name": "pizz 48",
+        "seconds": 148.62,
+        "frame": 3567,
+        "sample": 7133760
+      },
+      {
+        "name": "pizz 43",
+        "seconds": 150.167,
+        "frame": 3604,
+        "sample": 7208016
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 150.63,
+        "frame": 3615,
+        "sample": 7230240
+      }
+    ],
+    "hash": "2a07b8e974c616251c7507492e80c6946707b733882c925fe7b62cb053052861",
+    "start_on_cut": 5641440,
+    "gain_db": 0.0,
+    "db_curve": [
+      118,
+      -2.5,
+      122.2,
+      -2.9,
+      125.0,
+      -1.3,
+      128.11,
+      -2.8,
+      131.9,
+      -3.0,
+      134.4,
+      -3.41,
+      137.29,
+      -2.71,
+      139.12,
+      -3.2,
+      145.9,
+      -2.8,
+      149.91,
+      -2.0,
+      151.0,
+      -1.1
+    ]
+  },
+  {
+    "clip": "M7-under-hire",
+    "bus": "Music",
+    "start_sample": 7216800,
+    "first": 151.0,
+    "last": 168.884,
+    "frames": 1050912,
+    "gain": 1.0,
+    "room": "stage",
+    "sends": null,
+    "events": [
+      {
+        "name": "felt 40",
+        "seconds": 151.134,
+        "frame": 3627,
+        "sample": 7254432
+      },
+      {
+        "name": "felt 47",
+        "seconds": 153.208,
+        "frame": 3677,
+        "sample": 7353984
+      },
+      {
+        "name": "felt 48",
+        "seconds": 153.758,
+        "frame": 3690,
+        "sample": 7380384
+      },
+      {
+        "name": "felt 52",
+        "seconds": 156.026,
+        "frame": 3745,
+        "sample": 7489248
+      },
+      {
+        "name": "felt 59",
+        "seconds": 157.502,
+        "frame": 3780,
+        "sample": 7560096
+      },
+      {
+        "name": "felt 60",
+        "seconds": 158.286,
+        "frame": 3799,
+        "sample": 7597728
+      },
+      {
+        "name": "felt 48",
+        "seconds": 160.068,
+        "frame": 3842,
+        "sample": 7683264
+      },
+      {
+        "name": "felt 55",
+        "seconds": 160.194,
+        "frame": 3845,
+        "sample": 7689312
+      },
+      {
+        "name": "felt 62",
+        "seconds": 163.68,
+        "frame": 3928,
+        "sample": 7856640
+      },
+      {
+        "name": "felt 59",
+        "seconds": 165.306,
+        "frame": 3967,
+        "sample": 7934688
+      },
+      {
+        "name": "felt 60",
+        "seconds": 166.041,
+        "frame": 3985,
+        "sample": 7969968
+      },
+      {
+        "name": "bow 40",
+        "seconds": 151.05,
+        "frame": 3625,
+        "sample": 7250400
+      },
+      {
+        "name": "bow 47~48",
+        "seconds": 152.384,
+        "frame": 3657,
+        "sample": 7314432
+      },
+      {
+        "name": "bow 36",
+        "seconds": 154.92,
+        "frame": 3718,
+        "sample": 7436160
+      },
+      {
+        "name": "bow 52~54",
+        "seconds": 156.31,
+        "frame": 3751,
+        "sample": 7502880
+      },
+      {
+        "name": "bow 35",
+        "seconds": 157.923,
+        "frame": 3790,
+        "sample": 7580304
+      },
+      {
+        "name": "bow 36",
+        "seconds": 159.95,
+        "frame": 3839,
+        "sample": 7677600
+      },
+      {
+        "name": "bow 43~45",
+        "seconds": 160.74,
+        "frame": 3858,
+        "sample": 7715520
+      },
+      {
+        "name": "bow 52~50",
+        "seconds": 162.085,
+        "frame": 3890,
+        "sample": 7780080
+      },
+      {
+        "name": "bow 35",
+        "seconds": 164.56,
+        "frame": 3949,
+        "sample": 7898880
+      },
+      {
+        "name": "reed 52",
+        "seconds": 151.72,
+        "frame": 3641,
+        "sample": 7282560
+      },
+      {
+        "name": "reed 55",
+        "seconds": 155.48,
+        "frame": 3732,
+        "sample": 7463040
+      },
+      {
+        "name": "reed 59",
+        "seconds": 158.1,
+        "frame": 3794,
+        "sample": 7588800
+      },
+      {
+        "name": "reed 64",
+        "seconds": 160.78,
+        "frame": 3859,
+        "sample": 7717440
+      },
+      {
+        "name": "reed 59",
+        "seconds": 164.54,
+        "frame": 3949,
+        "sample": 7897920
+      },
+      {
+        "name": "pizz 35",
+        "seconds": 151.12,
+        "frame": 3627,
+        "sample": 7253760
+      },
+      {
+        "name": "pizz 40",
+        "seconds": 151.63,
+        "frame": 3639,
+        "sample": 7278240
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 152.14,
+        "frame": 3651,
+        "sample": 7302720
+      },
+      {
+        "name": "pizz 48",
+        "seconds": 152.62,
+        "frame": 3663,
+        "sample": 7325760
+      },
+      {
+        "name": "pizz 43",
+        "seconds": 153.658,
+        "frame": 3688,
+        "sample": 7375584
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 154.21,
+        "frame": 3701,
+        "sample": 7402080
+      },
+      {
+        "name": "pizz 48",
+        "seconds": 154.64,
+        "frame": 3711,
+        "sample": 7422720
+      },
+      {
+        "name": "pizz 36",
+        "seconds": 155.61,
+        "frame": 3735,
+        "sample": 7469280
+      },
+      {
+        "name": "pizz 43",
+        "seconds": 156.17,
+        "frame": 3748,
+        "sample": 7496160
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 156.625,
+        "frame": 3759,
+        "sample": 7518000
+      },
+      {
+        "name": "pizz 35",
+        "seconds": 157.643,
+        "frame": 3783,
+        "sample": 7566864
+      },
+      {
+        "name": "pizz 42",
+        "seconds": 158.13,
+        "frame": 3795,
+        "sample": 7590240
+      },
+      {
+        "name": "pizz 47",
+        "seconds": 158.713,
+        "frame": 3809,
+        "sample": 7618224
+      },
+      {
+        "name": "pizz 54",
+        "seconds": 159.33,
+        "frame": 3824,
+        "sample": 7647840
+      }
+    ],
+    "hash": "e5daf73887aacd1720fc2fb612df40fd0aef6ed191ca029251ca905ea8c9340b",
+    "start_on_cut": 7216800,
+    "gain_db": 0.0,
+    "db_curve": [
+      151,
+      -0.9,
+      158.98,
+      -0.7,
+      161,
+      1.1,
+      167.0,
+      0.4,
+      168.0,
+      -1.0,
+      168.93,
+      -38.0,
+      169.0,
+      -98.0
+    ]
+  },
+  {
+    "clip": "M8-cinders",
+    "bus": "Music",
+    "start_sample": 8749440,
+    "first": 182.93,
+    "last": 194.06,
+    "frames": 726720,
+    "gain": 1.0,
+    "room": "stage",
+    "sends": null,
+    "events": [
+      {
+        "name": "felt 52",
+        "seconds": 183.214,
+        "frame": 4397,
+        "sample": 8794272
+      },
+      {
+        "name": "felt 59",
+        "seconds": 185.083,
+        "frame": 4442,
+        "sample": 8883984
+      },
+      {
+        "name": "felt 60",
+        "seconds": 185.79,
+        "frame": 4459,
+        "sample": 8917920
+      },
+      {
+        "name": "felt 48",
+        "seconds": 188.445,
+        "frame": 4523,
+        "sample": 9045360
+      },
+      {
+        "name": "felt 55",
+        "seconds": 189.118,
+        "frame": 4539,
+        "sample": 9077664
+      },
+      {
+        "name": "felt 67",
+        "seconds": 189.762,
+        "frame": 4554,
+        "sample": 9108576
+      },
+      {
+        "name": "felt 52",
+        "seconds": 190.433,
+        "frame": 4570,
+        "sample": 9140784
+      },
+      {
+        "name": "felt 59",
+        "seconds": 190.449,
+        "frame": 4571,
+        "sample": 9141552
+      },
+      {
+        "name": "bow 40",
+        "seconds": 183.0,
+        "frame": 4392,
+        "sample": 8784000
+      },
+      {
+        "name": "bow 47~48",
+        "seconds": 183.991,
+        "frame": 4416,
+        "sample": 8831568
+      },
+      {
+        "name": "bow 55~54",
+        "seconds": 186.514,
+        "frame": 4476,
+        "sample": 8952672
+      },
+      {
+        "name": "bow 36",
+        "seconds": 188.18,
+        "frame": 4516,
+        "sample": 9032640
+      },
+      {
+        "name": "bow 40",
+        "seconds": 190.17,
+        "frame": 4564,
+        "sample": 9128160
+      },
+      {
+        "name": "reed 52",
+        "seconds": 183.79,
+        "frame": 4411,
+        "sample": 8821920
+      },
+      {
+        "name": "reed 64",
+        "seconds": 186.418,
+        "frame": 4474,
+        "sample": 8948064
+      },
+      {
+        "name": "reed 59",
+        "seconds": 189.69,
+        "frame": 4553,
+        "sample": 9105120
+      }
+    ],
+    "hash": "28283d93ae8cc08c5bbe8054471a7f1f4b4f8b71b5c98bf2a28eea90451d482f",
+    "start_on_cut": 8749440,
+    "gain_db": 0.0,
+    "db_curve": [
+      183,
+      1.3,
+      189.8,
+      1.71,
+      194.0,
+      0.3
+    ]
+  }
+]
