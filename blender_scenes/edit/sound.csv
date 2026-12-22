@@ -1,0 +1,750 @@
+﻿开始采样,采样数,分轨,声源,峰值,空间
+0,353280,Machines,Royal mail,0.12192,roof
+0,371040,Air,Roof wind,0.0846,
+1920,330240,Air,Early rain,0.05964,
+49920,298080,Air,From the water,0.05667,
+118896,160320,Machines,Rooks,0.07823,
+277968,110304,Air,Far rail,0.09268,
+287424,93056,Air,At the crossing,0.08951,roof
+293520,111360,Air,Valve behind the mist,0.06673,
+336000,192000,Original,D,0.47273,
+507360,284640,Air,Print room,0.07107,
+509904,274560,Machines,Letterpress,0.14969,room
+518592,267840,Machines,Drive belt,0.14453,room
+535203,15164,Machines,Gripper,0.16943,room
+540483,23241,Machines,Fly sheet,0.06638,
+576758,15164,Machines,Gripper,0.16943,room
+582038,27067,Machines,Fly sheet,0.06317,
+618368,15258,Machines,Gripper,0.16784,room
+623648,32400,Machines,Fly sheet,0.05981,
+672175,18340,Machines,Gripper,0.114,room
+677455,40352,Machines,Fly sheet,0.05668,
+681456,89264,Machines,Clutch disengages,0.07244,room
+733440,111840,Air,Approach to Minsk,0.08939,
+764208,206784,Air,Doorstep,0.08202,
+768000,192000,Original,B,0.22565,
+839555,35262,Machines,Minsk bolt,0.14454,lane
+858672,91668,Machines,Door stile,0.06026,room
+902400,19776,Machines,Knocker,0.04898,lane
+958009,8583,Steps,Antique clock,0.0871,room
+960000,192000,Original,C,0.19842,
+961440,221712,Air,Behind the sash,0.05844,
+967609,8583,Steps,Antique clock,0.05896,room
+977209,8583,Steps,Antique clock,0.07963,room
+986809,8583,Steps,Antique clock,0.0539,room
+996409,8583,Steps,Antique clock,0.0728,room
+1006009,8583,Steps,Antique clock,0.04928,room
+1015609,8583,Steps,Antique clock,0.06655,room
+1025209,8583,Steps,Antique clock,0.04505,room
+1034809,8583,Steps,Antique clock,0.06085,room
+1044409,8583,Steps,Antique clock,0.04119,room
+1054009,8583,Steps,Antique clock,0.05563,room
+1063609,8583,Steps,Antique clock,0.03766,room
+1073209,8583,Steps,Antique clock,0.05086,room
+1079568,140160,Air,Rain moves outside,0.03531,
+1082809,8583,Steps,Antique clock,0.03443,room
+1092409,8583,Steps,Antique clock,0.0465,room
+1102009,8583,Steps,Antique clock,0.03147,room
+1111609,8583,Steps,Antique clock,0.04251,room
+1121209,8583,Steps,Antique clock,0.02877,room
+1124496,216480,Air,Visitors in the long room,0.03503,
+1130809,8583,Steps,Antique clock,0.03886,room
+1138464,113328,Air,Porcelain,0.06013,
+1139664,346560,Air,Fountain,0.13013,lane
+1140192,337488,Air,Rain in the beds,0.07635,
+1140409,8583,Steps,Antique clock,0.02631,room
+1166323,14231,Steps,Visitor Step.001,0.02788,lane
+1170122,14539,Steps,Escort Step.002,0.03303,lane
+1174195,13616,Steps,Delivery Step.009,0.01473,lane
+1190423,13910,Steps,Visitor Step,0.02754,lane
+1197960,15482,Steps,Escort Step.003,0.03339,lane
+1200012,14300,Steps,Delivery Step.008,0.01438,lane
+1205472,270912,Air,Basin drops,0.07061,
+1214648,13168,Steps,Visitor Step.001,0.03221,lane
+1225575,17190,Steps,Escort Step.002,0.03511,lane
+1225793,15306,Steps,Delivery Step.009,0.01394,lane
+1236594,13467,Steps,Visitor Step,0.02795,lane
+1250095,13910,Steps,Delivery Step.008,0.01358,lane
+1253603,17270,Steps,Escort Step.003,0.03154,lane
+1262433,14314,Steps,Visitor Step.001,0.03123,lane
+1276201,13504,Steps,Delivery Step.009,0.01429,lane
+1281849,16282,Steps,Escort Step.002,0.03485,lane
+1284784,12859,Steps,Visitor Step,0.028,lane
+1301726,15337,Steps,Delivery Step.008,0.0158,lane
+1307877,16336,Steps,Escort Step.003,0.03328,lane
+1308760,13109,Steps,Visitor Step.001,0.02876,lane
+1325628,15762,Steps,Delivery Step.009,0.01751,lane
+1330509,14190,Steps,Visitor Step,0.02976,lane
+1333999,15846,Steps,Escort Step.002,0.03143,lane
+1337712,63984,Machines,Servants bell,0.01758,lane
+1350093,13628,Steps,Delivery Step.008,0.01689,lane
+1352460,14539,Steps,Visitor Step.001,0.03217,lane
+1362554,13666,Steps,Escort Step.003,0.02796,lane
+1373516,16070,Steps,Delivery Step.009,0.01791,lane
+1376890,12737,Steps,Visitor Step,0.03154,lane
+1390397,14369,Steps,Escort Step.002,0.02871,lane
+1400032,13717,Steps,Delivery Step.008,0.01808,lane
+1401074,12122,Steps,Visitor Step.001,0.02956,lane
+1418159,15579,Steps,Escort Step.003,0.03053,lane
+1421760,179520,Air,Leading drops,0.08298,
+1424744,13566,Steps,Visitor Step,0.02649,lane
+1425996,13910,Steps,Delivery Step.009,0.01559,lane
+1445808,379056,Air,Coal rain,0.09632,
+1446061,16105,Steps,Escort Step.002,0.02684,lane
+1448505,14800,Steps,Visitor Step.001,0.02827,lane
+1451551,15678,Steps,Delivery Step.008,0.01391,lane
+1459104,352512,Machines,Iron tyres,0.12526,lane
+1459584,124944,Air,In the tub,0.27755,
+1463904,13155,Machines,Rain in a bucket,0.07413,lane
+1464373,12650,Steps,Cloth,0.02535,
+1467730,15914,Steps,Apprentice Step.017,0.02603,lane
+1467752,13104,Steps,Wet sole,0.01396,
+1469136,353472,Air,Wheel hubs,0.10003,
+1471114,13104,Steps,Wet sole,0.01379,
+1471387,14654,Steps,Market Step.013,0.0257,lane
+1471873,16574,Steps,Coal porter Step.005,0.08405,lane
+1472053,13104,Steps,Wet sole,0.04508,
+1478550,13104,Steps,Wet sole,0.03122,
+1478772,14875,Steps,At the end of her shift Step,0.0582,lane
+1480243,13104,Steps,Wet sole,0.01844,
+1480756,13641,Steps,Laundry Step.006,0.03438,lane
+1480765,13104,Steps,Wet sole,0.02649,
+1480818,15596,Steps,Messenger Step.003,0.04938,lane
+1481457,16427,Steps,Driver Step.014,0.02135,lane
+1481601,13104,Steps,Wet sole,0.01145,
+1483296,13678,Machines,Rain in a bucket,0.05748,lane
+1489462,16592,Steps,Apprentice Step.016,0.02608,lane
+1489647,13104,Steps,Wet sole,0.01399,
+1490417,12650,Steps,Cloth,0.02657,
+1492176,13797,Machines,Rain in a bucket,0.04457,lane
+1497117,19947,Steps,Coal porter Step.004,0.08809,lane
+1498097,13104,Steps,Wet sole,0.04725,
+1501013,13104,Steps,Wet sole,0.01492,
+1501391,14218,Steps,Market Step.012,0.02781,lane
+1503199,16973,Steps,Driver Step.015,0.02252,lane
+1503474,13104,Steps,Wet sole,0.01208,
+1504586,13104,Steps,Wet sole,0.02631,
+1505299,12803,Steps,At the end of her shift Step.001,0.04905,lane
+1506519,17110,Steps,Messenger Step.002,0.04861,lane
+1506825,13104,Steps,Wet sole,0.02608,
+1508236,13104,Steps,Wet sole,0.01897,
+1508594,14300,Steps,Laundry Step.007,0.03537,lane
+1511040,308256,Air,Wet road,0.10232,
+1511532,13104,Steps,Wet sole,0.01388,
+1511727,14995,Steps,Apprentice Step.017,0.02588,lane
+1514880,13872,Machines,Rain in a bucket,0.03455,lane
+1518465,12650,Steps,Cloth,0.02425,
+1525935,16705,Steps,Coal porter Step.005,0.08038,lane
+1526145,13104,Steps,Wet sole,0.04312,
+1527191,16500,Steps,Driver Step.014,0.02269,lane
+1527312,256944,Air,Workshop voices,0.03827,
+1527353,13104,Steps,Wet sole,0.01217,
+1530288,14913,Machines,Rain in a bucket,0.02679,lane
+1530703,16800,Steps,Market Step.013,0.02643,lane
+1530936,13104,Steps,Wet sole,0.01418,
+1532867,13104,Steps,Wet sole,0.02848,
+1533343,16158,Steps,Apprentice Step.016,0.02544,lane
+1533362,13730,Steps,Messenger Step.003,0.05308,lane
+1533422,13104,Steps,Wet sole,0.01365,
+1534610,13104,Steps,Wet sole,0.02791,
+1534987,14218,Steps,At the end of her shift Step,0.05203,lane
+1538252,13104,Steps,Wet sole,0.01715,
+1538590,14383,Steps,Laundry Step.006,0.03197,lane
+1546501,12650,Steps,Cloth,0.0209,
+1550926,17051,Steps,Driver Step.015,0.0234,lane
+1551219,13104,Steps,Wet sole,0.01255,
+1553640,18093,Steps,Coal porter Step.004,0.06928,lane
+1554181,13104,Steps,Wet sole,0.03716,
+1557299,13104,Steps,Wet sole,0.0123,
+1557521,14875,Steps,Apprentice Step.017,0.02292,lane
+1560640,13104,Steps,Wet sole,0.02967,
+1560920,13104,Steps,Wet sole,0.02565,
+1561046,14096,Steps,At the end of her shift Step.001,0.05531,lane
+1561276,14314,Steps,Messenger Step.002,0.04783,lane
+1562825,13104,Steps,Wet sole,0.013,
+1562944,15306,Steps,Market Step.012,0.02424,lane
+1566240,13104,Steps,Wet sole,0.01721,
+1566425,15041,Steps,Laundry Step.007,0.03208,lane
+1573097,13104,Steps,Wet sole,0.01298,
+1573130,15678,Steps,Driver Step.014,0.0242,lane
+1574543,12650,Steps,Cloth,0.02346,
+1579186,13104,Steps,Wet sole,0.01404,
+1579586,14123,Steps,Apprentice Step.016,0.02617,lane
+1582206,15880,Steps,Coal porter Step.005,0.07778,lane
+1582223,13104,Steps,Wet sole,0.04172,
+1588661,13104,Steps,Wet sole,0.03076,
+1588957,13104,Steps,Wet sole,0.02489,
+1589452,13717,Steps,Messenger Step.003,0.0464,lane
+1589557,12033,Steps,At the end of her shift Step,0.05734,lane
+1592744,13104,Steps,Wet sole,0.01655,
+1593151,14096,Steps,Market Step.013,0.03086,lane
+1594255,13104,Steps,Wet sole,0.01869,
+1594362,15369,Steps,Laundry Step.006,0.03485,lane
+1594963,13104,Steps,Wet sole,0.01482,
+1595459,13717,Steps,Driver Step.015,0.02763,lane
+1600579,12650,Steps,Cloth,0.02201,
+1601064,13104,Steps,Wet sole,0.01248,
+1601195,15258,Steps,Apprentice Step.017,0.02327,lane
+1607746,17983,Steps,Coal porter Step.004,0.07297,lane
+1608259,13104,Steps,Wet sole,0.03914,
+1612875,16390,Steps,Messenger Step.002,0.03997,lane
+1613011,13104,Steps,Wet sole,0.02144,
+1614688,13104,Steps,Wet sole,0.02587,
+1615514,12324,Steps,At the end of her shift Step.001,0.04823,lane
+1616839,13104,Steps,Wet sole,0.01319,
+1617375,13554,Steps,Driver Step.014,0.0246,lane
+1620906,16018,Steps,Apprentice Step.016,0.02882,lane
+1620953,13104,Steps,Wet sole,0.01546,
+1622241,13104,Steps,Wet sole,0.01578,
+1622342,15385,Steps,Laundry Step.007,0.02941,lane
+1622570,16087,Steps,Market Step.012,0.02519,lane
+1622633,13104,Steps,Wet sole,0.01351,
+1628620,12650,Steps,Cloth,0.02188,
+1635934,17351,Steps,Coal porter Step.005,0.07255,lane
+1636300,13104,Steps,Wet sole,0.03891,
+1638561,16427,Steps,Driver Step.015,0.02774,lane
+1638704,13104,Steps,Wet sole,0.01488,
+1638713,13104,Steps,Wet sole,0.02909,
+1639050,13104,Steps,Wet sole,0.02346,
+1639206,13730,Steps,At the end of her shift Step,0.05423,lane
+1639351,14539,Steps,Messenger Step.003,0.04373,lane
+1642830,13104,Steps,Wet sole,0.01539,
+1642837,15779,Steps,Apprentice Step.017,0.02869,lane
+1648157,16246,Steps,Laundry Step.006,0.02894,lane
+1648258,13104,Steps,Wet sole,0.01552,
+1652551,13104,Steps,Wet sole,0.01541,
+1652659,12650,Steps,Cloth,0.02186,
+1653021,13832,Steps,Market Step.013,0.02872,lane
+1660174,16518,Steps,Coal porter Step.004,0.07247,lane
+1660339,13104,Steps,Wet sole,0.03887,
+1660581,13104,Steps,Wet sole,0.0176,
+1660988,14096,Steps,Driver Step.014,0.03281,lane
+1661760,215040,Air,Behind brick,0.16365,
+1662712,15846,Steps,Apprentice Step.016,0.02764,lane
+1662719,13104,Steps,Wet sole,0.01483,
+1662855,16876,Steps,Messenger Step.002,0.04055,lane
+1663104,13104,Steps,Wet sole,0.02175,
+1666739,13104,Steps,Wet sole,0.02387,
+1667392,13052,Steps,At the end of her shift Step.001,0.04449,lane
+1676245,13104,Steps,Wet sole,0.01889,
+1676571,14440,Steps,Laundry Step.007,0.03521,lane
+1680701,12650,Steps,Cloth,0.02069,
+1682327,16300,Steps,Market Step.012,0.03149,lane
+1682442,13104,Steps,Wet sole,0.01689,
+1684356,16838,Steps,Apprentice Step.017,0.03048,lane
+1684444,13104,Steps,Wet sole,0.01584,
+1684460,15745,Steps,Driver Step.015,0.02953,lane
+1684598,13104,Steps,Wet sole,0.01635,
+1688381,13104,Steps,Wet sole,0.03679,
+1688470,15433,Steps,Coal porter Step.005,0.06858,lane
+1691141,13104,Steps,Wet sole,0.02285,
+1691403,14712,Steps,Messenger Step.003,0.04261,lane
+1692763,13104,Steps,Wet sole,0.02552,
+1693191,14002,Steps,At the end of her shift Step,0.04757,lane
+1704141,16318,Steps,Laundry Step.006,0.03022,lane
+1704260,13104,Steps,Wet sole,0.01621,
+1706323,13104,Steps,Wet sole,0.01814,
+1706337,15745,Steps,Driver Step.014,0.03382,lane
+1708482,13104,Steps,Wet sole,0.0183,
+1708714,14830,Steps,Apprentice Step.016,0.03412,lane
+1708738,12650,Steps,Cloth,0.02193,
+1712365,13104,Steps,Wet sole,0.01582,
+1712891,13591,Steps,Market Step.013,0.02949,lane
+1716099,17170,Steps,Coal porter Step.004,0.07272,lane
+1716418,13104,Steps,Wet sole,0.03901,
+1717194,13104,Steps,Wet sole,0.02607,
+1717368,15087,Steps,Messenger Step.002,0.04861,lane
+1720791,13104,Steps,Wet sole,0.02389,
+1721177,14177,Steps,At the end of her shift Step.001,0.04453,lane
+1730188,13104,Steps,Wet sole,0.0189,
+1730361,15812,Steps,Apprentice Step.017,0.02979,lane
+1730363,13104,Steps,Wet sole,0.01598,
+1730433,14786,Steps,Driver Step.015,0.03523,lane
+1734250,13104,Steps,Wet sole,0.01689,
+1734601,14328,Steps,Laundry Step.007,0.03149,lane
+1736783,12650,Steps,Cloth,0.01831,
+1744250,16705,Steps,Coal porter Step.005,0.0607,lane
+1744258,13104,Steps,Wet sole,0.01858,
+1744401,15211,Steps,Market Step.012,0.03463,lane
+1744463,13104,Steps,Wet sole,0.03256,
+1745235,13104,Steps,Wet sole,0.0236,
+1745241,15796,Steps,Messenger Step.003,0.044,lane
+1748818,13104,Steps,Wet sole,0.02346,
+1749118,14539,Steps,At the end of her shift Step,0.04373,lane
+1752255,13104,Steps,Wet sole,0.01567,
+1752385,15274,Steps,Apprentice Step.016,0.02921,lane
+1753752,17150,Steps,Driver Step.014,0.03627,lane
+1754068,13104,Steps,Wet sole,0.01945,
+1762156,16300,Steps,Laundry Step.006,0.03026,lane
+1762271,13104,Steps,Wet sole,0.01623,
+1764827,12650,Steps,Cloth,0.02016,
+1771294,13104,Steps,Wet sole,0.02286,
+1771613,14468,Steps,Messenger Step.002,0.04262,lane
+1772342,16500,Steps,Coal porter Step.004,0.06685,lane
+1772507,13104,Steps,Wet sole,0.03586,
+1774140,13104,Steps,Wet sole,0.0199,
+1774183,15846,Steps,Market Step.013,0.03107,lane
+1774189,13104,Steps,Wet sole,0.01667,
+1774483,14369,Steps,Apprentice Step.017,0.03711,lane
+1774854,13104,Steps,Wet sole,0.02441,
+1775637,12511,Steps,At the end of her shift Step.001,0.04551,lane
+1775941,13104,Steps,Wet sole,0.0164,
+1776038,15401,Steps,Driver Step.015,0.03057,lane
+1780032,330624,Air,Inside St George,0.18264,
+1790271,13104,Steps,Wet sole,0.01509,
+1790526,14742,Steps,Laundry Step.007,0.02813,lane
+1795780,16895,Steps,Apprentice Step.016,0.03702,lane
+1796036,13104,Steps,Wet sole,0.01986,
+1796160,305760,Machines,Cylinder exhaust,0.24786,works
+1797156,16611,Steps,Messenger Step.003,0.03942,lane
+1797345,13104,Steps,Wet sole,0.02114,
+1797828,13104,Steps,Wet sole,0.02149,
+1798219,14163,Steps,Driver Step.014,0.04006,lane
+1810289,13755,Steps,Engine tenter Step.001,0.0301,works
+1811332,14189,Machines,Valve spindle,0.08414,works
+1814112,24525,Machines,Cylinder,0.15329,works
+1818362,16000,Steps,From the valve house Step.002,0.01096,works
+1833719,15615,Machines,Valve spindle,0.10965,works
+1835986,27684,Machines,Cylinder,0.23469,works
+1836191,14109,Steps,Engine tenter Step,0.02744,works
+1846783,13976,Steps,From the valve house Step.003,0.02129,works
+1854751,14356,Machines,Valve spindle,0.08414,works
+1857441,25077,Machines,Cylinder,0.15329,works
+1861623,16915,Steps,Engine tenter Step.001,0.02706,works
+1874153,16686,Steps,From the valve house Step.002,0.01733,works
+1877138,14513,Machines,Valve spindle,0.10965,works
+1879063,29770,Machines,Cylinder,0.10565,works
+1889798,16648,Steps,Engine tenter Step,0.02177,works
+1898171,17299,Machines,Valve spindle,0.08414,works
+1901006,24186,Machines,Cylinder,0.14854,works
+1904113,16895,Steps,From the valve house Step.003,0.01815,works
+1918458,14525,Steps,Engine tenter Step.001,0.02194,works
+1920558,14012,Machines,Valve spindle,0.10965,works
+1922411,30210,Machines,Cylinder,0.23469,works
+1932354,16211,Steps,From the valve house Step.002,0.02037,works
+1941590,16405,Machines,Valve spindle,0.08414,works
+1944078,26316,Machines,Cylinder,0.15329,works
+1944478,14890,Steps,Engine tenter Step,0.02024,works
+1958164,17270,Steps,From the valve house Step.003,0.0161,works
+1963978,13972,Machines,Valve spindle,0.10965,works
+1965652,31330,Machines,Cylinder,0.19788,works
+1967424,116640,Machines,Hot metal,0.13643,works
+1970607,14995,Steps,Engine tenter Step.001,0.02032,works
+1974576,117120,Machines,Scale,0.07583,works
+1985010,15516,Machines,Valve spindle,0.08414,works
+1986758,15306,Steps,From the valve house Step.002,0.01585,works
+1987972,23401,Machines,Cylinder,0.15329,works
+1994940,13963,Steps,Engine tenter Step,0.02021,works
+2007397,16479,Machines,Valve spindle,0.10965,works
+2009756,27102,Machines,Cylinder,0.23469,works
+2015013,14625,Steps,From the valve house Step.003,0.01752,works
+2020281,17270,Steps,Engine tenter Step.001,0.01538,works
+2028430,15353,Machines,Valve spindle,0.08414,works
+2030926,26288,Machines,Cylinder,0.15329,works
+2042811,15983,Steps,From the valve house Step.002,0.01618,works
+2048967,14611,Steps,Engine tenter Step,0.01634,works
+2050817,16133,Machines,Valve spindle,0.10965,works
+2052665,30247,Machines,Cylinder,0.12043,works
+2066662,16811,Steps,Trot 3,0.10471,lane
+2066880,370080,Air,Wet afternoon,0.09282,
+2067257,11986,Steps,Trot 0,0.12917,lane
+2068281,7864,Steps,Cobble splash,0.02668,lane
+2068543,7864,Steps,Cobble splash,0.02163,lane
+2071849,14175,Machines,Valve spindle,0.08414,works
+2073312,362400,Machines,The brougham,0.15422,lane
+2073371,13819,Steps,From the valve house Step.003,0.01503,works
+2074524,25180,Machines,Cylinder,0.15329,works
+2076900,15133,Steps,Engine tenter Step.001,0.01729,works
+2083493,12703,Steps,Trot 1,0.12472,lane
+2083667,13665,Steps,Trot 2,0.12852,lane
+2083680,353760,Air,Exchange,0.07856,
+2084642,7864,Steps,Cobble splash,0.02576,lane
+2084989,7864,Steps,Cobble splash,0.01508,lane
+2093933,16724,Steps,Accountant Step.016,0.01716,lane
+2096734,13717,Steps,Broker Step.007,0.01361,lane
+2098834,13692,Steps,Clerk Step.008,0.01598,lane
+2099549,15912,Steps,Trot 3,0.12331,lane
+2099860,12785,Steps,Trot 0,0.14751,lane
+2099863,16574,Steps,Client Step.010,0.01353,lane
+2101026,7864,Steps,Cobble splash,0.03047,lane
+2101269,7864,Steps,Cobble splash,0.02547,lane
+2105244,14742,Steps,Mistress Step.020,0.00905,lane
+2107008,89136,Air,Through the carriage glass,0.06495,
+2110771,16035,Steps,Entering bank Step.022,0.01187,lane
+2111009,14756,Steps,Leaving client Step.025,0.01392,lane
+2111480,12960,Steps,Ladies maid Step.019,0.00827,lane
+2116266,13210,Steps,Trot 1,0.13898,lane
+2116287,14990,Steps,Trot 2,0.14589,lane
+2117505,7864,Steps,Cobble splash,0.0287,lane
+2117843,7864,Steps,Cobble splash,0.03013,lane
+2117893,16876,Steps,Accountant Step.017,0.01523,lane
+2118056,16427,Steps,Broker Step.006,0.01423,lane
+2122866,13578,Steps,Clerk Step.009,0.01402,lane
+2124257,14668,Steps,Client Step.011,0.01664,lane
+2129046,15243,Steps,Mistress Step.021,0.00826,lane
+2133066,15358,Steps,Trot 3,0.13714,lane
+2133267,12895,Steps,Trot 0,0.15961,lane
+2134452,7864,Steps,Cobble splash,0.03296,lane
+2134519,16915,Steps,Leaving client Step.024,0.01293,lane
+2134688,7864,Steps,Cobble splash,0.02833,lane
+2135242,13781,Steps,Ladies maid Step.018,0.00922,lane
+2140166,15547,Steps,Accountant Step.016,0.01577,lane
+2142850,15596,Steps,Entering bank Step.023,0.01248,lane
+2143917,17051,Steps,Broker Step.007,0.01358,lane
+2146068,15401,Steps,Client Step.010,0.01745,lane
+2148671,14245,Steps,Clerk Step.008,0.01606,lane
+2150411,13905,Steps,Trot 1,0.14736,lane
+2150809,13556,Steps,Trot 2,0.15781,lane
+2151775,7864,Steps,Cobble splash,0.02135,lane
+2152112,7864,Steps,Cobble splash,0.03259,lane
+2154778,16175,Steps,Mistress Step.020,0.00732,lane
+2159129,13897,Steps,Ladies maid Step.019,0.0079,lane
+2160967,14920,Steps,Leaving client Step.025,0.01409,lane
+2164241,15243,Steps,Accountant Step.017,0.01416,lane
+2168182,15279,Steps,Trot 3,0.14588,lane
+2168341,13080,Steps,Trot 0,0.16541,lane
+2169557,7864,Steps,Cobble splash,0.03416,lane
+2169583,17190,Steps,Client Step.011,0.01467,lane
+2169788,7864,Steps,Cobble splash,0.03013,lane
+2170047,16336,Steps,Broker Step.006,0.01489,lane
+2172431,15258,Steps,Clerk Step.009,0.01639,lane
+2175367,13529,Steps,Entering bank Step.022,0.0129,lane
+2181022,14756,Steps,Mistress Step.021,0.00911,lane
+2183305,12949,Steps,Ladies maid Step.018,0.00951,lane
+2186176,12909,Steps,Trot 1,0.14982,lane
+2186292,14086,Steps,Trot 2,0.16443,lane
+2186666,16282,Steps,Leaving client Step.024,0.01417,lane
+2187362,7864,Steps,Cobble splash,0.03094,lane
+2187687,7864,Steps,Cobble splash,0.03396,lane
+2187796,16954,Steps,Accountant Step.016,0.0155,lane
+2194401,13666,Steps,Client Step.010,0.01468,lane
+2196307,15258,Steps,Broker Step.007,0.01445,lane
+2198694,13989,Steps,Clerk Step.008,0.0149,lane
+2203444,16647,Steps,Trot 3,0.14977,lane
+2204108,11715,Steps,Trot 0,0.16455,lane
+2204916,15011,Steps,Mistress Step.020,0.00741,lane
+2205083,7864,Steps,Cobble splash,0.03398,lane
+2205293,7864,Steps,Cobble splash,0.03093,lane
+2208579,16781,Steps,Entering bank Step.023,0.01312,lane
+2209005,13832,Steps,Ladies maid Step.019,0.00786,lane
+2209906,16500,Steps,Accountant Step.017,0.01634,lane
+2212633,16354,Steps,Leaving client Step.025,0.01195,lane
+2216105,14698,Steps,Client Step.011,0.01511,lane
+2220681,13516,Steps,Broker Step.006,0.01678,lane
+2220783,13616,Steps,Clerk Step.009,0.01337,lane
+2221177,13051,Steps,Trot 1,0.14622,lane
+2221311,13986,Steps,Trot 2,0.16555,lane
+2222388,7864,Steps,Cobble splash,0.0302,lane
+2222689,7864,Steps,Cobble splash,0.03419,lane
+2229026,14177,Steps,Mistress Step.021,0.01457,lane
+2232513,13768,Steps,Accountant Step.016,0.01609,lane
+2233363,12122,Steps,Ladies maid Step.018,0.01318,lane
+2236630,16724,Steps,Entering bank Step.022,0.01127,lane
+2237119,14411,Steps,Leaving client Step.024,0.01347,lane
+2237922,16128,Steps,Trot 3,0.14785,lane
+2238320,13768,Steps,Client Step.010,0.01478,lane
+2238436,12170,Steps,Trot 0,0.15847,lane
+2239492,7864,Steps,Cobble splash,0.0186,lane
+2239680,7864,Steps,Cobble splash,0.03054,lane
+2244281,15563,Steps,Clerk Step.008,0.014,lane
+2244495,14328,Steps,Broker Step.007,0.01681,lane
+2250344,16876,Steps,Mistress Step.020,0.01427,lane
+2254540,13666,Steps,Accountant Step.017,0.0167,lane
+2255092,12926,Steps,Ladies maid Step.019,0.01503,lane
+2255195,12966,Steps,Trot 1,0.13873,lane
+2255276,14102,Steps,Trot 2,0.16091,lane
+2256393,7864,Steps,Cobble splash,0.02865,lane
+2256676,7864,Steps,Cobble splash,0.03323,lane
+2260140,14342,Steps,Client Step.011,0.01661,lane
+2261307,13578,Steps,Leaving client Step.025,0.01217,lane
+2268207,15369,Steps,Broker Step.006,0.01469,lane
+2268658,13976,Steps,Clerk Step.009,0.01377,lane
+2268834,15846,Steps,Entering bank Step.023,0.01239,lane
+2271860,16462,Steps,Trot 3,0.14145,lane
+2272357,12662,Steps,Trot 0,0.1488,lane
+2273499,7864,Steps,Cobble splash,0.03073,lane
+2273677,7864,Steps,Cobble splash,0.02921,lane
+2273700,17051,Steps,Accountant Step.016,0.01604,lane
+2274628,15337,Steps,Mistress Step.021,0.0145,lane
+2278581,14920,Steps,Ladies maid Step.018,0.01255,lane
+2282338,13516,Steps,Client Step.010,0.01707,lane
+2286722,16211,Steps,Leaving client Step.024,0.01325,lane
+2289691,12744,Steps,Trot 1,0.12832,lane
+2289738,14036,Steps,Trot 2,0.15233,lane
+2290847,7864,Steps,Cobble splash,0.0265,lane
+2291124,7864,Steps,Cobble splash,0.02207,lane
+2292290,15041,Steps,Broker Step.007,0.01678,lane
+2292310,15274,Steps,Clerk Step.008,0.01479,lane
+2297853,16408,Steps,Accountant Step.017,0.0178,lane
+2298455,15932,Steps,Mistress Step.020,0.01372,lane
+2299406,13628,Steps,Entering bank Step.022,0.0113,lane
+2303136,12252,Steps,Ladies maid Step.019,0.01653,lane
+2303735,15932,Steps,Client Step.011,0.01529,lane
+2307274,15299,Steps,Trot 3,0.13176,lane
+2307686,11974,Steps,Trot 0,0.13639,lane
+2308708,7864,Steps,Cobble splash,0.02817,lane
+2308884,7864,Steps,Cobble splash,0.02721,lane
+2310600,16743,Steps,Leaving client Step.025,0.01413,lane
+2316011,16053,Steps,Broker Step.006,0.01514,lane
+2316600,14069,Steps,Clerk Step.009,0.01602,lane
+2319864,16193,Steps,Accountant Step.016,0.01391,lane
+2324857,13923,Steps,Mistress Step.021,0.01401,lane
+2325569,13225,Steps,Trot 1,0.1156,lane
+2325679,14136,Steps,Trot 2,0.14055,lane
+2326640,14231,Steps,Ladies maid Step.018,0.01344,lane
+2326812,7864,Steps,Cobble splash,0.02388,lane
+2327083,7864,Steps,Cobble splash,0.02903,lane
+2328310,13566,Steps,Client Step.010,0.0185,lane
+2333044,15211,Steps,Entering bank Step.023,0.01272,lane
+2336893,15695,Steps,Leaving client Step.024,0.0129,lane
+2341840,17110,Steps,Clerk Step.008,0.01646,lane
+2342104,15678,Steps,Broker Step.007,0.015,lane
+2343522,15702,Steps,Trot 3,0.11909,lane
+2344008,12035,Steps,Trot 0,0.12148,lane
+2344450,13730,Steps,Accountant Step.017,0.01459,lane
+2345039,7864,Steps,Cobble splash,0.02509,lane
+2345205,7864,Steps,Cobble splash,0.0246,lane
+2348414,15712,Steps,Mistress Step.020,0.01572,lane
+2350777,13382,Steps,Ladies maid Step.019,0.0142,lane
+2352206,13936,Steps,Client Step.011,0.01739,lane
+2361485,14119,Steps,Trot 1,0.10047,lane
+2361537,15220,Steps,Trot 2,0.12538,lane
+2362887,7864,Steps,Cobble splash,0.02075,lane
+2363127,14756,Steps,Leaving client Step.025,0.01309,lane
+2363135,7864,Steps,Cobble splash,0.0259,lane
+2365333,14245,Steps,Entering bank Step.022,0.0078,lane
+2366069,15180,Steps,Accountant Step.016,0.01475,lane
+2366480,14425,Steps,Clerk Step.009,0.01362,lane
+2368419,14204,Steps,Broker Step.006,0.01766,lane
+2374235,13936,Steps,Client Step.010,0.01541,lane
+2374805,13819,Steps,Mistress Step.021,0.01584,lane
+2376496,14510,Steps,Ladies maid Step.018,0.0142,lane
+2378969,14676,Steps,Trot 3,0.10319,lane
+2379353,11715,Steps,Trot 0,0.1038,lane
+2380328,7864,Steps,Cobble splash,0.02144,lane
+2380468,7864,Steps,Cobble splash,0.01211,lane
+2388892,15966,Steps,Leaving client Step.024,0.00762,lane
+2390449,13591,Steps,Accountant Step.017,0.0154,lane
+2390553,13963,Steps,Clerk Step.008,0.016,lane
+2394205,15149,Steps,Broker Step.007,0.01529,lane
+2395840,15240,Steps,Trot 2,0.10563,lane
+2396033,12923,Steps,Trot 1,0.08242,lane
+2397222,7864,Steps,Cobble splash,0.01702,lane
+2397302,14468,Steps,Entering bank Step.023,0.00827,lane
+2397441,7864,Steps,Cobble splash,0.02182,lane
+2397730,16035,Steps,Client Step.011,0.01793,lane
+2398646,14468,Steps,Mistress Step.020,0.01621,lane
+2400548,14096,Steps,Ladies maid Step.019,0.01365,lane
+2409758,16336,Steps,Accountant Step.016,0.01793,lane
+2412254,16172,Steps,Trot 3,0.06866,lane
+2412895,11879,Steps,Trot 0,0.06838,lane
+2413104,389760,Air,Outside the porch,0.03762,
+2413408,13845,Steps,Leaving client Step.025,0.00765,lane
+2413899,7864,Steps,Cobble splash,0.01412,lane
+2414020,7864,Steps,Cobble splash,0.01418,lane
+2414240,15321,Steps,Clerk Step.009,0.016,lane
+2418085,15514,Steps,Broker Step.006,0.01628,lane
+2418132,14496,Steps,Client Step.010,0.01829,lane
+2418384,389520,Air,Saint Samuel,0.05935,
+2422792,13679,Steps,Mistress Step.021,0.01352,lane
+2429111,13728,Steps,Trot 1,0.04313,lane
+2429114,14859,Steps,Trot 2,0.05715,lane
+2430444,7864,Steps,Cobble splash,0.00891,lane
+2430647,7864,Steps,Cobble splash,0.0118,lane
+2432659,12650,Steps,Cloth,0.02127,
+2438537,39076,Steps,In the nave Step.022,0.0705,nave
+2462692,12650,Steps,Cloth,0.02085,
+2467754,44793,Steps,In the nave Step.023,0.06911,nave
+2492721,12650,Steps,Cloth,0.0216,
+2498810,37566,Steps,In the nave Step.022,0.07161,nave
+2501472,38362,Machines,Coat on oak,0.01995,nave
+2524738,12650,Steps,Cloth,0.0183,
+2530661,38764,Steps,In the nave Step.023,0.06068,nave
+2552763,12650,Steps,Cloth,0.01893,
+2558305,41406,Steps,In the nave Step.022,0.06275,nave
+2580785,12650,Steps,Cloth,0.02152,
+2587154,35605,Steps,In the nave Step.023,0.07133,nave
+2603472,90720,Machines,A clasp,0.02455,nave
+2608808,12650,Steps,Cloth,0.02074,
+2614814,38156,Steps,In the nave Step.022,0.06874,nave
+2638827,12650,Steps,Cloth,0.0206,
+2644221,42492,Steps,In the nave Step.023,0.06828,nave
+2668849,12650,Steps,Cloth,0.01852,
+2674557,40249,Steps,In the nave Step.022,0.06139,nave
+2698875,12650,Steps,Cloth,0.01973,
+2704152,43297,Steps,In the nave Step.023,0.06541,nave
+2726909,12650,Steps,Cloth,0.01922,
+2732254,42820,Steps,In the nave Step.022,0.06372,nave
+2754720,503136,Air,Water under the wharf,0.14334,
+2754949,12650,Steps,Cloth,0.01655,
+2760188,43539,Steps,In the nave Step.023,0.05485,nave
+2770560,423792,Air,Porters,0.11605,
+2784000,360000,Machines,Iron gear,0.17337,port
+2784000,360000,Machines,Winch pawl,0.1477,port
+2786801,16705,Steps,Warehouseman Step.003,0.02843,port
+2792524,16193,Steps,To the hold Step.005,0.0394,port
+2814854,16781,Steps,Warehouseman Step.002,0.02807,port
+2822861,15011,Steps,To the hold Step.004,0.03219,port
+2841504,225264,Machines,Hoist steam,0.13535,port
+2843488,14468,Steps,Warehouseman Step.003,0.02927,port
+2854718,15914,Steps,To the hold Step.005,0.03216,port
+2860800,414912,Air,On the other shore,0.05471,
+2871345,15385,Steps,Warehouseman Step.002,0.02809,port
+2885249,13897,Steps,To the hold Step.004,0.03726,port
+2899225,16264,Steps,Warehouseman Step.003,0.02754,port
+2917049,15041,Steps,To the hold Step.005,0.03655,port
+2927490,15465,Steps,Warehouseman Step.002,0.02657,port
+2944893,15932,Steps,To the hold Step.004,0.03037,port
+2953749,14742,Steps,Warehouseman Step.003,0.028,port
+2971344,184944,Machines,Turntable,0.11595,port
+2974926,16087,Steps,To the hold Step.005,0.0362,port
+2981812,14786,Steps,Warehouseman Step.002,0.0261,port
+3005201,15149,Steps,To the hold Step.004,0.03238,port
+3007630,15914,Steps,Warehouseman Step.003,0.0241,port
+3036805,17130,Steps,To the hold Step.005,0.03466,port
+3037536,76128,Air,Mooring chain,0.09775,
+3038122,14109,Steps,Warehouseman Step.002,0.02401,port
+3065547,16876,Steps,Warehouseman Step.003,0.02385,port
+3067486,14468,Steps,To the hold Step.004,0.02925,port
+3094404,13529,Steps,Warehouseman Step.002,0.02294,port
+3098970,16934,Steps,To the hold Step.005,0.03221,port
+3113664,295344,Air,Ferry passing,0.09188,
+3119834,16264,Steps,Warehouseman Step.003,0.02266,port
+3127807,13616,Steps,To the hold Step.004,0.02976,port
+3144000,240000,Original,A,0.38073,
+3346896,413376,Air,Bravehearts,0.31612,room
+3359232,388608,Air,The last shower,0.09204,
+3368160,135072,Air,Gas bracket,0.06147,
+3373440,358368,Air,Eaves,0.07997,
+3384106,12650,Steps,Cloth,0.01972,
+3389797,13104,Steps,Wet sole,0.02905,
+3390210,14069,Steps,Newsboy Step.012,0.05416,lane
+3391786,13104,Steps,Wet sole,0.03508,
+3391860,15498,Steps,Iron Gate customer Step.011,0.06539,lane
+3393533,12650,Steps,Cloth,0.02732,
+3401213,13104,Steps,Wet sole,0.04858,
+3401871,13040,Steps,On her way home Step.014,0.09057,lane
+3408174,12650,Steps,Cloth,0.01792,
+3411690,16300,Steps,Newsboy Step.013,0.05235,lane
+3411806,13104,Steps,Wet sole,0.02808,
+3415458,12650,Steps,Cloth,0.02499,
+3415854,13104,Steps,Wet sole,0.03187,
+3416077,14875,Steps,Iron Gate customer Step.010,0.05942,lane
+3423138,13104,Steps,Wet sole,0.04444,
+3423674,13554,Steps,On her way home Step.015,0.08284,lane
+3433773,13104,Steps,Wet sole,0.02982,
+3434256,13768,Steps,Newsboy Step.012,0.05559,lane
+3436243,12650,Steps,Cloth,0.01836,
+3439434,12650,Steps,Cloth,0.02475,
+3443923,13104,Steps,Wet sole,0.03265,
+3444209,14611,Steps,Iron Gate customer Step.011,0.06087,lane
+3447114,13104,Steps,Wet sole,0.04401,
+3447960,12242,Steps,On her way home Step.014,0.08205,lane
+3457780,13104,Steps,Wet sole,0.02987,
+3458224,13936,Steps,Newsboy Step.013,0.05569,lane
+3461386,12650,Steps,Cloth,0.03341,
+3462307,12650,Steps,Cloth,0.01689,
+3469066,13104,Steps,Wet sole,0.05941,
+3469468,14109,Steps,On her way home Step.015,0.11074,lane
+3469987,13104,Steps,Wet sole,0.03003,
+3470099,15337,Steps,Iron Gate customer Step.010,0.05598,lane
+3479720,15932,Steps,Newsboy Step.012,0.04688,lane
+3479747,13104,Steps,Wet sole,0.02515,
+3485392,12650,Steps,Cloth,0.03074,
+3490376,12650,Steps,Cloth,0.01767,
+3493072,13104,Steps,Wet sole,0.05467,
+3493598,13591,Steps,On her way home Step.014,0.10192,lane
+3498056,13104,Steps,Wet sole,0.03142,
+3498279,14875,Steps,Iron Gate customer Step.011,0.05857,lane
+3501757,13104,Steps,Wet sole,0.02991,
+3501921,15118,Steps,Newsboy Step.013,0.05577,lane
+3507373,12650,Steps,Cloth,0.03166,
+3515053,13104,Steps,Wet sole,0.05631,
+3515519,13845,Steps,On her way home Step.015,0.10497,lane
+3516439,12650,Steps,Cloth,0.01636,
+3523728,13104,Steps,Wet sole,0.02647,
+3523877,16838,Steps,Iron Gate customer Step.010,0.05422,lane
+3524064,14397,Steps,Newsboy Step.012,0.04934,lane
+3524119,13104,Steps,Wet sole,0.02909,
+3529407,12650,Steps,Cloth,0.03217,
+3537087,13104,Steps,Wet sole,0.05721,
+3537709,13191,Steps,On her way home Step.014,0.10666,lane
+3540510,12650,Steps,Cloth,0.01798,
+3545567,16555,Steps,Newsboy Step.013,0.05934,lane
+3545744,13104,Steps,Wet sole,0.03183,
+3548190,13104,Steps,Wet sole,0.03197,
+3548239,15612,Steps,Iron Gate customer Step.011,0.05959,lane
+3549414,12650,Steps,Cloth,0.01917,
+3557094,13104,Steps,Wet sole,0.03409,
+3557898,12417,Steps,On her way home Step.015,0.06355,lane
+3565723,13104,Steps,Wet sole,0.03095,
+3565766,15629,Steps,Newsboy Step.012,0.0577,lane
+3566572,12650,Steps,Cloth,0.01364,
+3571468,12650,Steps,Cloth,0.01716,
+3574352,15385,Steps,Iron Gate customer Step.010,0.04522,lane
+3579148,13104,Steps,Wet sole,0.03052,
+3579424,14654,Steps,On her way home Step.014,0.05689,lane
+3587747,13104,Steps,Wet sole,0.02806,
+3588106,14300,Steps,Newsboy Step.013,0.0523,lane
+3592643,12650,Steps,Cloth,0.00929,
+3600598,14654,Steps,Iron Gate customer Step.011,0.03081,lane
+3611733,13104,Steps,Wet sole,0.01938,
+3612206,13806,Steps,Newsboy Step.012,0.03613,lane
+3613157,87014,Machines,Spring hinge,0.1034,lane
+3618707,12650,Steps,Cloth,0.00599,
+3626855,13832,Steps,Iron Gate customer Step.010,0.01985,lane
+3633767,13104,Steps,Wet sole,0.01669,
+3634120,14314,Steps,Newsboy Step.013,0.03111,lane
+3646781,12650,Steps,Cloth,0.00293,
+3654177,17012,Steps,Iron Gate customer Step.011,0.00971,lane
+3657764,13104,Steps,Wet sole,0.02052,
+3658088,14454,Steps,Newsboy Step.012,0.03825,lane
+3672849,12650,Steps,Cloth,0.00234,
+3673142,37938,Machines,Oak closes,0.24547,lane
+3679810,13104,Steps,Wet sole,0.01899,
+3680255,16973,Steps,Iron Gate customer Step.010,0.00777,lane
+3680263,20880,Machines,Latch,0.06457,lane
+3680339,13578,Steps,Newsboy Step.013,0.0354,lane
+3690720,231264,Air,Above the roof,0.07159,
+3698929,12650,Steps,Cloth,0.00117,
+3706850,14800,Steps,Iron Gate customer Step.011,0.00387,lane
+3720000,240000,Original,E,0.20153,
+3721152,29513,Machines,Striking train,0.08913,works
+3745152,32469,Machines,Striking train,0.10914,works
+3760800,559200,Bell,Strike at 79,0.40996,
+3766512,40680,Machines,Striking train,0.13366,works
+3790224,46898,Machines,Hammer,0.14576,roof
+3923904,395040,Air,Inside after dark,0.04724,
+3955982,7805,Steps,Antique clock,0.12099,room
+3965582,7805,Steps,Antique clock,0.08332,room
+3975182,7805,Steps,Antique clock,0.11449,room
+3984782,7805,Steps,Antique clock,0.07885,room
+3994382,7805,Steps,Antique clock,0.10834,room
+4003982,7805,Steps,Antique clock,0.07461,room
+4013582,7805,Steps,Antique clock,0.10252,room
+4023182,7805,Steps,Antique clock,0.0706,room
+4032782,7805,Steps,Antique clock,0.09701,room
+4042382,7805,Steps,Antique clock,0.06681,room
+4069956,9766,Steps,Antique clock,0.08576,room
+4079556,9766,Steps,Antique clock,0.05906,room
+4089156,9766,Steps,Antique clock,0.08116,room
+4098756,9766,Steps,Antique clock,0.05589,room
+4108356,9766,Steps,Antique clock,0.0768,room
+4117956,9766,Steps,Antique clock,0.05289,room
+4127556,9766,Steps,Antique clock,0.07267,room
+4137156,9766,Steps,Antique clock,0.05005,room
+4146756,9766,Steps,Antique clock,0.06877,room
+4156356,9766,Steps,Antique clock,0.04736,room
+4165956,9766,Steps,Antique clock,0.06507,room
+4175556,9766,Steps,Antique clock,0.04481,room
+4185156,9766,Steps,Antique clock,0.06158,room
+4194756,9766,Steps,Antique clock,0.04241,room
+4204356,9766,Steps,Antique clock,0.05827,room
+4213956,9766,Steps,Antique clock,0.04013,room
+4223556,9766,Steps,Antique clock,0.05514,room
+4233156,9766,Steps,Antique clock,0.03797,room
+4242756,9766,Steps,Antique clock,0.05218,room
+4252356,9766,Steps,Antique clock,0.02435,room
+4261956,9766,Steps,Antique clock,0.0197,room
+4271556,9766,Steps,Antique clock,0.00799,room
+4281156,9766,Steps,Antique clock,0.00646,room

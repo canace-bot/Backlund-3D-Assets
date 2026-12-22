@@ -1,0 +1,7 @@
+"Friesian Horse" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Source page https://vinish.dev/free-3d-models/horses
+Original file https://vinish-models.pages.dev/horses/friesian-horse.glb
+The GLB here is the source. The film adapts the trot to measured displacement,
+adjusts hair and ear motion, adds a bridle, harness and reins and pairs the
+horse with an original carriage and driver. No endorsement is implied.

@@ -1,0 +1,538 @@
+﻿time,part,note,hold,dynamic,swell_dB,sample,transpose,audio_in
+0.31,cb,40,5.38,0.437,8,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav,-0.0028,0.198108
+0.408,vnt,78,2.714,0.343,6,Strings/Violin Section/Trem/VlnEns_Trem_G4_v1.wav,-0.9916,0.298237
+0.513,vc,47,3.09,0.503,5,Strings/Cello Section/susvib/susvib_B1_v1_1.wav,0.0113,0.414682
+0.728,va,55,2.881,0.476,5,Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav,-0.0169,0.651714
+0.816,hp,52,2.674,0.442,0,Strings/Harp/KSHarp_E3_mf.wav,-0.0284,0.798068
+0.875,cl,64,1.5176962500000002,0.529,0,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,-1.0095,0.79467
+0.89,hp,59,2.674,0.421,0,Strings/Harp/KSHarp_B3_mf.wav,0.0222,0.87202
+0.964,hp,67,2.674,0.4,0,Strings/Harp/KSHarp_A4_mf.wav,-1.9714,0.945408
+1.038,hp,78,2.674,0.379,0,Strings/Harp/KSHarp_G5_mf.wav,-0.995,1.023268
+1.862,hn,59,1.69,0.452,4,Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav,-0.9799,1.788811
+2.44125,cl,71,1.0259287499999998,0.574,0,Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v1_rr1_sum.wav,1.0307,2.34855
+3.289,vn,67,2.686,0.501,-3,Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav,1.0373,3.151191
+3.443,vc,48,1.943,0.498,-1,Strings/Cello Section/susvib/susvib_B1_v1_1.wav,0.9969,3.33248
+3.443,vc,52,1.943,0.498,-1,Strings/Cello Section/susvib/susvib_F2_v1_1.wav,-1.0553,3.362918
+3.445,hp,48,1.57,0.423,0,Strings/Harp/KSHarp_C3_mf.wav,0.0205,3.44605
+3.46,va,59,1.863,0.436,3.7,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,-0.028,3.345903
+3.478,hn,60,1.702,0.574,-1,Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav,-0.0064,3.391975
+3.487,gl,84,2.411,0.286,0,Percussion/Glock/glock_medium_C5.wav,-0.0018,3.483401
+3.492,hp,55,1.57,0.402,0,Strings/Harp/KSHarp_G3_mf.wav,0.0406,3.475701
+3.5,cl,72,1.31420625,0.646,0,Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v2_rr1_sum.wav,1.9982,3.427716
+3.539,hp,64,1.57,0.381,0,Strings/Harp/KSHarp_F4_mf.wav,-1.0031,3.520148
+3.586,hp,71,1.57,0.36,0,Strings/Harp/KSHarp_C5_mf.wav,-1.0151,3.558806
+4.85625,cl,71,0.66982125,0.56,0,Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v1_rr1_sum.wav,1.0216,4.779912
+5.142,vct,47,1.866,0.537,4,Strings/Cello Section/trem/trem_B1_v1_1.wav,-0.0237,5.113863
+5.189,cb,35,1.904,0.586,3,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v1_rr1.wav,1.0109,5.08802
+5.235,vnt,64,1.614,0.518,4,Strings/Violin Section/Trem/VlnEns_Trem_D3_v1.wav,1.9903,5.188101
+5.5475,cl,67,0.644385,0.529,0,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,2.0374,5.495501
+5.57,vat,54,1.39,0.556,6,Strings/Viola Section/trem/Violas_trem_G2_v1_rr1.wav,-0.9892,5.445889
+5.63,tir,47,1.349,0.377,12,Percussion/Timpani/Rolls/Timpani2_Roll_v3_rr1_Sum.wav,0.1304,5.626303
+6.2125,cl,66,0.780045,0.51,0,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,0.9999,6.112746
+6.962,ti,40,1.817,0.769,0,Percussion/Timpani/Timpani1_Hit_v1_rr1_Sum.wav,-1.855,6.970014
+6.982,tb,40,1.536,0.546,-5,Brass/Tenor Trombone/sus/tenortbn_sus_D#1_v1_1.wav,0.9823,6.955118
+7.0,cb,40,0.945,0.54,0,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav,0.0146,6.917837
+7,cbs,40,0.559,0.663,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v1_rr1.wav,-0.0128,6.984961
+7.0,hn,59,0.895,0.555,0,Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav,-0.9893,6.885088
+7.0,vcs,40,0.32,0.706,0,Strings/Cello Section/spic/spic_E1_v2_RR1.wav,-0.0069,6.974529
+7.0,vn,67,1.0,0.531,0,Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav,1.0006,6.900329
+7.2495,vas,59,0.3146,0.478,0,Strings/Viola Section/spic/Violas_spic_B2_v1_rr1.wav,-0.0746,7.228738
+7.25,vcs,40,0.32,0.426,0,Strings/Cello Section/spic/spic_E1_v1_RR2.wav,0.0266,7.247713
+7.5,vcs,47,0.48,0.565,0,Strings/Cello Section/spic/spic_B1_v1_RR1.wav,0.083,7.479658
+7.5095,vas,64,0.3025,0.435,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,-0.9663,7.514555
+7.749,ti,47,0.601,0.429,0,Percussion/Timpani/Timpani2_Hit_v1_rr1_Sum.wav,0.1407,7.744575
+7.7595,vas,66,0.3025,0.391,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,0.9818,7.743704
+7.875,vcs,40,0.16,0.408,0,Strings/Cello Section/spic/spic_E1_v1_RR1.wav,-0.0437,7.857797
+8.0,cb,36,0.98,0.54,0,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v1_rr1.wav,-0.0207,7.940377
+8,cbs,48,0.559,0.663,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_C#2_v1_rr1.wav,-1.0143,7.991852
+8.0,hn,60,0.92,0.555,0,Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav,-0.0015,7.89532
+8.0,vcs,48,0.32,0.706,0,Strings/Cello Section/spic/spic_B1_v2_RR1.wav,1.0182,7.977283
+8.0,vn,64,1.0,0.531,0,Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav,1.9969,7.918253
+8.2495,vas,59,0.3146,0.478,0,Strings/Viola Section/spic/Violas_spic_B2_v1_rr2.wav,-0.0011,8.221628
+8.25,vcs,48,0.32,0.426,0,Strings/Cello Section/spic/spic_B1_v1_RR2.wav,0.9002,8.225895
+8.5,vcs,55,0.48,0.565,0,Strings/Cello Section/spic/spic_A2_v1_RR1.wav,-2.0593,8.476901
+8.5095,vas,64,0.3025,0.435,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr2.wav,-1.0803,8.494484
+8.749,ti,55,0.601,0.429,0,Percussion/Timpani/Timpani5_Hit_v1_rr1_Sum.wav,0.4514,8.743745
+8.7595,vas,66,0.3025,0.391,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr2.wav,0.9949,8.766576
+8.875,vcs,48,0.16,0.408,0,Strings/Cello Section/spic/spic_B1_v1_RR1.wav,0.9684,8.845188
+8.92,hn,59,1.14,0.555,0,Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav,-1.0346,8.80508
+8.98,cb,35,0.985,0.54,0,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v1_rr1.wav,1.0096,8.921525
+9,cbs,47,0.559,0.663,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_A1_v1_rr1.wav,1.9384,8.995133
+9.0,vcs,47,0.32,0.706,0,Strings/Cello Section/spic/spic_B1_v2_RR2.wav,0.0469,8.976645
+9.0,vn,66,1.2,0.531,0,Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav,-0.0059,8.906621
+9.2495,vas,59,0.3146,0.478,0,Strings/Viola Section/spic/Violas_spic_B2_v1_rr1.wav,-0.1176,9.236773
+9.25,cl,59,0.33,0.435,0,Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v1_rr1_sum.wav,0.9901,9.184979
+9.25,vcs,47,0.32,0.426,0,Strings/Cello Section/spic/spic_B1_v1_RR1.wav,0.025,9.229168
+9.5,vcs,54,0.48,0.565,0,Strings/Cello Section/spic/spic_F2_v1_RR1.wav,1.0513,9.483544
+9.5095,vas,64,0.3025,0.435,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,-1.0179,9.50215
+9.58,cl,64,0.42,0.435,0,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,-1.0075,9.51071
+9.749,ti,47,0.601,0.429,0,Percussion/Timpani/Timpani2_Hit_v1_rr2_Sum.wav,0.1484,9.756786
+9.7595,vas,66,0.3025,0.391,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,0.9812,9.740779
+9.875,vcs,47,0.16,0.408,0,Strings/Cello Section/spic/spic_B1_v1_RR2.wav,0.0478,9.846986
+9.965,cb,42,0.975,0.54,0,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_F#1_v1_rr1.wav,-0.0112,9.899887
+10,cbs,42,0.559,0.663,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_F#1_v1_rr1.wav,-0.0344,9.980566
+10.0,cl,63,0.91,0.435,0,Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v1_rr1_sum.wav,0.9899,9.901107
+10.0,vcs,42,0.32,0.706,0,Strings/Cello Section/spic/spic_G1_v2_RR1.wav,-0.9657,9.978604
+10.06,hn,54,0.85,0.555,0,Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav,1.0041,10.044476
+10.2,vn,63,0.805,0.531,0,Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav,0.9964,10.108725
+10.2495,vas,59,0.3146,0.478,0,Strings/Viola Section/spic/Violas_spic_B2_v1_rr2.wav,0.0246,10.212776
+10.25,vcs,42,0.32,0.426,0,Strings/Cello Section/spic/spic_G1_v1_RR2.wav,-1.0105,10.23481
+10.5,vcs,48,0.48,0.565,0,Strings/Cello Section/spic/spic_B1_v1_RR2.wav,1.0571,10.468395
+10.5095,vas,64,0.3025,0.435,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr2.wav,-0.968,10.495405
+10.749,ti,47,0.601,0.429,0,Percussion/Timpani/Timpani2_Hit_v1_rr1_Sum.wav,0.1498,10.742872
+10.7595,vas,66,0.3025,0.391,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr2.wav,1.0083,10.763171
+10.875,vcs,42,0.16,0.408,0,Strings/Cello Section/spic/spic_G1_v1_RR1.wav,-0.9639,10.849749
+10.938,vc,40,2.561,0.615,-2,Strings/Cello Section/susvib/susvib_E1_v1_1.wav,-0.0228,10.890877
+11.0,vcp,52,0.38125,0.651,0,Strings/Cello Section/pizzT/pizzT_F2_v2_RR1.wav,-0.9962,11.008747
+11.0,vnp,64,0.7437499999999999,0.61,0,Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr1.wav,2.0275,10.993199
+11.006,va,55,2.495,0.497,1,Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav,0.0061,10.916095
+11.30625,cl,64,0.649,0.486,0,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,-0.9878,11.201654
+11.3125,vap,59,0.65,0.531,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr1.wav,0.0251,11.296893
+11.3125,vcp,47,0.38125,0.481,0,Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav,-0.0128,11.321574
+11.9375,vcp,55,0.38125,0.459,0,Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav,-1.9977,11.933629
+11.9375,vnp,71,0.37931249999999994,0.436,0,Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav,-1.0548,11.928873
+11.99375,cl,71,0.5368999999999999,0.486,0,Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v1_rr1_sum.wav,1.0075,11.914186
+12.25,vap,64,0.325,0.485,0,Strings/Viola Section/pizz/ViolaEns_pizz_F3_v1_rr1.wav,-1.035,12.241318
+12.25,vcp,47,0.38125,0.459,0,Strings/Cello Section/pizzT/pizzT_B1_v1_RR2.wav,0.1145,12.219028
+12.25625,vnp,72,0.7437499999999999,0.574,0,Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav,-0.0401,12.245063
+12.5625,cl,72,0.5015,0.486,0,Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v1_rr1_sum.wav,2.0118,12.482004
+12.5625,vap,60,0.325,0.485,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr1.wav,1.0267,12.558751
+12.5625,vcp,52,0.38125,0.61,0,Strings/Cello Section/pizzT/pizzT_F2_v2_RR2.wav,-1.0516,12.544578
+12.875,vap,59,0.325,0.485,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr2.wav,0.0127,12.885034
+12.875,vcp,54,0.38125,0.459,0,Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav,0.9329,12.872587
+13.09375,cl,71,0.6725999999999999,0.486,0,Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v1_rr1_sum.wav,0.9875,13.001833
+13.1875,vap,55,0.325,0.485,0,Strings/Viola Section/pizz/ViolaEns_pizz_G2_v1_rr1.wav,-0.0563,13.173702
+13.1875,vcp,52,0.38125,0.459,0,Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav,-0.9901,13.171621
+13.19375,vnp,71,0.37187499999999996,0.436,0,Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr2.wav,-0.9513,13.199298
+13.412,cb,36,1.624,0.427,-3,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v1_rr1.wav,0.0196,13.36007
+13.5,vap,64,0.494,0.485,0,Strings/Viola Section/pizz/ViolaEns_pizz_F3_v1_rr2.wav,-1.0139,13.493325
+13.5,vcp,48,0.7625,0.52,0,Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav,1.0398,13.49812
+13.50625,vnp,67,0.7437499999999999,0.496,0,Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav,1.082,13.504047
+13.80625,cl,67,0.9970999999999999,0.486,0,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,2.016,13.739424
+13.975,vap,59,0.325,0.485,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr1.wav,0.081,13.962679
+14.083,vc,47,1.746,0.511,-6,Strings/Cello Section/susvib/susvib_B1_v1_1.wav,0.0243,13.989172
+14.125,vcp,55,0.38125,0.459,0,Strings/Cello Section/pizzT/pizzT_A2_v1_RR2.wav,-2.0207,14.123748
+14.2875,vap,60,0.988,0.485,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr2.wav,1.0869,14.279307
+14.412,hp,72,1.519,0.459,0,Strings/Harp/KSHarp_C5_mf.wav,-0.063,14.39382
+14.4375,vcp,47,1.342,0.506,0,Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav,-0.0216,14.435257
+14.44375,vnp,66,1.1081874999999999,0.436,0,Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav,-0.0359,14.442224
+14.8625,cl,66,0.9912,0.486,0,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,1.0156,14.785009
+15.2375,vap,59,0.325,0.485,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr2.wav,0.0077,15.232802
+15.33,hp,71,1.756,0.409,0,Strings/Harp/KSHarp_C5_mf.wav,-0.8968,15.311088
+15.788,cb,40,2.776,0.413,-4,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav,0.0081,15.699467
+16.15,va,59,3.022,0.381,-2,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,-0.009,16.078924
+16.953,cl,64,1.182,0.408,-1,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,-0.9426,16.904641
+17.791,hp,47,1.751,0.432,0,Strings/Harp/KSHarp_C3_mf.wav,-1.0092,17.793058
+17.89,hp,54,1.751,0.411,0,Strings/Harp/KSHarp_G3_mf.wav,-1.0044,17.86671
+17.989,hp,60,1.751,0.39,0,Strings/Harp/KSHarp_B3_mf.wav,0.9803,17.971199
+18.69,vc,52,1.27,0.429,1,Strings/Cello Section/susvib/susvib_F2_v1_1.wav,-0.968,18.568778
+19.935,hp,55,2.23,0.403,0,Strings/Harp/KSHarp_G3_mf.wav,-0.0342,19.923448
+20.25,hp,62,2.07,0.367,0,Strings/Harp/KSHarp_D4_mf.wav,-0.025,20.221183
+20.293,vc,43,3.581,0.431,1,Strings/Cello Section/susvib/susvib_G1_v1_1.wav,-0.0358,20.227483
+20.743,hp,69,2.016,0.388,0,Strings/Harp/KSHarp_A4_mf.wav,-0.0138,20.726407
+21.078,va,62,2.269,0.327,5,Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav,0.0389,20.980533
+21.462,cl,67,1.108,0.357,-1,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,2.0097,21.409413
+22.168,vn,66,1.842,0.376,3,Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav,0.0133,22.072777
+23.184,ob,62,0.777,0.457,2,Woodwinds/Oboe/Vib/Oboe_Vib_D3_v1_Main.wav,-0.0139,23.149144
+24.0,cbs,43,0.744,0.476,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_F#1_v1_rr1.wav,0.9978,24.008945
+24.0,ob,67,0.7499375,0.512,0,Woodwinds/Oboe/Vib/Oboe_Vib_F3_v1_Main.wav,2.0177,23.949722
+24.0,vcp,43,1.146,0.677,0,Strings/Cello Section/pizzT/pizzT_G1_v2_RR1.wav,-0.027,23.98396
+24.0,vn,62,1.625,0.484,0,Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav,-0.0152,23.93455
+24.076,va,59,1.37,0.419,1,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,0.0207,23.984777
+24.54167,vap,59,0.4441666666666666,0.558,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr1.wav,-0.0357,24.544612
+24.5525,vnp,62,0.45499999999999996,0.496,0,Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav,0.0529,24.555221
+24.8125,ob,74,0.24997916666666667,0.551,0,Woodwinds/Oboe/Vib/Oboe_Vib_D4_v1_Main.wav,0.0628,24.795236
+25.08333,ob,76,0.7399383333333334,0.571,0,Woodwinds/Oboe/Vib/Oboe_Vib_F4_v1_Main.wav,-1.0508,25.034941
+25.08333,vap,59,0.4766666666666666,0.424,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr2.wav,0.0421,25.099484
+25.09417,vnp,62,0.46041666666666664,0.394,0,Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr2.wav,-0.076,25.083554
+25.625,cbs,50,0.744,0.476,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_C#2_v1_rr1.wav,1.0673,25.603156
+25.625,vcp,50,1.146,0.557,0,Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav,0.0564,25.613391
+25.625,vn,69,1.5274999999999999,0.484,0,Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav,0.0158,25.510325
+25.701,va,57,1.37,0.419,1,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,-2.0365,25.574306
+25.885,ob,74,0.2749770833333333,0.492,0,Woodwinds/Oboe/Vib/Oboe_Vib_D4_v1_Main.wav,0.0012,25.84709
+25.90125,fl,78,0.4719975,0.393,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,1.9875,25.848523
+26.16667,vap,57,0.4441666666666666,0.558,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr1.wav,-1.9996,26.17311
+26.1775,vnp,66,0.45499999999999996,0.496,0,Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr2.wav,-0.0214,26.16267
+26.18292,ob,71,0.48495958333333333,0.58,0,Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav,0.9747,26.143481
+26.41042,fl,76,0.26110500000000003,0.393,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,-0.0137,26.35431
+26.69208,fl,74,0.5071462499999999,0.393,0,Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav,1.9759,26.672542
+26.70833,ob,69,0.49995833333333334,0.512,0,Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav,-1.0225,26.698916
+26.70833,vap,57,0.4766666666666666,0.424,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr2.wav,-2.0405,26.71732
+26.71917,vnp,66,0.46041666666666664,0.394,0,Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav,-0.0716,26.707953
+27.1525,vn,67,0.7908333333333333,0.484,0,Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav,1.0392,27.085125
+27.23917,fl,71,0.502125,0.393,0,Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav,-0.9719,27.189274
+27.25,cbs,52,0.744,0.476,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_E2_v1_rr1.wav,-0.025,27.246478
+27.25,ob,67,0.73493875,0.551,0,Woodwinds/Oboe/Vib/Oboe_Vib_F3_v1_Main.wav,2.0557,27.251499
+27.25,vcp,52,1.146,0.557,0,Strings/Cello Section/pizzT/pizzT_F2_v1_RR2.wav,-1.0632,27.227835
+27.326,va,59,1.37,0.419,1,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,-0.0127,27.263507
+27.78083,fl,74,0.25608375,0.393,0,Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav,1.9958,27.79455
+27.79167,vap,59,0.4441666666666666,0.558,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr1.wav,0.0982,27.785805
+27.8025,vnp,67,0.45499999999999996,0.496,0,Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr2.wav,1.0458,27.802195
+27.94333,vn,71,0.8233333333333333,0.484,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav,-0.998,27.82364
+28.04625,ob,71,0.24997916666666667,0.523,0,Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav,1.016,28.020133
+28.05708,fl,76,0.7647363749999999,0.516,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,-0.0064,28.032705
+28.31708,ob,76,0.5099575000000001,0.619,0,Woodwinds/Oboe/Vib/Oboe_Vib_F4_v1_Main.wav,-0.9945,28.251205
+28.33333,vap,59,0.4766666666666666,0.424,0,Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr2.wav,-0.0181,28.338752
+28.34417,vnp,67,0.46041666666666664,0.394,0,Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav,0.9995,28.32833
+28.76667,vn,67,1.6369166666666664,0.484,0,Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav,0.999,28.658012
+28.788,hp,48,1.582,0.515,0,Strings/Harp/KSHarp_C3_mf.wav,-0.1053,28.772192
+28.86958,ob,74,0.47246062499999997,0.512,0,Woodwinds/Oboe/Vib/Oboe_Vib_D4_v1_Main.wav,0.0047,28.854489
+28.873,hp,55,1.582,0.494,0,Strings/Harp/KSHarp_G3_mf.wav,0.0468,28.843838
+28.875,cbs,48,0.744,0.476,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_C#2_v1_rr2.wav,-1.05,28.864497
+28.875,vcp,48,1.146,0.557,0,Strings/Cello Section/pizzT/pizzT_B1_v1_RR2.wav,0.9998,28.850665
+28.88204,fl,79,0.443376375,0.393,0,Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav,-1.9892,28.86333
+28.951,va,55,1.37,0.419,1,Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav,-0.0543,28.85158
+28.958,hp,64,1.582,0.473,0,Strings/Harp/KSHarp_F4_mf.wav,-1.062,28.94207
+29.043,hp,71,1.582,0.452,0,Strings/Harp/KSHarp_C5_mf.wav,-1.0305,29.019298
+29.128,hp,76,1.582,0.431,0,Strings/Harp/KSHarp_E5_mf.wav,-0.0832,29.106044
+29.213,hp,79,1.582,0.41,0,Strings/Harp/KSHarp_G5_mf.wav,-0.0962,29.184991
+29.36033,fl,78,0.268636875,0.393,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,1.9979,29.324579
+29.38146,ob,72,0.9194233749999999,0.483,0,Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav,1.9982,29.380793
+29.41667,vap,55,0.4441666666666666,0.558,0,Strings/Viola Section/pizz/ViolaEns_pizz_G2_v1_rr2.wav,-0.0435,29.420589
+29.4275,vnp,64,0.45499999999999996,0.496,0,Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr2.wav,2.0687,29.415605
+29.61,vct,48,2.342,0.417,8,Strings/Cello Section/trem/trem_B1_v1_1.wav,1.0174,29.520018
+29.65012,fl,76,0.664311375,0.393,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,-0.0016,29.611336
+29.81,cb,36,3.841,0.548,2,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v1_rr1.wav,-0.0646,29.745652
+29.95833,vap,55,0.4766666666666666,0.424,0,Strings/Viola Section/pizz/ViolaEns_pizz_G2_v1_rr1.wav,-0.0789,29.964918
+29.96917,vnp,64,0.46041666666666664,0.394,0,Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav,2.1025,29.955064
+30.401,vn,72,1.714,0.424,-7.2,Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav,-0.0303,30.315646
+30.412,va,55,1.989,0.489,-4,Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav,0.0042,30.304427
+30.5,vc,52,1.1319,0.582,0,Strings/Cello Section/susvib/susvib_F2_v1_1.wav,-1.003,30.417128
+30.508,cl,64,1.919,0.445,-5,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,-1.0197,30.429242
+31.64333,vc,59,0.5890500000000001,0.627,0,Strings/Cello Section/susvib/susvib_C3_v1_1.wav,-0.9877,31.547093
+32.111,hn,52,1.751,0.437,3,Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav,-0.9887,32.093913
+32.151,vn,71,1.885,0.481,2,Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav,-1.0253,32.063677
+32.205,vnt,72,1.245,0.299,2,Strings/Violin Section/Trem/VlnEns_Trem_C4_v1.wav,0.001,32.145734
+32.23833,vc,60,0.8835750000000001,0.708,0,Strings/Cello Section/susvib/susvib_C3_v1_1.wav,0.0332,32.132074
+33.13083,vc,59,0.28875,0.576,0,Strings/Cello Section/susvib/susvib_C3_v1_1.wav,-0.9754,33.019971
+33.4225,vc,55,0.57981,0.582,0,Strings/Cello Section/susvib/susvib_A2_v1_1.wav,-1.9712,33.292315
+33.939,cb,33,1.918,0.538,1,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v1_rr1.wav,-1.008,33.863049
+33.953,va,60,1.955,0.53,4,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,0.992,33.867833
+34.0,vcs,45,0.2916666666666667,0.445,0,Strings/Cello Section/spic/spic_B1_v1_RR1.wav,-2.0388,33.969019
+34.00817,vc,54,1.0920525,0.582,0,Strings/Cello Section/susvib/susvib_F2_v1_1.wav,0.9992,33.914124
+34.01,vn,64,1.813,0.519,-2,Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav,2.0092,33.928863
+34.29167,vcs,52,0.5833333333333334,0.509,0,Strings/Cello Section/spic/spic_F2_v1_RR1.wav,-1.0426,34.259165
+34.708,hn,57,1.121,0.442,0,Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav,0.0371,34.667269
+34.875,vcs,45,0.2916666666666667,0.437,0,Strings/Cello Section/spic/spic_B1_v1_RR2.wav,-2.0705,34.859954
+35.11125,vc,52,0.6698999999999999,0.582,0,Strings/Cello Section/susvib/susvib_F2_v1_1.wav,-0.9689,35.001726
+35.43,vat,54,2.126,0.582,5,Strings/Viola Section/trem/Violas_trem_G2_v1_rr1.wav,-1.0003,35.314574
+35.43,vat,59,2.126,0.582,5,Strings/Viola Section/trem/Violas_trem_B2_v1_rr1.wav,-0.0114,35.372333
+35.45833,vcs,52,0.2916666666666667,0.464,0,Strings/Cello Section/spic/spic_F2_v1_RR2.wav,-1.006,35.431848
+35.711,cb,35,1.907,0.594,3,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v1_rr1.wav,1.0113,35.641917
+35.75,vcs,47,0.2916666666666667,0.519,0,Strings/Cello Section/spic/spic_B1_v1_RR1.wav,-0.0516,35.728448
+35.782,tir,47,1.787,0.49,9,Percussion/Timpani/Rolls/Timpani2_Roll_v3_rr1_Sum.wav,0.0973,35.750124
+35.78792,vc,51,1.61238,0.623,0,Strings/Cello Section/susvib/susvib_D2_v1_1.wav,1.0236,35.682875
+36.04167,vcs,47,0.2916666666666667,0.446,0,Strings/Cello Section/spic/spic_B1_v1_RR2.wav,-0.0301,36.030922
+36.33333,vcs,54,0.2916666666666667,0.533,0,Strings/Cello Section/spic/spic_F2_v1_RR2.wav,0.945,36.302737
+36.625,vcs,47,0.2916666666666667,0.451,0,Strings/Cello Section/spic/spic_B1_v1_RR1.wav,-0.0163,36.61294
+36.91667,vcs,54,0.2916666666666667,0.581,0,Strings/Cello Section/spic/spic_F2_v1_RR1.wav,0.9607,36.910791
+37.20833,vcs,47,0.29750000000000004,0.533,0,Strings/Cello Section/spic/spic_B1_v1_RR2.wav,0.008,37.184821
+37.5,cb,40,1.991,0.706,2.47,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav,-0.0281,37.373947
+37.5,cbs,40,0.514,0.787,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v1_rr2.wav,-0.0253,37.472918
+37.5,hn,52,0.928,0.604,0,Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav,-1.034,37.485812
+37.5,tb,40,1.532,0.576,-4,Brass/Tenor Trombone/sus/tenortbn_sus_D#1_v1_1.wav,0.9926,37.499681
+37.5,ti,40,1.71,0.797,0,Percussion/Timpani/Timpani1_Hit_v1_rr2_Sum.wav,-1.8294,37.489117
+37.5,vcs,40,0.313,0.827,0,Strings/Cello Section/spic/spic_E1_v2_RR2.wav,-0.0281,37.478526
+37.5,vnt,64,1.939,0.559,4.59,Strings/Violin Section/Trem/VlnEns_Trem_D3_v1.wav,2.0253,37.432927
+37.75,vcs,47,0.313,0.49,0,Strings/Cello Section/spic/spic_B1_v1_RR1.wav,-0.0057,37.731846
+37.758,vas,64,0.263,0.438,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,-1.0073,37.751988
+38.0,vcs,55,0.313,0.589,0,Strings/Cello Section/spic/spic_A2_v1_RR2.wav,-1.9519,37.967361
+38.25,cbs,40,0.514,0.7,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v1_rr1.wav,-0.0119,38.23725
+38.25,vcs,40,0.313,0.74,0,Strings/Cello Section/spic/spic_E1_v2_RR1.wav,0.0377,38.229662
+38.258,vas,64,0.263,0.688,0,Strings/Viola Section/spic/Violas_spic_F3_v2_rr2.wav,-1.057,38.25452
+38.5,hn,59,0.68208,0.604,0,Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav,-1.0401,38.458731
+38.5,vcs,47,0.313,0.46,0,Strings/Cello Section/spic/spic_B1_v1_RR2.wav,0.0492,38.502076
+38.508,vas,64,0.263,0.408,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,-1.0397,38.49542
+38.75,vcs,40,0.313,0.546,0,Strings/Cello Section/spic/spic_E1_v1_RR2.wav,-0.0226,38.729354
+39.0,cbs,40,0.514,0.642,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v1_rr2.wav,0.1118,38.982721
+39.0,vcs,55,0.313,0.682,0,Strings/Cello Section/spic/spic_A2_v2_RR1.wav,-2.1556,38.981798
+39.008,vas,64,0.263,0.63,0,Strings/Viola Section/spic/Violas_spic_F3_v2_rr2.wav,-0.9941,38.99958
+39.235,hn,60,1.05328,0.66,0,Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav,0.0008,39.198436
+39.25,vcs,47,0.313,0.481,0,Strings/Cello Section/spic/spic_B1_v1_RR1.wav,0.0155,39.23345
+39.258,vas,64,0.263,0.429,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,-1.0446,39.246248
+39.5,cb,36,1.991,0.706,2.47,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v1_rr1.wav,-0.0255,39.433485
+39.5,cbs,36,0.514,0.787,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_C1_v1_rr1.wav,0.006,39.49465
+39.5,tb,36,1.532,0.576,-4,Brass/Tenor Trombone/sus/tenortbn_sus_C#1_v1_1.wav,-0.9852,39.454085
+39.5,ti,48,1.71,0.797,0,Percussion/Timpani/Timpani2_Hit_v1_rr1_Sum.wav,1.119,39.49069
+39.5,vcs,48,0.313,0.827,0,Strings/Cello Section/spic/spic_B1_v2_RR1.wav,0.9472,39.493016
+39.5,vnt,67,1.939,0.559,4.59,Strings/Violin Section/Trem/VlnEns_Trem_F#3_v1.wav,1.0063,39.439243
+39.75,vcs,55,0.313,0.49,0,Strings/Cello Section/spic/spic_A2_v1_RR2.wav,-2.0273,39.722653
+39.758,vas,67,0.263,0.438,0,Strings/Viola Section/spic/Violas_spic_A3_v1_rr1.wav,-1.9739,39.742842
+40.0,vcs,52,0.313,0.589,0,Strings/Cello Section/spic/spic_F2_v1_RR1.wav,-0.9983,39.968247
+40.25,cbs,36,0.514,0.7,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_C1_v1_rr2.wav,0.0746,40.234066
+40.25,vcs,48,0.313,0.74,0,Strings/Cello Section/spic/spic_B1_v2_RR2.wav,0.9412,40.229723
+40.258,vas,67,0.263,0.688,0,Strings/Viola Section/spic/Violas_spic_A3_v2_rr2.wav,-1.9831,40.24583
+40.37,hn,59,0.5048320000000001,0.604,0,Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav,-0.9804,40.290863
+40.5,vcs,55,0.313,0.46,0,Strings/Cello Section/spic/spic_A2_v1_RR1.wav,-2.0221,40.47454
+40.508,vas,67,0.263,0.408,0,Strings/Viola Section/spic/Violas_spic_A3_v1_rr1.wav,-1.9035,40.513655
+40.75,vcs,48,0.313,0.546,0,Strings/Cello Section/spic/spic_B1_v1_RR1.wav,0.9672,40.738662
+40.914,hn,55,0.5442720000000001,0.604,0,Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav,-2.0258,40.903144
+41.0,cbs,36,0.514,0.642,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_C1_v1_rr1.wav,0.136,40.986882
+41.0,vcs,52,0.313,0.682,0,Strings/Cello Section/spic/spic_F2_v2_RR2.wav,-1.0152,40.986384
+41.008,vas,67,0.263,0.63,0,Strings/Viola Section/spic/Violas_spic_A3_v2_rr2.wav,-2.007,40.991274
+41.25,vcs,55,0.313,0.481,0,Strings/Cello Section/spic/spic_A2_v1_RR2.wav,-1.9843,41.226791
+41.258,vas,67,0.263,0.429,0,Strings/Viola Section/spic/Violas_spic_A3_v1_rr1.wav,-2.0296,41.244453
+41.5,cb,35,1.991,0.706,2.47,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v1_rr1.wav,0.9809,41.487512
+41.5,cbs,35,0.514,0.787,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_A#0_v1_rr1.wav,0.9187,41.477138
+41.5,tb,35,1.532,0.576,-4,Brass/Tenor Trombone/sus/tenortbn_sus_A#0_v1_1.wav,0.9653,41.470741
+41.5,ti,47,1.71,0.797,0,Percussion/Timpani/Timpani2_Hit_v1_rr2_Sum.wav,0.1254,41.497853
+41.5,vcs,47,0.313,0.827,0,Strings/Cello Section/spic/spic_B1_v2_RR2.wav,-0.044,41.486593
+41.5,vnt,66,1.939,0.559,4.59,Strings/Violin Section/Trem/VlnEns_Trem_F#3_v1.wav,-0.0057,41.484229
+41.5005,hn,54,0.8816,0.604,0,Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav,0.9662,41.440725
+41.75,vcs,54,0.313,0.49,0,Strings/Cello Section/spic/spic_F2_v1_RR2.wav,0.9115,41.719947
+41.758,vas,66,0.263,0.438,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,1.0062,41.740128
+42.0,vcs,51,0.313,0.589,0,Strings/Cello Section/spic/spic_D2_v1_RR1.wav,0.9396,41.974969
+42.226,tir,47,1.165,0.571,6,Percussion/Timpani/Rolls/Timpani2_Roll_v3_rr1_Sum.wav,0.1003,42.201652
+42.25,cbs,35,0.514,0.7,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_A#0_v1_rr2.wav,0.9505,42.245924
+42.25,vcs,47,0.313,0.74,0,Strings/Cello Section/spic/spic_B1_v2_RR1.wav,0.0078,42.234711
+42.258,vas,66,0.263,0.688,0,Strings/Viola Section/spic/Violas_spic_F3_v2_rr2.wav,0.9555,42.275187
+42.4505,hn,51,0.6087680000000001,0.604,0,Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav,0.9559,42.448627
+42.5,vcs,54,0.313,0.46,0,Strings/Cello Section/spic/spic_F2_v1_RR1.wav,0.9615,42.476923
+42.508,vas,66,0.263,0.408,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,0.9841,42.499601
+42.75,vcs,47,0.313,0.546,0,Strings/Cello Section/spic/spic_B1_v1_RR2.wav,0.0564,42.727863
+43.0,cbs,35,0.514,0.642,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_A#0_v1_rr1.wav,1.0196,42.982405
+43.0,vcs,51,0.313,0.682,0,Strings/Cello Section/spic/spic_D2_v2_RR2.wav,0.9848,42.978232
+43.008,vas,66,0.263,0.63,0,Strings/Viola Section/spic/Violas_spic_F3_v2_rr2.wav,1.0157,43.004423
+43.1065,hn,47,0.395328,0.604,0,Brass/F Horn/sus/MOHorn_sus_A#1_v2_1.wav,1.0201,43.08731
+43.25,vcs,54,0.313,0.481,0,Strings/Cello Section/spic/spic_F2_v1_RR2.wav,0.9575,43.239476
+43.258,vas,66,0.263,0.429,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,0.9586,43.248141
+43.5,cb,40,1.241,0.618,1.49,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav,0.0556,43.422307
+43.5,hn,52,1.3594,0.534,0,Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav,-0.9844,43.476493
+43.5,ti,40,1.261,0.623,0,Percussion/Timpani/Timpani1_Hit_v1_rr1_Sum.wav,-1.6621,43.496749
+43.5,va,55,1.363,0.537,1,Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav,0.0397,43.375073
+43.5,vcs,40,0.507,0.744,0,Strings/Cello Section/spic/spic_E1_v2_RR1.wav,0.0579,43.47474
+43.5,vn,64,0.7,0.588,0,Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav,2.0145,43.419404
+43.85,vas,59,0.303,0.527,0,Strings/Viola Section/spic/Violas_spic_B2_v1_rr1.wav,0.0528,43.846483
+44.181,vcs,47,0.468,0.692,0,Strings/Cello Section/spic/spic_B1_v2_RR1.wav,0.009,44.164126
+44.2,vn,71,1.113,0.644,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav,-0.9944,44.15381
+44.55,vas,59,0.303,0.463,0,Strings/Viola Section/spic/Violas_spic_B2_v1_rr2.wav,0.0203,44.52665
+44.9,cb,43,1.241,0.618,1.49,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_F#1_v1_rr1.wav,0.9968,44.849557
+44.9,hn,59,1.3594,0.534,0,Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav,-1.0046,44.825877
+44.9,va,59,1.363,0.537,1,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,-0.0082,44.792926
+44.9,vcs,43,0.507,0.744,0,Strings/Cello Section/spic/spic_G1_v2_RR1.wav,0.094,44.863209
+45.25,fl,71,0.35,0.441,0,Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav,-0.9853,45.234185
+45.25,vas,62,0.303,0.527,0,Strings/Viola Section/spic/Violas_spic_D3_v1_rr1.wav,-0.0567,45.238474
+45.313,vn,74,0.34299999999999997,0.625,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav,2.0095,45.291442
+45.581,vcs,50,0.468,0.692,0,Strings/Cello Section/spic/spic_D2_v2_RR1.wav,0.0312,45.554689
+45.6,fl,74,0.35,0.441,0,Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav,2.012,45.562026
+45.656,vn,71,0.644,0.588,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav,-1.0247,45.559112
+45.95,vas,62,0.303,0.463,0,Strings/Viola Section/spic/Violas_spic_D3_v1_rr2.wav,0.0006,45.958557
+45.95,fl,79,0.385,0.441,0,Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav,-1.9853,45.905495
+46.3,cb,48,1.241,0.618,1.49,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C#2_v1_rr1.wav,-0.9831,46.239743
+46.3,hn,60,1.101114,0.631,0,Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav,0.0435,46.27363
+46.3,ti,48,1.261,0.623,0,Percussion/Timpani/Timpani2_Hit_v1_rr2_Sum.wav,1.0461,46.316372
+46.3,va,64,1.363,0.537,1,Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav,-1.007,46.162357
+46.3,vcs,48,0.507,0.744,0,Strings/Cello Section/spic/spic_B1_v2_RR2.wav,0.9758,46.277323
+46.3,vn,72,1.0695999999999999,0.666,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav,0.0143,46.263821
+46.335,fl,76,1.022,0.518,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,-0.0045,46.274309
+46.65,vas,67,0.303,0.527,0,Strings/Viola Section/spic/Violas_spic_A3_v1_rr2.wav,-2.1112,46.649106
+46.981,vcs,55,0.468,0.692,0,Strings/Cello Section/spic/spic_A2_v2_RR1.wav,-2.0332,46.956186
+47.35,vas,67,0.303,0.463,0,Strings/Viola Section/spic/Violas_spic_A3_v1_rr1.wav,-1.9402,47.345733
+47.357,fl,79,0.33599999999999997,0.465,0,Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav,-1.9932,47.335289
+47.3696,vn,71,0.357,0.63,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav,-1.0322,47.312375
+47.434,hn,59,0.598136,0.534,0,Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav,-0.9715,47.318487
+47.693,fl,78,0.854,0.441,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,2.0117,47.679926
+47.7,cb,45,1.241,0.618,1.49,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A1_v1_rr1.wav,-0.0161,47.609845
+47.7,va,60,1.363,0.537,1,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,1.0226,47.609006
+47.7,vcs,45,0.507,0.744,0,Strings/Cello Section/spic/spic_B1_v2_RR1.wav,-1.9906,47.672599
+47.712,hp,45,1.814,0.594,0,Strings/Harp/KSHarp_A2_mf.wav,0.0627,47.694845
+47.7266,vn,69,0.6789999999999999,0.588,0,Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav,0.0233,47.628774
+47.805,hp,52,1.814,0.573,0,Strings/Harp/KSHarp_E3_mf.wav,0.0594,47.778456
+47.898,hp,60,1.814,0.552,0,Strings/Harp/KSHarp_B3_mf.wav,0.9965,47.879075
+47.991,hp,69,1.814,0.531,0,Strings/Harp/KSHarp_A4_mf.wav,0.015,47.961408
+48.05,hn,57,1.0127529999999998,0.534,0,Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav,0.0096,48.032906
+48.05,vas,64,0.303,0.527,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr2.wav,-0.9521,48.051051
+48.084,hp,76,1.814,0.51,0,Strings/Harp/KSHarp_E5_mf.wav,0.0862,48.058101
+48.381,vcs,52,0.468,0.692,0,Strings/Cello Section/spic/spic_F2_v2_RR1.wav,-0.9925,48.357965
+48.4056,vn,76,0.735,0.64,0,Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav,-0.0043,48.298993
+48.547,fl,76,0.5376,0.441,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,0.0291,48.52564
+48.75,vas,64,0.303,0.463,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,-0.9677,48.743367
+49.0846,fl,75,1.0646999999999998,0.441,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,-1.0543,49.03954
+49.093,hn,54,1.1684043,0.534,0,Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav,0.9908,49.107299
+49.1,cb,47,1.241,0.618,1.49,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A1_v1_rr1.wav,1.9248,49.014225
+49.1,ti,47,1.261,0.623,0,Percussion/Timpani/Timpani2_Hit_v1_rr1_Sum.wav,0.0713,49.085973
+49.1,va,63,1.363,0.537,1,Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav,1.0075,48.998472
+49.1,vcs,47,0.507,0.744,0,Strings/Cello Section/spic/spic_B1_v2_RR2.wav,-0.1106,49.076375
+49.1406,vn,75,1.0724,0.62,0,Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav,-1.0402,49.040221
+49.45,vas,66,0.303,0.527,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr2.wav,0.9494,49.451752
+49.781,vcs,54,0.468,0.692,0,Strings/Cello Section/spic/spic_F2_v2_RR1.wav,1.0264,49.759215
+50.15,vas,66,0.303,0.463,0,Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav,1.002,50.141594
+50.213,vn,71,0.33599999999999997,0.588,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav,-1.0351,50.0904
+50.974,cb,40,3.726,0.411,3,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav,-0.0173,50.893187
+50.994,vc,47,3.722,0.427,2,Strings/Cello Section/susvib/susvib_B1_v1_1.wav,-0.0093,50.913401
+51.081,va,64,3.412,0.461,4.2,Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav,-1.0104,50.99425
+51.211,vn,71,2.135,0.439,5,Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav,-1.0059,51.126639
+51.475,fl,78,1.758,0.329,3,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,1.97,51.44634
+52.278,cl,67,1.851,0.395,1.14,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,2.0032,52.245934
+52.965,hp,64,2.671,0.372,0,Strings/Harp/KSHarp_F4_mf.wav,-1.0934,52.961124
+53.089,hp,71,2.671,0.351,0,Strings/Harp/KSHarp_C5_mf.wav,-1.0709,53.059676
+53.213,hp,78,2.671,0.33,0,Strings/Harp/KSHarp_G5_mf.wav,-0.9762,53.182459
+53.331,vn,72,0.979,0.517,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav,-0.0094,53.224591
+53.804,hp,79,2.789,0.422,0,Strings/Harp/KSHarp_G5_mf.wav,-0.0364,53.798998
+53.838,gl,91,2.921,0.292,0,Percussion/Glock/glock_medium_G5.wav,0.0483,53.826195
+54.214,cb,36,2.724,0.504,-2,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v1_rr1.wav,0.0254,54.157455
+54.218,vc,55,1.915,0.469,-1.44,Strings/Cello Section/susvib/susvib_A2_v1_1.wav,-1.9769,54.069784
+54.23,va,64,2.573,0.464,1.331,Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav,-1.0109,54.124677
+54.263,vn,71,1.891,0.542,-2,Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav,-0.9862,54.164191
+55.924,hn,50,2.056,0.456,7,Brass/F Horn/sus/MOHorn_sus_D2_v1_1.wav,-0.0293,55.846215
+56.017,vct,38,2.115,0.523,6.5,Strings/Cello Section/trem/trem_E1_v1_1.wav,-1.9873,55.977149
+56.017,vct,45,2.115,0.523,6.5,Strings/Cello Section/trem/trem_B1_v1_1.wav,-2.015,55.942968
+56.091,vn,69,1.27,0.523,2,Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav,-0.016,55.969833
+56.409,tir,50,1.596,0.523,8,Percussion/Timpani/Rolls/Timpani3_Roll_v3_rr1_Sum.wav,0.492,56.384567
+58.0,cb,31,2.513,0.691,1,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G0_v1_rr1.wav,0.022,57.989982
+58.0,cbs,31,0.491,0.749,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_G0_v1_rr1.wav,-0.0613,57.999638
+58.0,hn,55,2.384,0.593,2,Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav,-2.0594,57.968311
+58.0,tb,43,1.982,0.557,2,Brass/Tenor Trombone/sus/tenortbn_sus_F1_v1_1.wav,2.017,58.009714
+58.0,ti,43,1.922,0.784,0,Percussion/Timpani/Timpani1_Hit_v1_rr1_Sum.wav,1.2035,58.004089
+58.0,va,58,2.43,0.55,2.841,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,-0.9812,57.91492
+58.0,va,62,2.43,0.55,2.841,Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav,0.0203,57.899863
+58.0,vcs,43,0.386,0.749,0,Strings/Cello Section/spic/spic_G1_v2_RR2.wav,-0.0111,57.982455
+58.0,vn,67,1.1625,0.611,0,Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav,0.9879,57.926673
+58.3125,vcs,50,0.386,0.526,0,Strings/Cello Section/spic/spic_D2_v1_RR2.wav,-0.0101,58.30126
+58.582,hp,43,1.32,0.563,0,Strings/Harp/KSHarp_A2_mf.wav,-1.948,58.559402
+58.625,vcs,58,0.386,0.661,0,Strings/Cello Section/spic/spic_A2_v2_RR1.wav,0.9223,58.605866
+58.689,hp,50,1.32,0.542,0,Strings/Harp/KSHarp_C3_mf.wav,1.993,58.678786
+58.796,hp,58,1.32,0.521,0,Strings/Harp/KSHarp_B3_mf.wav,-1.0534,58.765149
+58.903,hp,58,1.32,0.5,0,Strings/Harp/KSHarp_B3_mf.wav,-1.0186,58.879835
+58.9375,cbs,31,0.491,0.488,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_G0_v1_rr2.wav,0.0524,58.909113
+58.9375,vcs,50,0.386,0.488,0,Strings/Cello Section/spic/spic_D2_v1_RR1.wav,0.1244,58.925309
+59.01,hp,62,1.32,0.479,0,Strings/Harp/KSHarp_D4_mf.wav,-0.0215,58.996937
+59.1625,vn,74,0.6687500000000001,0.649,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav,2.004,59.105019
+59.25,fl,70,0.7000000000000001,0.44,0,Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav,1.0186,59.18148
+59.25,vcs,43,0.386,0.697,0,Strings/Cello Section/spic/spic_G1_v2_RR1.wav,0.0438,59.245608
+59.5625,vcs,58,0.386,0.49,0,Strings/Cello Section/spic/spic_A2_v1_RR2.wav,0.8932,59.546388
+59.83125,vn,75,1.025,0.69,0,Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav,-1.0324,59.74477
+59.875,cbs,31,0.491,0.62,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_G0_v1_rr1.wav,0.0782,59.859857
+59.875,vcs,50,0.386,0.62,0,Strings/Cello Section/spic/spic_D2_v2_RR2.wav,0.1161,59.844706
+59.95,fl,74,0.6125,0.44,0,Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav,1.9736,59.904538
+60.1875,vcs,58,0.386,0.511,0,Strings/Cello Section/spic/spic_A2_v1_RR1.wav,1.1081,60.166695
+60.5,cb,39,2.513,0.691,1,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_D1_v1_rr1.wav,1.0052,60.454083
+60.5,cbs,39,0.491,0.749,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_D1_v1_rr1.wav,0.9845,60.494227
+60.5,hn,58,2.384,0.62,2,Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav,1.0045,60.484483
+60.5,tb,39,1.982,0.557,2,Brass/Tenor Trombone/sus/tenortbn_sus_D#1_v1_1.wav,0.0158,60.499012
+60.5,ti,41,1.922,0.784,0,Percussion/Timpani/Timpani1_Hit_v1_rr1_Sum.wav,-0.8222,60.501123
+60.5,va,55,2.43,0.55,2.841,Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav,0.0058,60.386652
+60.5,va,63,2.43,0.55,2.841,Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav,0.9841,60.419445
+60.5,vcs,51,0.386,0.749,0,Strings/Cello Section/spic/spic_D2_v2_RR1.wav,1.0721,60.485581
+60.5625,fl,79,1.45,0.508,0,Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav,-2.0294,60.542027
+60.8125,vcs,58,0.386,0.526,0,Strings/Cello Section/spic/spic_A2_v1_RR2.wav,0.9932,60.796153
+60.85625,vn,74,0.324375,0.611,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav,2.0347,60.813906
+61.082,hp,51,1.32,0.563,0,Strings/Harp/KSHarp_E3_mf.wav,-0.9944,61.05439
+61.125,vcs,55,0.386,0.661,0,Strings/Cello Section/spic/spic_A2_v2_RR2.wav,-1.9886,61.104217
+61.18062,vn,70,0.631875,0.611,0,Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav,0.9938,61.123691
+61.189,hp,58,1.32,0.542,0,Strings/Harp/KSHarp_B3_mf.wav,-1.0041,61.164795
+61.296,hp,55,1.32,0.521,0,Strings/Harp/KSHarp_G3_mf.wav,0.003,61.294655
+61.403,hp,55,1.32,0.5,0,Strings/Harp/KSHarp_G3_mf.wav,0.014,61.374154
+61.4375,cbs,39,0.491,0.488,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_D1_v1_rr2.wav,0.9386,61.419409
+61.4375,vcs,58,0.386,0.488,0,Strings/Cello Section/spic/spic_A2_v1_RR1.wav,0.9943,61.406403
+61.51,hp,63,1.32,0.479,0,Strings/Harp/KSHarp_D4_mf.wav,0.9684,61.495961
+61.75,vcs,51,0.386,0.697,0,Strings/Cello Section/spic/spic_D2_v2_RR2.wav,1.036,61.730381
+61.8125,vn,67,0.865,0.611,0,Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav,1.0219,61.702207
+62.0125,fl,77,0.56875,0.44,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,0.9854,61.96926
+62.0625,vcs,55,0.386,0.49,0,Strings/Cello Section/spic/spic_A2_v1_RR1.wav,-2.0343,62.045815
+62.375,cbs,39,0.491,0.62,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_D1_v1_rr1.wav,0.9792,62.34963
+62.375,vcs,58,0.386,0.62,0,Strings/Cello Section/spic/spic_A2_v2_RR2.wav,0.9189,62.350389
+62.58125,fl,75,0.44999999999999996,0.44,0,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,-0.9706,62.582589
+62.6775,vn,70,0.32625000000000004,0.611,0,Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav,1.0165,62.623134
+62.6875,vcs,55,0.386,0.511,0,Strings/Cello Section/spic/spic_A2_v1_RR2.wav,-1.9799,62.666564
+63.0,cb,41,2.513,0.691,1,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav,1.0079,62.893188
+63.0,cbs,41,0.491,0.749,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v1_rr1.wav,0.9765,62.994382
+63.0,hn,60,2.384,0.647,2,Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav,0.0165,62.977007
+63.0,tb,41,1.982,0.557,2,Brass/Tenor Trombone/sus/tenortbn_sus_F1_v1_1.wav,-0.0234,62.986252
+63.0,ti,41,1.922,0.784,0,Percussion/Timpani/Timpani1_Hit_v1_rr2_Sum.wav,-0.8398,62.991498
+63.0,va,57,2.43,0.55,2.841,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,-1.9899,62.899478
+63.0,va,65,2.43,0.55,2.841,Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav,0.0229,62.94508
+63.0,vcs,41,0.386,0.749,0,Strings/Cello Section/spic/spic_E1_v2_RR1.wav,1.018,63.002778
+63.00375,vn,69,1.2,0.611,0,Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav,-0.0159,62.93209
+63.03125,fl,81,1.2075,0.491,0,Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav,0.0388,62.986873
+63.114,vnt,77,2.384,0.448,5,Strings/Violin Section/Trem/VlnEns_Trem_E4_v1.wav,1.0382,63.013585
+63.3125,vcs,48,0.386,0.526,0,Strings/Cello Section/spic/spic_B1_v1_RR1.wav,1.0182,63.299415
+63.582,hp,41,1.32,0.563,0,Strings/Harp/KSHarp_F2_mf.wav,0.0774,63.569097
+63.625,vcs,57,0.386,0.661,0,Strings/Cello Section/spic/spic_A2_v2_RR1.wav,0.0285,63.615018
+63.689,hp,48,1.32,0.542,0,Strings/Harp/KSHarp_C3_mf.wav,-0.0244,63.682431
+63.796,hp,57,1.32,0.521,0,Strings/Harp/KSHarp_B3_mf.wav,-1.9176,63.764851
+63.903,hp,57,1.32,0.5,0,Strings/Harp/KSHarp_B3_mf.wav,-1.961,63.884144
+63.9375,cbs,41,0.491,0.488,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v1_rr2.wav,0.9012,63.922701
+63.9375,vcs,48,0.386,0.488,0,Strings/Cello Section/spic/spic_B1_v1_RR2.wav,1.0011,63.91434
+64.01,hp,65,1.32,0.479,0,Strings/Harp/KSHarp_F4_mf.wav,-0.0657,63.976834
+64.023,tir,41,1.578,0.643,9,Percussion/Timpani/Rolls/Timpani1_Roll_v3_rr1_Sum.wav,-0.7702,64.031821
+64.20375,vn,72,0.38187499999999996,0.611,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav,0.0119,64.153348
+64.23875,fl,79,1.13125,0.438,0,Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav,-1.973,64.193011
+64.25,vcs,41,0.386,0.697,0,Strings/Cello Section/spic/spic_E1_v2_RR2.wav,0.9579,64.23083
+64.5625,vcs,57,0.386,0.49,0,Strings/Cello Section/spic/spic_A2_v1_RR2.wav,0.0307,64.553862
+64.58562,vn,74,0.28875,0.611,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav,2.028,64.532171
+64.87438,vn,75,0.611875,0.681,0,Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav,-1.0244,64.779545
+64.875,cbs,41,0.491,0.62,0,Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v1_rr1.wav,1.0366,64.872885
+64.875,vcs,48,0.386,0.62,0,Strings/Cello Section/spic/spic_B1_v2_RR1.wav,1.0192,64.864034
+65.1875,vcs,57,0.386,0.511,0,Strings/Cello Section/spic/spic_A2_v1_RR1.wav,0.0822,65.165464
+65.444,hp,43,1.987,0.657,0,Strings/Harp/KSHarp_A2_mf.wav,-2.0976,65.414562
+65.48,cb,31,1.927,0.623,1,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G0_v1_rr1.wav,-0.0079,65.449747
+65.48,hn,62,1.927,0.623,1,Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav,1.9854,65.434182
+65.48,tb,43,1.927,0.623,1,Brass/Tenor Trombone/sus/tenortbn_sus_F1_v2_1.wav,1.9773,65.497242
+65.48,va,58,1.927,0.623,1,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v2_1.wav,-0.9763,65.449676
+65.48,vc,43,1.927,0.623,1,Strings/Cello Section/susvib/susvib_G1_v1_1.wav,-0.0387,65.37247
+65.48,vc,50,1.927,0.623,1,Strings/Cello Section/susvib/susvib_D2_v1_1.wav,-0.0136,65.417795
+65.5,ob,67,0.5925,0.537,0,Woodwinds/Oboe/Vib/Oboe_Vib_F3_v1_Main.wav,2.0307,65.451411
+65.5,vn,74,0.989375,0.718,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav,1.9941,65.467858
+65.504,ti,43,2.141,0.871,0,Percussion/Timpani/Timpani1_Hit_v3_rr2_Sum.wav,1.2932,65.509139
+65.508,hp,50,1.987,0.636,0,Strings/Harp/KSHarp_C3_mf.wav,2.0517,65.495256
+65.572,hp,55,1.987,0.615,0,Strings/Harp/KSHarp_G3_mf.wav,-0.0273,65.568692
+65.636,hp,58,1.987,0.594,0,Strings/Harp/KSHarp_B3_mf.wav,-1.0171,65.61903
+65.7,hp,62,1.987,0.573,0,Strings/Harp/KSHarp_D4_mf.wav,-0.0367,65.677049
+65.764,hp,67,1.987,0.552,0,Strings/Harp/KSHarp_A4_mf.wav,-1.9542,65.752417
+65.828,hp,70,1.987,0.531,0,Strings/Harp/KSHarp_A4_mf.wav,0.9919,65.81217
+65.892,hp,74,1.987,0.51,0,Strings/Harp/KSHarp_C5_mf.wav,2.015,65.880738
+66.125,ob,74,0.6280500000000001,0.537,0,Woodwinds/Oboe/Vib/Oboe_Vib_D4_v1_Main.wav,-0.013,66.112078
+66.48937,vn,72,0.291875,0.64,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav,-0.0092,66.439672
+66.78125,vn,70,0.60625,0.641,0,Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav,0.9813,66.71098
+66.7875,ob,75,0.5504325,0.592,0,Woodwinds/Oboe/Vib/Oboe_Vib_D4_v1_Main.wav,0.9645,66.768166
+67.321,cb,34,3.184,0.601,-4,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v1_rr1.wav,-0.0445,67.286028
+67.36813,ob,74,0.92904,0.551,0,Woodwinds/Oboe/Vib/Oboe_Vib_D4_v1_Main.wav,-0.0,67.373793
+67.382,vc,53,3.162,0.529,-2,Strings/Cello Section/susvib/susvib_F2_v1_1.wav,-0.0052,67.295785
+67.3875,vn,77,1.300625,0.645,0,Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav,0.9933,67.315027
+67.419,va,62,2.84,0.519,-2,Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav,-0.0357,67.309212
+67.428,hn,58,1.673,0.476,-3,Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav,1.0094,67.367751
+68.34812,ob,72,0.3146175,0.537,0,Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav,1.9903,68.317441
+68.68,ob,70,1.1138999999999997,0.537,0,Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav,0.0372,68.674653
+68.68812,vn,75,0.593125,0.61,0,Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav,-1.0226,68.572384
+69.214,hp,46,2.063,0.443,0,Strings/Harp/KSHarp_A2_mf.wav,1.0046,69.190919
+69.231,vn,67,2.334,0.477,-5,Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav,0.9876,69.13893
+69.28125,vn,74,1.185,0.551,0,Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav,2.0119,69.196179
+69.36,hp,53,2.063,0.422,0,Strings/Harp/KSHarp_E3_mf.wav,0.995,69.356523
+69.506,hp,60,2.063,0.401,0,Strings/Harp/KSHarp_B3_mf.wav,0.9854,69.497261
+69.652,hp,67,2.063,0.38,0,Strings/Harp/KSHarp_A4_mf.wav,-2.0193,69.640822
+69.855,ob,69,0.657675,0.417,0,Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav,-1.0007,69.815958
+70.613,vc,50,1.972,0.427,-3,Strings/Cello Section/susvib/susvib_D2_v1_1.wav,0.0046,70.524889
+70.745,cl,67,1.684,0.402,-4,Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav,1.948,70.693141
+71.086,cb,31,2.277,0.392,-2,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G0_v1_rr1.wav,-0.0453,71.080336
+73.085,vcp,43,1.286,0.454,0,Strings/Cello Section/pizzT/pizzT_G1_v1_RR2.wav,-0.0435,73.074045
+74.886,vcp,42,1.056,0.358,0,Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav,-1.0194,74.876487
+75.531,vct,47,2.081,0.366,4,Strings/Cello Section/trem/trem_B1_v1_1.wav,0.0091,75.474484
+76.565,cb,35,2.391,0.52,6,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v1_rr1.wav,1.0204,76.482355
+76.626,vat,63,2.375,0.388,5,Strings/Viola Section/trem/Violas_trem_D3_v1_rr1.wav,0.9735,76.564879
+77.331,tir,47,1.619,0.419,8,Percussion/Timpani/Rolls/Timpani2_Roll_v3_rr1_Sum.wav,0.0994,77.305902
+77.437,vnt,66,1.552,0.51,8,Strings/Violin Section/Trem/VlnEns_Trem_F#3_v1.wav,0.0286,77.412253
+77.437,vnt,71,1.552,0.51,8,Strings/Violin Section/Trem/VlnEns_Trem_C4_v1.wav,-0.9432,77.398221
+77.72,hn,54,1.179,0.496,6,Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav,0.963,77.746964
+79.46,vn,71,3.458,0.457,2,Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav,-1.0037,79.361368
+79.64,vc,52,2.91,0.456,-2,Strings/Cello Section/susvib/susvib_F2_v1_1.wav,-1.019,79.522626
+79.711,va,67,3.112,0.392,3,Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav,-1.9946,79.586646
+80.258,fl,76,2.46,0.407,-1,Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav,-0.0278,80.209092
+82.537,hp,72,1.241,0.5,0,Strings/Harp/KSHarp_C5_mf.wav,-0.0067,82.506556
+82.549,gl,84,1.917,0.322,0,Percussion/Glock/glock_medium_C5.wav,-0.0239,82.54675
+82.652,vnt,72,1.417,0.364,-8,Strings/Violin Section/Trem/VlnEns_Trem_C4_v1.wav,0.0063,82.602958
+83.472,va,59,0.887,0.359,-9,Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav,-0.0227,83.397017
+83.554,hp,71,1.169,0.454,0,Strings/Harp/KSHarp_C5_mf.wav,-1.0329,83.518824
+84.981,hp,52,2.44,0.545,0,Strings/Harp/KSHarp_E3_mf.wav,-0.07,84.958202
+84.997,cb,40,3.184,0.498,-5,Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav,0.0014,84.868282
+85.02,vc,47,2.945,0.421,-2,Strings/Cello Section/susvib/susvib_B1_v1_1.wav,0.0149,84.951061
+85.094,hp,59,2.44,0.524,0,Strings/Harp/KSHarp_B3_mf.wav,-0.0113,85.074382
+85.207,hp,64,2.44,0.503,0,Strings/Harp/KSHarp_F4_mf.wav,-0.986,85.202146
+85.211,hn,52,1.74,0.424,-2,Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav,-1.0118,85.207728
+85.233,vn,76,2.587,0.371,-6,Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav,-0.013,85.098446
+85.32,hp,66,2.44,0.482,0,Strings/Harp/KSHarp_F4_mf.wav,1.0069,85.314762
+85.433,hp,71,2.44,0.461,0,Strings/Harp/KSHarp_C5_mf.wav,-1.0185,85.392796
+85.546,hp,76,2.44,0.44,0,Strings/Harp/KSHarp_E5_mf.wav,-0.0593,85.533549
+85.554,gl,88,3.049,0.445,0,Percussion/Glock/glock_medium_G5.wav,-2.96,85.543819
+85.586,vnt,78,2.525,0.32,-6,Strings/Violin Section/Trem/VlnEns_Trem_G4_v1.wav,-1.0461,85.448545
+86.758,hp,67,2.074,0.361,0,Strings/Harp/KSHarp_A4_mf.wav,-2.0617,86.735828
